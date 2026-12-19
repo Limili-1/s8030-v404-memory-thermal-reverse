@@ -1,0 +1,79 @@
+{
+  "PowerState": "On",
+  "BiosVersion": "V4.04",
+  "MemoryStatus": {
+    "Health": "OK",
+    "HealthRollup": "OK",
+    "State": "Enabled"
+  },
+  "Boot": {
+    "BootNext": null,
+    "BootOptions": {
+      "@odata.id": "/redfish/v1/Systems/Self/BootOptions"
+    },
+    "BootOrder": [
+      "Boot001B",
+      "Boot001C",
+      "Boot0016",
+      "Boot0017",
+      "Boot0018",
+      "Boot001A"
+    ],
+    "BootOrderPropertySelection": "BootOrder",
+    "BootSourceOverrideEnabled": "Disabled",
+    "BootSourceOverrideMode": "UEFI",
+    "BootSourceOverrideTarget": null,
+    "Certificates": {
+      "@odata.id": "/redfish/v1/Systems/Self/Boot/Certificates"
+    },
+    "UefiTargetBootSourceOverride": null
+  },
+  "MemoryMembers": 8,
+  "Temperatures": {
+    "P0_UMC0_CH_A0": {
+      "reading": 69,
+      "state": "Enabled",
+      "health": "OK"
+    },
+    "P0_UMC1_CH_B0": {
+      "reading": 67,
+      "state": "Enabled",
+      "health": "OK"
+    },
+    "P0_UMC3_CH_C0": {
+      "reading": null,
+      "state": "Absent",
+      "health": null
+    },
+    "P0_UMC2_CH_D0": {
+      "reading": null,
+      "state": "Absent",
+      "health": null
+    },
+    "CPU_Tctl_Value": {
+      "reading": 64,
+      "state": "Enabled",
+      "health": "OK"
+    },
+    "P0_UMC6_CH_E0": {
+      "reading": 59,
+      "state": "Enabled",
+      "health": "OK"
+    },
+    "P0_UMC7_CH_F0": {
+      "reading": 58,
+      "state": "Enabled",
+      "health": "OK"
+    },
+    "P0_UMC5_CH_G0": {
+      "reading": null,
+      "state": "Absent",
+      "health": null
+    },
+    "P0_UMC4_CH_H0": {
+      "reading": null,
+      "state": "Absent",
+      "health": null
+    }
+  }
+}

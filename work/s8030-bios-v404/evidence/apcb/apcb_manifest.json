@@ -1,0 +1,306 @@
+{
+  "images": [
+    {
+      "rom_offset": 2650112,
+      "rom_offset_hex": "0x287000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 7168,
+      "total_size": 7876,
+      "group_count": 22,
+      "sha256": "97c5ad231d1765495d0453f39e311eab508f3c8585c94fd00a818997bbd7368f",
+      "path": "apcb_00287000_v0030.bin",
+      "group_markers": {
+        "PSPG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ],
+        "MEMG": [
+          {
+            "offset": 208,
+            "offset_hex": "0xD0"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 5292032,
+      "rom_offset_hex": "0x50C000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 7168,
+      "total_size": 7876,
+      "group_count": 22,
+      "sha256": "97c5ad231d1765495d0453f39e311eab508f3c8585c94fd00a818997bbd7368f",
+      "path": "apcb_0050C000_v0030.bin",
+      "group_markers": {
+        "PSPG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ],
+        "MEMG": [
+          {
+            "offset": 208,
+            "offset_hex": "0xD0"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 5300224,
+      "rom_offset_hex": "0x50E000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 640,
+      "total_size": 7431,
+      "group_count": 233,
+      "sha256": "ad59bf9749a68b32ca32e667d3ab627eca679ede3ea6c31f0de03edd2b3b389b",
+      "path": "apcb_0050E000_v0030.bin",
+      "group_markers": {
+        "MEMG": [
+          {
+            "offset": 4224,
+            "offset_hex": "0x1080"
+          }
+        ],
+        "DFG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 5304320,
+      "rom_offset_hex": "0x50F000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 672,
+      "total_size": 9371,
+      "group_count": 247,
+      "sha256": "60d809f241446e44bb92f1f5e96520a71d9aceded45529158352f3688d70f60b",
+      "path": "apcb_0050F000_v0030.bin",
+      "group_markers": {
+        "MEMG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          },
+          {
+            "offset": 8320,
+            "offset_hex": "0x2080"
+          }
+        ],
+        "DFG": [
+          {
+            "offset": 4224,
+            "offset_hex": "0x1080"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 5308416,
+      "rom_offset_hex": "0x510000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 640,
+      "total_size": 7431,
+      "group_count": 233,
+      "sha256": "ad59bf9749a68b32ca32e667d3ab627eca679ede3ea6c31f0de03edd2b3b389b",
+      "path": "apcb_00510000_v0030.bin",
+      "group_markers": {
+        "MEMG": [
+          {
+            "offset": 4224,
+            "offset_hex": "0x1080"
+          }
+        ],
+        "DFG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 5312512,
+      "rom_offset_hex": "0x511000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 672,
+      "total_size": 9371,
+      "group_count": 247,
+      "sha256": "ec64a913ac663213c357f817343bda9f4e2d1e017b7059972f698de235c576c0",
+      "path": "apcb_00511000_v0030.bin",
+      "group_markers": {
+        "MEMG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 18575360,
+      "rom_offset_hex": "0x11B7000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 6564,
+      "total_size": 8447,
+      "group_count": 104,
+      "sha256": "efab0885f72720e3b7a41fc20d1045c7a5fef825953a070c48d4941791233068",
+      "path": "apcb_011B7000_v0030.bin",
+      "group_markers": {
+        "PSPG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ],
+        "MEMG": [
+          {
+            "offset": 196,
+            "offset_hex": "0xC4"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 22048768,
+      "rom_offset_hex": "0x1507000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 6564,
+      "total_size": 8447,
+      "group_count": 104,
+      "sha256": "835e4c2a29ef2caef785ad88e1f5686fa50355b906cf6827d3e930f7e5063615",
+      "path": "apcb_01507000_v0030.bin",
+      "group_markers": {
+        "PSPG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ],
+        "MEMG": [
+          {
+            "offset": 196,
+            "offset_hex": "0xC4"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 22056960,
+      "rom_offset_hex": "0x1509000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 648,
+      "total_size": 7784,
+      "group_count": 103,
+      "sha256": "c21b0789799fcc42fcd0dbdba675b2dd2a8b14ae5f420f19c878d4bc974911b6",
+      "path": "apcb_01509000_v0030.bin",
+      "group_markers": {
+        "MEMG": [
+          {
+            "offset": 4224,
+            "offset_hex": "0x1080"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 22061056,
+      "rom_offset_hex": "0x150A000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 672,
+      "total_size": 8760,
+      "group_count": 92,
+      "sha256": "122e77d9cc690828048870d6846f38aa401c48b3f62a64ca6de7088603d88dc8",
+      "path": "apcb_0150A000_v0030.bin",
+      "group_markers": {
+        "MEMG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          },
+          {
+            "offset": 8320,
+            "offset_hex": "0x2080"
+          }
+        ],
+        "DFG": [
+          {
+            "offset": 4224,
+            "offset_hex": "0x1080"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 22065152,
+      "rom_offset_hex": "0x150B000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 736,
+      "total_size": 7536,
+      "group_count": 47,
+      "sha256": "17b33ac6843dd0b87134a977c8cb057bbaefa4ce3a81f8ba1fd26a42215a0281",
+      "path": "apcb_0150B000_v0030.bin",
+      "group_markers": {
+        "MEMG": [
+          {
+            "offset": 4224,
+            "offset_hex": "0x1080"
+          }
+        ],
+        "DFG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ]
+      }
+    },
+    {
+      "rom_offset": 22069248,
+      "rom_offset_hex": "0x150C000",
+      "header_size": 128,
+      "version": 48,
+      "version_hex": "0x0030",
+      "image_size": 672,
+      "total_size": 8760,
+      "group_count": 92,
+      "sha256": "a900a2c740de38d1fddac037bac2249f02ad01732c0e09c264b99be71a403f6b",
+      "path": "apcb_0150C000_v0030.bin",
+      "group_markers": {
+        "MEMG": [
+          {
+            "offset": 128,
+            "offset_hex": "0x80"
+          }
+        ]
+      }
+    }
+  ]
+}

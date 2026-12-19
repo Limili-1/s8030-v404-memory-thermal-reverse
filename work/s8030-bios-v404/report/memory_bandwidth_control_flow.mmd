@@ -1,0 +1,17 @@
+flowchart TD
+    A["APCB / CBS configuration"] --> B["ABL memory training"]
+    B --> C["UMC / PMU / TSOD / ODTS"]
+    B --> D["DF / FCLK topology and PState"]
+    B --> E["APOB training result"]
+    E --> F["UEFI memory status page"]
+    D --> G["SMU runtime PState arbitration"]
+    C --> G
+    H["Tctl / Tccd / PROCHOT / PPT / TDC / EDC"] --> G
+    G --> I["Observed Linux bandwidth state"]
+    J["JC42 / BMC DIMM temperature"] -. "partial sensor visibility" .-> G
+    K["Measured step: about 23 GB/s to about 7 GB/s"] --> L{"Bandwidth floor persists?"}
+    L -- "yes" --> M["Test DF PState Limit Highest"]
+    L -- "no" --> N["Close as transient thermal event"]
+    M --> O{"Floor removed?"}
+    O -- "yes" --> P["DF / FCLK dynamic PState is primary"]
+    O -- "no" --> Q["Inspect UMC ODTS, bus limit, and hidden TSOD"]

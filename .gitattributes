@@ -1,0 +1,5 @@
+* -text
+*.ROM binary
+*.bin binary
+*.efi binary
+*.png binary

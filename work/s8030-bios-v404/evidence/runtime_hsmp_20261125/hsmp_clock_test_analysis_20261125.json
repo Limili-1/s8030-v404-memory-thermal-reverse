@@ -1,0 +1,76 @@
+{
+  "bandwidth_samples": 57,
+  "hsmp_samples": 190,
+  "first_low_bandwidth": {
+    "elapsed_s": 16.929,
+    "copy_gbs": 2.846,
+    "triad_gbs": 4.27,
+    "total_gbs": 7.116
+  },
+  "bandwidth": {
+    "high": {
+      "sample_count": 10,
+      "elapsed_start_s": 1.371,
+      "elapsed_end_s": 13.703,
+      "total_gbs_median": 23.503999999999998,
+      "copy_gbs_median": 9.401499999999999,
+      "triad_gbs_median": 14.1025
+    },
+    "transition": {
+      "sample_count": 1,
+      "elapsed_start_s": 15.421,
+      "elapsed_end_s": 15.421,
+      "total_gbs_median": 12.501,
+      "copy_gbs_median": 5.001,
+      "triad_gbs_median": 7.501
+    },
+    "low": {
+      "sample_count": 46,
+      "elapsed_start_s": 16.929,
+      "elapsed_end_s": 86.291,
+      "total_gbs_median": 6.9335,
+      "copy_gbs_median": 2.7735000000000003,
+      "triad_gbs_median": 4.16
+    }
+  },
+  "hsmp": {
+    "high_window": {
+      "sample_count": 28,
+      "fclk_mhz": [
+        1200.0
+      ],
+      "mclk_mhz": [
+        1200.0
+      ],
+      "socket_power_mw_median": 84562.5,
+      "prochot_max": 0.0,
+      "ddr_util_gbps_median": 33.0,
+      "ddr_percent_median": 44.0,
+      "cclk_limit_mhz": [
+        3450.0
+      ],
+      "c0_percent_median": 23.5
+    },
+    "low_window": {
+      "sample_count": 156,
+      "fclk_mhz": [
+        1200.0
+      ],
+      "mclk_mhz": [
+        1200.0
+      ],
+      "socket_power_mw_median": 79556.5,
+      "prochot_max": 0.0,
+      "ddr_util_gbps_median": 10.0,
+      "ddr_percent_median": 13.0,
+      "cclk_limit_mhz": [
+        3450.0,
+        3725.0
+      ],
+      "c0_percent_median": 26.0
+    }
+  },
+  "clock_invariant": true,
+  "prochot_invariant_zero": true,
+  "conclusion": "FCLK and MCLK remain at the same reported values across the bandwidth collapse, and PROCHOT remains zero. This excludes DF/FCLK PState switching, MCLK frequency switching, and CPU PROCHOT as the immediate mechanism."
+}

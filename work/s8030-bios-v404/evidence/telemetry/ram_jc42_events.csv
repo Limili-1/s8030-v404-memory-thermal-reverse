@@ -1,0 +1,4 @@
+timestamp_utc,elapsed_s,event,detail
+2026-11-24T20:54:02.576401+00:00,0.000,benchmark_started,
+2026-11-24T20:54:51.179647+00:00,18.657,speed_drop_detected,baseline=23.532 value=7.132
+2026-11-24T20:54:51.193376+00:00,48.657,post_drop_window_complete,seconds=30

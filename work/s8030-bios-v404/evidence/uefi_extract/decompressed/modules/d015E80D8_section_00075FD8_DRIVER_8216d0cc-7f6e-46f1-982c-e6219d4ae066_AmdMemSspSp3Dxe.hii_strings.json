@@ -1,0 +1,289 @@
+[
+  {
+    "string_id": 1,
+    "offset": 10552,
+    "offset_hex": "0x2938",
+    "block_type": 20,
+    "text": "English"
+  },
+  {
+    "string_id": 2,
+    "offset": 10569,
+    "offset_hex": "0x2949",
+    "block_type": 20,
+    "text": "AMD Mem Configuration Status"
+  },
+  {
+    "string_id": 3,
+    "offset": 10628,
+    "offset_hex": "0x2984",
+    "block_type": 20,
+    "text": "To display memory configuration (initialized by ABL) status"
+  },
+  {
+    "string_id": 4,
+    "offset": 10749,
+    "offset_hex": "0x29FD",
+    "block_type": 20,
+    "text": "Socket 0"
+  },
+  {
+    "string_id": 5,
+    "offset": 10768,
+    "offset_hex": "0x2A10",
+    "block_type": 20,
+    "text": "Socket 1"
+  },
+  {
+    "string_id": 6,
+    "offset": 10787,
+    "offset_hex": "0x2A23",
+    "block_type": 20,
+    "text": "Socket-specific memory configuration status"
+  },
+  {
+    "string_id": 7,
+    "offset": 10876,
+    "offset_hex": "0x2A7C",
+    "block_type": 20,
+    "text": "Channel 0"
+  },
+  {
+    "string_id": 8,
+    "offset": 10897,
+    "offset_hex": "0x2A91",
+    "block_type": 20,
+    "text": "Channel 1"
+  },
+  {
+    "string_id": 9,
+    "offset": 10918,
+    "offset_hex": "0x2AA6",
+    "block_type": 20,
+    "text": "Channel 2"
+  },
+  {
+    "string_id": 10,
+    "offset": 10939,
+    "offset_hex": "0x2ABB",
+    "block_type": 20,
+    "text": "Channel 3"
+  },
+  {
+    "string_id": 11,
+    "offset": 10960,
+    "offset_hex": "0x2AD0",
+    "block_type": 20,
+    "text": "Channel 4"
+  },
+  {
+    "string_id": 12,
+    "offset": 10981,
+    "offset_hex": "0x2AE5",
+    "block_type": 20,
+    "text": "Channel 5"
+  },
+  {
+    "string_id": 13,
+    "offset": 11002,
+    "offset_hex": "0x2AFA",
+    "block_type": 20,
+    "text": "Channel 6"
+  },
+  {
+    "string_id": 14,
+    "offset": 11023,
+    "offset_hex": "0x2B0F",
+    "block_type": 20,
+    "text": "Channel 7"
+  },
+  {
+    "string_id": 15,
+    "offset": 11044,
+    "offset_hex": "0x2B24",
+    "block_type": 20,
+    "text": "Channel-specific memory configuration status"
+  },
+  {
+    "string_id": 16,
+    "offset": 11135,
+    "offset_hex": "0x2B7F",
+    "block_type": 20,
+    "text": "Chipsel/Bank Interleave"
+  },
+  {
+    "string_id": 17,
+    "offset": 11184,
+    "offset_hex": "0x2BB0",
+    "block_type": 20,
+    "text": "Dram ECC"
+  },
+  {
+    "string_id": 18,
+    "offset": 11203,
+    "offset_hex": "0x2BC3",
+    "block_type": 20,
+    "text": "Dram Parity"
+  },
+  {
+    "string_id": 19,
+    "offset": 11228,
+    "offset_hex": "0x2BDC",
+    "block_type": 20,
+    "text": "Dimm Sensor Fine Grain Mode"
+  },
+  {
+    "string_id": 20,
+    "offset": 11285,
+    "offset_hex": "0x2C15",
+    "block_type": 20,
+    "text": "Mbist Test Enable"
+  },
+  {
+    "string_id": 21,
+    "offset": 11322,
+    "offset_hex": "0x2C3A",
+    "block_type": 20,
+    "text": "Mbist Aggressor Enable"
+  },
+  {
+    "string_id": 22,
+    "offset": 11369,
+    "offset_hex": "0x2C69",
+    "block_type": 20,
+    "text": "Mbist Per Bit Slave Die Report"
+  },
+  {
+    "string_id": 23,
+    "offset": 11432,
+    "offset_hex": "0x2CA8",
+    "block_type": 20,
+    "text": "Dram Temp Controlled Refresh Enable"
+  },
+  {
+    "string_id": 24,
+    "offset": 11505,
+    "offset_hex": "0x2CF1",
+    "block_type": 20,
+    "text": "User Timing Mode"
+  },
+  {
+    "string_id": 25,
+    "offset": 11540,
+    "offset_hex": "0x2D14",
+    "block_type": 20,
+    "text": "User Timing Value"
+  },
+  {
+    "string_id": 26,
+    "offset": 11577,
+    "offset_hex": "0x2D39",
+    "block_type": 20,
+    "text": "Mem Bus Freq Limit"
+  },
+  {
+    "string_id": 27,
+    "offset": 11616,
+    "offset_hex": "0x2D60",
+    "block_type": 20,
+    "text": "Enable Power Down"
+  },
+  {
+    "string_id": 28,
+    "offset": 11653,
+    "offset_hex": "0x2D85",
+    "block_type": 20,
+    "text": "Dram Double Refresh Rate"
+  },
+  {
+    "string_id": 29,
+    "offset": 11704,
+    "offset_hex": "0x2DB8",
+    "block_type": 20,
+    "text": "Pmu Train Mode"
+  },
+  {
+    "string_id": 30,
+    "offset": 11735,
+    "offset_hex": "0x2DD7",
+    "block_type": 20,
+    "text": "Ecc Symbol Size"
+  },
+  {
+    "string_id": 31,
+    "offset": 11768,
+    "offset_hex": "0x2DF8",
+    "block_type": 20,
+    "text": "Uncorrectable Ecc Retry"
+  },
+  {
+    "string_id": 32,
+    "offset": 11817,
+    "offset_hex": "0x2E29",
+    "block_type": 20,
+    "text": "Ignore Spd Checksum"
+  },
+  {
+    "string_id": 33,
+    "offset": 11858,
+    "offset_hex": "0x2E52",
+    "block_type": 20,
+    "text": "Enable Bank Group Swap Alt"
+  },
+  {
+    "string_id": 34,
+    "offset": 11913,
+    "offset_hex": "0x2E89",
+    "block_type": 20,
+    "text": "Enable Bank Group Swap"
+  },
+  {
+    "string_id": 35,
+    "offset": 11960,
+    "offset_hex": "0x2EB8",
+    "block_type": 20,
+    "text": "Ddr Route Balanced Tee"
+  },
+  {
+    "string_id": 36,
+    "offset": 12007,
+    "offset_hex": "0x2EE7",
+    "block_type": 20,
+    "text": "Nvdimm Power Source"
+  },
+  {
+    "string_id": 37,
+    "offset": 12048,
+    "offset_hex": "0x2F10",
+    "block_type": 20,
+    "text": "Odts Cmd Throt Enable"
+  },
+  {
+    "string_id": 38,
+    "offset": 12093,
+    "offset_hex": "0x2F3D",
+    "block_type": 20,
+    "text": "Odts Cmd Throt Cycle"
+  },
+  {
+    "string_id": 39,
+    "offset": 12136,
+    "offset_hex": "0x2F68",
+    "block_type": 20,
+    "text": "DIMM0 Presence"
+  },
+  {
+    "string_id": 40,
+    "offset": 12167,
+    "offset_hex": "0x2F87",
+    "block_type": 20,
+    "text": "DIMM1 Presence"
+  },
+  {
+    "string_id": 41,
+    "offset": 12198,
+    "offset_hex": "0x2FA6",
+    "block_type": 20,
+    "text": ""
+  }
+]

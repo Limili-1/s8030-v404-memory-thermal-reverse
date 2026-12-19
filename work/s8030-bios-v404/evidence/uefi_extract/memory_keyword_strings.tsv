@@ -1,0 +1,1000 @@
+source	offset	offset_hex	encoding	keywords	text
+8030V404.ROM	1546140	0x17979C	ascii	SMU	SMUFW Version
+8030V404.ROM	1612690	0x189B92	ascii	DRAM	HMAC Signature Key for PSP Data saved in DRAM
+8030V404.ROM	1612736	0x189BC0	ascii	DRAM	DRAM Encryption Key for PSP Data saved in DRAM
+8030V404.ROM	1947287	0x1DB697	ascii	DF	fDf_pW
+8030V404.ROM	2262557	0x22861D	ascii	DF	o)DF:V
+8030V404.ROM	2272854	0x22AE56	ascii	DF	7Q&WDF!L
+8030V404.ROM	2372178	0x243252	ascii	DF	^DFi>A
+8030V404.ROM	4252316	0x40E29C	ascii	SMU	SMUFW Version
+8030V404.ROM	4319166	0x41E7BE	ascii	DRAM	HMAC Signature Key for PSP Data saved in DRAM
+8030V404.ROM	4319212	0x41E7EC	ascii	DRAM	DRAM Encryption Key for PSP Data saved in DRAM
+8030V404.ROM	4699799	0x47B697	ascii	DF	fDf_pW
+8030V404.ROM	5015069	0x4C861D	ascii	DF	o)DF:V
+8030V404.ROM	5025366	0x4CAE56	ascii	DF	7Q&WDF!L
+8030V404.ROM	5124690	0x4E3252	ascii	DF	^DFi>A
+8030V404.ROM	5300348	0x50E07C	ascii	DF	BCBADFG 
+8030V404.ROM	5304444	0x50F07C	ascii	mem	BCBAMEMG
+8030V404.ROM	5308540	0x51007C	ascii	DF	BCBADFG 
+8030V404.ROM	5312636	0x51107C	ascii	mem	BCBAMEMG
+8030V404.ROM	6396815	0x619B8F	ascii	DF	,;D3df
+8030V404.ROM	6482023	0x62E867	ascii	DF	bF$[HDf
+8030V404.ROM	7523002	0x72CABA	ascii	DF	)6EDF>c
+8030V404.ROM	7618993	0x7441B1	ascii	DF	rDf>Ze
+8030V404.ROM	7819453	0x7750BD	ascii	DF	|k4/df
+8030V404.ROM	7910971	0x78B63B	ascii	DF	:dMqcDf
+8030V404.ROM	8257018	0x7DFDFA	ascii	DF	GbDFV%b
+8030V404.ROM	8262582	0x7E13B6	ascii	DF	7_JXYdf
+8030V404.ROM	8325065	0x7F07C9	ascii	DF	\~dFu~
+8030V404.ROM	14403104	0xDBC620	utf16le	memory,mem	MemoryTypeInformation
+8030V404.ROM	14403148	0xDBC64C	utf16le	memory,mem	PreviousMemoryTypeInformation
+8030V404.ROM	14421328	0xDC0D50	utf16le	mem	AMIMemInfo
+8030V404.ROM	14421352	0xDC0D68	utf16le	memory,mem	NBMemoryLength
+8030V404.ROM	14421492	0xDC0DF4	utf16le	mem	MemDetect
+8030V404.ROM	14427184	0xDC2430	utf16le	DDR	AmiAcpiTableAddrS3
+8030V404.ROM	14451536	0xDC8350	ascii	DDR	 ApSyncFlagAddr %x
+8030V404.ROM	14454176	0xDC8DA0	ascii	SMU	    Can not locate SMU PPI
+8030V404.ROM	14454204	0xDC8DBC	ascii	SMU	    SMU PPI returned an error
+8030V404.ROM	14454236	0xDC8DDC	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14454360	0xDC8E58	ascii	DDR	APOB Addr %x
+8030V404.ROM	14454737	0xDC8FD1	ascii	memory,mem	[AMD MemRestore] Discard current memory context
+8030V404.ROM	14481012	0xDCF674	ascii	fabric,DF	  AmdFabricSspPeiInit Entry
+8030V404.ROM	14481044	0xDCF694	ascii	clock	    Clock Gating Init
+8030V404.ROM	14481136	0xDCF6F0	ascii	fabric,DF	  AmdFabricSspPeiInit End
+8030V404.ROM	14481164	0xDCF70C	ascii	DF	  DF Hardware Assert Low: Socket %d, Die %d, InstanceID %d, Value %x
+8030V404.ROM	14481236	0xDCF754	ascii	DF	  DF Hardware Assert High: Socket %d, Die %d, InstanceID %d, Value %x
+8030V404.ROM	14481308	0xDCF79C	ascii	DRAM	    DramScrubRate is set to 0x%x on Socket %d Die %d
+8030V404.ROM	14481364	0xDCF7D4	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14482532	0xDCFC64	ascii	CBS	CBS data exceed the boundary
+8030V404.ROM	14482564	0xDCFC84	ascii	fabric	FabricSspFreezeModuleQueuesOnError Option
+8030V404.ROM	14482608	0xDCFCB0	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	14483060	0xDCFE74	ascii	fabric	  FabricAllocateIo v3
+8030V404.ROM	14483168	0xDCFEE0	ascii	fabric	  FabricGetAvailableResource v3
+8030V404.ROM	14484224	0xDD0300	utf16le	fabric,DF	AmdFabricSspPei
+8030V404.ROM	14494956	0xDD2CEC	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14497648	0xDD3770	ascii	SMU	NbioSmuServiceRequestV11 Enter
+8030V404.ROM	14497680	0xDD3790	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+8030V404.ROM	14497804	0xDD380C	ascii	SMU	SMU Assert AccessFlags
+8030V404.ROM	14497828	0xDD3824	ascii	SMU	NbioSmuServiceRequestV11 Exit
+8030V404.ROM	14497860	0xDD3844	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	14498316	0xDD3A0C	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	14528120	0xDDAE78	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14530984	0xDDB9A8	ascii	SMU	NbioSmuServiceRequestV11 Enter
+8030V404.ROM	14531016	0xDDB9C8	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+8030V404.ROM	14531140	0xDDBA44	ascii	SMU	SMU Assert AccessFlags
+8030V404.ROM	14531164	0xDDBA5C	ascii	SMU	NbioSmuServiceRequestV11 Exit
+8030V404.ROM	14531196	0xDDBA7C	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	14543724	0xDDEB6C	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14543740	0xDDEB7C	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	14572176	0xDE5A90	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14576452	0xDE6B44	utf16le	mem	AmdMemChanXLatSspPei
+8030V404.ROM	14581308	0xDE7E3C	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	14581364	0xDE7E74	ascii	DDR	APOB Addr %x
+8030V404.ROM	14588416	0xDE9A00	ascii	memory,mem	BuildHobInfo: BuildHobMemoryConfigInfoData!
+8030V404.ROM	14588528	0xDE9A70	ascii	mem	    MemRangeIndex: 0x%x
+8030V404.ROM	14588792	0xDE9B78	ascii	mem	    SizeOfMemInfoHob: 0x%x
+8030V404.ROM	14588820	0xDE9B94	ascii	memory,mem	BuildHobInfo: Failed to build gAmdMemoryInfoHobGuid Hob!
+8030V404.ROM	14588880	0xDE9BD0	ascii	memory,mem	BuildHobInfo: BuildHobMemoryConfigInfoData FAILED!
+8030V404.ROM	14589172	0xDE9CF4	utf16le	memory,mem	AmdMemoryHobInfoPeimV2
+8030V404.ROM	14592224	0xDEA8E0	ascii	mem	    MemRangeIndex: 0x%x
+8030V404.ROM	14592488	0xDEA9E8	ascii	mem	    SizeOfMemInfoHob: 0x%x
+8030V404.ROM	14592668	0xDEAA9C	utf16le	memory,mem	AmdMemoryHobInfoPeim
+8030V404.ROM	14601556	0xDECD54	ascii	mem	  AmdMemSmbiosV2Pei Entry
+8030V404.ROM	14601616	0xDECD90	ascii	memory,mem	  Memory Channel Translation Table located
+8030V404.ROM	14601660	0xDECDBC	ascii	memory,mem	  Get MemoryInfo HOB
+8030V404.ROM	14601684	0xDECDD4	ascii	mem	  AmdMemSmbiosV2Pei Exit
+8030V404.ROM	14601712	0xDECDF0	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14601912	0xDECEB8	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	14601968	0xDECEF0	ascii	DDR	APOB Addr %x
+8030V404.ROM	14602364	0xDED07C	ascii	AGESA	      AgesaReadSpd Entry
+8030V404.ROM	14602392	0xDED098	ascii	DIMM	       PlatformDimmSpdRead Exit
+8030V404.ROM	14603384	0xDED478	ascii	DIMM	SPD Socket %d Channel %d Dimm %d: %08x
+8030V404.ROM	14603440	0xDED4B0	ascii	DRAM,DIMM,memory,mem	Asymmetric DIMM, DramDensityRatio = %d, MemorySize = %x
+8030V404.ROM	14603500	0xDED4EC	ascii	DIMM	Dummy Type 17 Created for Socket %d, Channel %d, Dimm %d
+8030V404.ROM	14603645	0xDED57D	ascii	DIMM	Max Dimm = %dn
+8030V404.ROM	14603681	0xDED5A1	ascii	DDR	Type 17 Entry address = %08x
+8030V404.ROM	14603769	0xDED5F9	ascii	DIMM	Constructing Dimm %d
+8030V404.ROM	14603812	0xDED624	ascii	memory,mem	BuildT19 AmdMemoryInfoHob->NumberOfDescriptor=%x
+8030V404.ROM	14603865	0xDED659	ascii	mem	TotalMemSize=%x
+8030V404.ROM	14603961	0xDED6B9	ascii	DDR	DmiBuffer->T19[%x].ExtStartingAddr=%16lX
+8030V404.ROM	14604005	0xDED6E5	ascii	DDR	DmiBuffer->T19[%x].ExtEndingAddr=%16lX
+8030V404.ROM	14604049	0xDED711	ascii	DDR	DmiBuffer->T19[%x].StartingAddr=%16lX
+8030V404.ROM	14604089	0xDED739	ascii	DDR	DmiBuffer->T19[%x].EndingAddr=%16lX
+8030V404.ROM	14604129	0xDED761	ascii	DDR	DmiBuffer->T19[%x].StartingAddr=%08X
+8030V404.ROM	14604169	0xDED789	ascii	DDR	DmiBuffer->T19[%x].EndingAddr=%08X
+8030V404.ROM	14604264	0xDED7E8	ascii	memory,mem	WARNING!Data AmdMemoryInfoHob Not Ready
+8030V404.ROM	14604309	0xDED815	ascii	DIMM	NVDIMM SLOT0_FWREV = %x, SLOT1_FWREV = %x
+8030V404.ROM	14604584	0xDED928	utf16le	mem	AmdMemSmbiosV2SspPei
+8030V404.ROM	14611820	0xDEF56C	ascii	memory,mem	AmdMemSp3PeimSsp: BuildMemoryConfigInfoData!
+8030V404.ROM	14611868	0xDEF59C	ascii	memory,mem	  Memory Channel Translation Table located
+8030V404.ROM	14611912	0xDEF5C8	ascii	mem	Successfully get  APOB_MEM_GENERAL_CONFIGURATION_INFO_TYPE of Socket#%d, Die#%d
+8030V404.ROM	14611996	0xDEF61C	ascii	mem	AmdMemSp3PeimSsp: Failed to allocate pool!
+8030V404.ROM	14612040	0xDEF648	ascii	mem	AmdMemSp3PeimSsp: Get started!
+8030V404.ROM	14612072	0xDEF668	ascii	mem,fabric,DF	AmdMemSp3PeimSsp: Failed to locate gAmdFabricTopologyServices2PpiGuid!
+8030V404.ROM	14612144	0xDEF6B0	ascii	DIMM	SPD data dump (Socket#%d::Channel#%d::Dimm#%d):
+8030V404.ROM	14612197	0xDEF6E5	ascii	DIMM,memory,mem,PMU	Memory PMU revision, RDIMM: 0x%04x, LRDIMM: 0x%04x
+8030V404.ROM	14612252	0xDEF71C	ascii	memory,mem	AmdMemSp3PeimSsp: BuildMemoryConfigInfoData FAILED!
+8030V404.ROM	14612312	0xDEF758	ascii	memory,mem	AmdMemSp3PeimSsp: Failed to install gAmdMemoryInitCompletePpiGuid!
+8030V404.ROM	14612380	0xDEF79C	ascii	DIMM	NVDIMM base = 0x%08x -> 
+8030V404.ROM	14612421	0xDEF7C5	ascii	memory,mem,train,training,PMU	Move memory PMU training failure info from APOB to HOB
+8030V404.ROM	14612480	0xDEF800	ascii	PMU	  PmuFailureSocket0Count = %d
+8030V404.ROM	14612512	0xDEF820	ascii	PMU	  PmuFailureSocket1Count = %d
+8030V404.ROM	14612544	0xDEF840	ascii	mem,train,training,PMU	gAmdMemPmuTrainingFailureHobGuid HOB Build fail
+8030V404.ROM	14612601	0xDEF879	ascii	memory,mem,train,training,PMU	Memory PMU training failure info HOB gAmdMemPmuTrainingFailureHobGuid created
+8030V404.ROM	14612780	0xDEF92C	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	14612836	0xDEF964	ascii	DDR	APOB Addr %x
+8030V404.ROM	14614420	0xDEFF94	utf16le	mem	AmdMemSspSp3Pei
+8030V404.ROM	14620064	0xDF15A0	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14620080	0xDF15B0	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	14655372	0xDF9F8C	ascii	memory,mem	AmdMemoryInfoHob NOT FOUND!!
+8030V404.ROM	14655404	0xDF9FAC	ascii	mem	MSR TOP_MEM2[63:32] is 0x%08x
+8030V404.ROM	14655436	0xDF9FCC	ascii	mem	MSR TOP_MEM2[31:0] is 0x%08x
+8030V404.ROM	14655608	0xDFA078	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14655624	0xDFA088	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	14656680	0xDFA4A8	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	14657820	0xDFA91C	ascii	CBS	CBS data exceed the boundary
+8030V404.ROM	14658000	0xDFA9D0	ascii	fabric	%a : FabricAllocateMmio : Socket %d , RB # %d
+8030V404.ROM	14658092	0xDFAA2C	ascii	fabric	%a : Try FabricAllocateMmio Below4G : Socket %d , RB # %d
+8030V404.ROM	14658376	0xDFAB48	ascii	DDR	NbioConfigureVerbTable: HdaBaseAddress = %x, CodecVerbTable = %x
+8030V404.ROM	14658444	0xDFAB8C	ascii	DDR	    ERROR::HdaBaseAddress == 0 || VerbTableAddress == NULL
+8030V404.ROM	14719008	0xE09820	ascii	speed	PcieSetSpeed
+8030V404.ROM	14719624	0xE09A88	ascii	train,training	//////// PCIe Training Data /////////
+8030V404.ROM	14719684	0xE09AC4	ascii	speed	Link Speed = %d
+8030V404.ROM	14720147	0xE09C93	ascii	speed	    LinkSpeedCapability - %d
+8030V404.ROM	14720892	0xE09F7C	ascii	train,training	-- set training success for NIC
+8030V404.ROM	14720928	0xE09FA0	ascii	train,training	-- set training success for BMC
+8030V404.ROM	14721088	0xE0A040	ascii	DDR	Read 0x%x from port %d using address 0x%x
+8030V404.ROM	14721132	0xE0A06C	ascii	train	Found early train link at Device %d, Function %d
+8030V404.ROM	14721324	0xE0A12C	ascii	DDR	addr: <%08x>, eqpre: <%d>
+8030V404.ROM	14722496	0xE0A5C0	ascii	SMU	Unable to locate SMU services
+8030V404.ROM	14722528	0xE0A5E0	ascii	speed	PCIE_LC_SPEED_CNTL = 0x%x
+8030V404.ROM	14722752	0xE0A6C0	ascii	DDR	  Port.Address = %x
+8030V404.ROM	14723028	0xE0A7D4	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14723112	0xE0A828	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	14724408	0xE0AD38	ascii	train,training	          Port Training - %a
+8030V404.ROM	14724528	0xE0ADB0	ascii	DDR	          PCI Address - %d:%d:%d
+8030V404.ROM	14724756	0xE0AE94	ascii	speed	          Speed   - %d
+8030V404.ROM	14724860	0xE0AEFC	ascii	speed	      EsmSpeedBump   - %d
+8030V404.ROM	14725640	0xE0B208	ascii	SMU	      SmuPresent     - %d
+8030V404.ROM	14725696	0xE0B240	ascii	DDR	      Host PCI Address - %d:%d:%d
+8030V404.ROM	14725880	0xE0B2F8	ascii	train,training	SetPCIeTrainingTimers: LinkResetToTrainingTime = %d LinkReceiverDetectionPolling = %d LinkL0Polling = %d
+8030V404.ROM	14726048	0xE0B3A0	ascii	SMU	SMU simulation is not enabled%d
+8030V404.ROM	14726269	0xE0B47D	ascii	speed	    maxLinkSpeedCap - %d
+8030V404.ROM	14726372	0xE0B4E4	ascii	SMU	Sending this Platform Descriptor to SMU...
+8030V404.ROM	14726416	0xE0B510	ascii	SMU	Sending this Ancillary Data to SMU...
+8030V404.ROM	14726552	0xE0B598	ascii	train	EarlyTrained state detected...
+8030V404.ROM	14726584	0xE0B5B8	ascii	train	EarlyTrainLink NOT FOUND
+8030V404.ROM	14726613	0xE0B5D5	ascii	train	EarlyTrainLink found at 0x%x
+8030V404.ROM	14727284	0xE0B874	ascii	train,training	DxioUpdatePortTrainingStatus
+8030V404.ROM	14727316	0xE0B894	ascii	train,training	  Training State for Device %d Function %d is 0x%x
+8030V404.ROM	14727368	0xE0B8C8	ascii	train,training	  linkTrainingState indicates SUCCESS
+8030V404.ROM	14727408	0xE0B8F0	ascii	train,training	  linkTrainingState indicates FAILURE
+8030V404.ROM	14727448	0xE0B918	ascii	train,training	Training failed on Device %x Function %x
+8030V404.ROM	14727492	0xE0B944	ascii	train,training	Training SUCCESS on Device %x Function %x
+8030V404.ROM	14727832	0xE0BA98	ascii	CBS	CBS data exceed the boundary
+8030V404.ROM	14728776	0xE0BE48	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	14728832	0xE0BE80	ascii	DDR	APOB Addr %x
+8030V404.ROM	14755132	0xE1253C	ascii	SMU	InstallSmuV11Ppi
+8030V404.ROM	14755188	0xE12574	ascii	SMU	DispatchSmuV11Callback
+8030V404.ROM	14755236	0xE125A4	ascii	SMU	SmuV11PeiEntry
+8030V404.ROM	14755252	0xE125B4	ascii	SMU	About to call  AmdNbioSmuEarlyInit
+8030V404.ROM	14755288	0xE125D8	ascii	SMU	SmuV11GetCoreTopologyOnDie
+8030V404.ROM	14755316	0xE125F4	ascii	SMU	SmuV11LaunchThread
+8030V404.ROM	14755336	0xE12608	ascii	SMU	AmdNbioSmuEarlyInit
+8030V404.ROM	14755536	0xE126D0	ascii	DF,SMU	SmuReadFuseByName
+8030V404.ROM	14755660	0xE1274C	ascii	DDR	AlignedAddress %x RealAddress %x
+8030V404.ROM	14755748	0xE127A4	ascii	DDR	Read SMN address %x 
+8030V404.ROM	14755872	0xE12820	ascii	SMU	SmuServiceRequest Entry
+8030V404.ROM	14755924	0xE12854	ascii	SMU	SmuServiceRequest Exit Status = %d
+8030V404.ROM	14755960	0xE12878	ascii	SMU	SmuDxioServiceRequest Entry
+8030V404.ROM	14756012	0xE128AC	ascii	SMU	SmuDxioServiceRequest Exit Status = %d
+8030V404.ROM	14756052	0xE128D4	ascii	SMU	SmuReadBrandString
+8030V404.ROM	14756072	0xE128E8	ascii	SMU	SmuRequestFail!!
+8030V404.ROM	14756116	0xE12914	ascii	SMU	SmuSetDownCoreRegister
+8030V404.ROM	14756216	0xE12978	ascii	SMU	SmuDisableSmt
+8030V404.ROM	14756248	0xE12998	ascii	SMU	SmuReadBistInfo
+8030V404.ROM	14756284	0xE129BC	ascii	SMU	%a BIST call failed to SMU
+8030V404.ROM	14756312	0xE129D8	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14756328	0xE129E8	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	14757372	0xE12DFC	ascii	SMU	NbioSmuServiceRequestV11 Enter
+8030V404.ROM	14757404	0xE12E1C	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+8030V404.ROM	14757528	0xE12E98	ascii	SMU	SMU Assert AccessFlags
+8030V404.ROM	14757552	0xE12EB0	ascii	SMU	NbioSmuServiceRequestV11 Exit
+8030V404.ROM	14757840	0xE12FD0	ascii	CBS	CBS data exceed the boundary
+8030V404.ROM	14757972	0xE13054	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	14758028	0xE1308C	ascii	DDR	APOB Addr %x
+8030V404.ROM	14759168	0xE13500	utf16le	SMU	SmuV11Pei
+8030V404.ROM	14761228	0xE13D0C	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14761472	0xE13E00	ascii	DDR	LogData Address: 0x%08x
+8030V404.ROM	14771284	0xE16454	ascii	SMU	  Locate Nbio Smu Services Ppi fail
+8030V404.ROM	14771656	0xE165C8	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14772164	0xE167C4	ascii	DF	Psp.C2PMbox.LockDFReg
+8030V404.ROM	14772288	0xE16840	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	14772344	0xE16878	ascii	DDR	APOB Addr %x
+8030V404.ROM	14772740	0xE16A04	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	14782516	0xE19034	ascii	SMU	  Locate Nbio Smu Services Ppi fail
+8030V404.ROM	14782724	0xE19104	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14783332	0xE19364	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	14783388	0xE1939C	ascii	DDR	APOB Addr %x
+8030V404.ROM	14783704	0xE194D8	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	14787612	0xE1A41C	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	14793816	0xE1BC58	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	14793872	0xE1BC90	ascii	DDR	APOB Addr %x
+8030V404.ROM	14794268	0xE1BE1C	ascii	APCB	Fail to get ApobApcbRecoveryFlag
+8030V404.ROM	14794304	0xE1BE40	ascii	APCB	GetApcbInstanceSsp
+8030V404.ROM	14794324	0xE1BE54	ascii	APCB	Fail to get ApobApcbInstance
+8030V404.ROM	14794356	0xE1BE74	ascii	DIMM,DF	Fail to get DimmCfgUpdatedFlag
+8030V404.ROM	14794388	0xE1BE94	ascii	DIMM,DF	DimmCfgUpdatedFlag %x
+8030V404.ROM	14821092	0xE226E4	ascii	fabric,AGESA	  AGESA set MMIO pair #%X, 0x%X0000 ~ 0x%XFFFF DstFabricID: 0x%X
+8030V404.ROM	14821160	0xE22728	ascii	fabric,AGESA	  AGESA set IO pair #%X, 0x%X000 ~ 0x%XFFF DstFabricID: 0x%X
+8030V404.ROM	14821224	0xE22768	ascii	DDR,fabric,AGESA	  AGESA set CfgAddrMap #%X, 0x%2X ~ 0x%2X DstFabricID: 0x%X
+8030V404.ROM	14822514	0xE22C72	ascii	AGESA	%pAGESA!V9
+8030V404.ROM	14822525	0xE22C7D	ascii	Rome	RomePI-SP3 1.0.0.L
+8030V404.ROM	14850192	0xE29890	utf16le	CBS	CbsBasePeiSSP
+8030V404.ROM	14861672	0xE2C568	utf16le	CBS	CbsBasePeiZP
+8030V404.ROM	14893048	0xE33FF8	utf16le	AGESA	AmiAgesaPei
+8030V404.ROM	14943952	0xE406D0	utf16le	mem	AmiTcgPlatformPeiBeforeMem
+8030V404.ROM	14948580	0xE418E4	utf16le	mem	AmiTcgPlatformPeiAfterMem
+8030V404.ROM	15081768	0xE62128	ascii	memory,mem	Memory installed twice
+8030V404.ROM	15081792	0xE62140	ascii	memory,mem	Memory not installed
+8030V404.ROM	15104500	0xE679F4	ascii	DF	#DF - Double Fault
+8030V404.ROM	15193252	0xE7D4A4	ascii	mem,DF	smembers Redfish:oem:MappingOut:DeviceList
+8030V404.ROM	15210936	0xE819B8	utf16le	fabric	TyanInitFabricResource
+8030V404.ROM	17470866	0x10A9592	ascii	DF	@FFFGFDF
+8030V404.ROM	17472988	0x10A9DDC	ascii	SMU	SMUFW Version
+8030V404.ROM	17498343	0x10B00E7	ascii	DF	FJIdFJO
+8030V404.ROM	17498470	0x10B0166	ascii	DF	2JdF0OuF
+8030V404.ROM	17543530	0x10BB16A	ascii	DRAM	HMAC Signature Key for PSP Data saved in DRAM
+8030V404.ROM	17543576	0x10BB198	ascii	DRAM	DRAM Encryption Key for PSP Data saved in DRAM
+8030V404.ROM	17826774	0x11003D6	ascii	DF	dF~?BAD
+8030V404.ROM	18881682	0x1201C92	ascii	DF	@FFFGFDF
+8030V404.ROM	18883804	0x12024DC	ascii	SMU	SMUFW Version
+8030V404.ROM	18909159	0x12087E7	ascii	DF	FJIdFJO
+8030V404.ROM	18909286	0x1208866	ascii	DF	2JdF0OuF
+8030V404.ROM	18954346	0x121386A	ascii	DRAM	HMAC Signature Key for PSP Data saved in DRAM
+8030V404.ROM	18954392	0x1213898	ascii	DRAM	DRAM Encryption Key for PSP Data saved in DRAM
+8030V404.ROM	19276758	0x12623D6	ascii	DF	dF~?BAD
+8030V404.ROM	22061180	0x150A07C	ascii	mem	BCBAMEMG
+8030V404.ROM	22065276	0x150B07C	ascii	DF	BCBADFG 
+8030V404.ROM	22069372	0x150C07C	ascii	mem	BCBAMEMG
+8030V404.ROM	23779919	0x16ADA4F	ascii	DF	dFK=6Y
+8030V404.ROM	23897626	0x16CA61A	ascii	DF	~)QdFd
+8030V404.ROM	24203656	0x1715188	ascii	DF	iDfHE}
+8030V404.ROM	24377435	0x173F85B	ascii	DF	 tDFmhs
+8030V404.ROM	24574985	0x176FC09	ascii	DF	ddfqL$
+8030V404.ROM	24630131	0x177D373	ascii	DF	GYwDf}1r}
+8030V404.ROM	24967326	0x17CF89E	ascii	DF	y=1~Df2Z
+8030V404.ROM	25495604	0x1850834	ascii	DF	+Df6nJ
+8030V404.ROM	25664609	0x1879C61	ascii	DF	CXdf'%
+8030V404.ROM	25696179	0x18817B3	ascii	DF	(G7EvKDF
+8030V404.ROM	26051049	0x18D81E9	ascii	HTC	mHtck*
+8030V404.ROM	26087293	0x18E0F7D	ascii	DF	#Df5Ci
+8030V404.ROM	26170371	0x18F5403	ascii	DF	2<dF%1,
+8030V404.ROM	30333764	0x1CEDB44	utf16le	memory,mem	MemoryTypeInformation
+8030V404.ROM	30333868	0x1CEDBAC	utf16le	memory,mem	PreviousMemoryTypeInformation
+8030V404.ROM	30348960	0x1CF16A0	utf16le	mem	AMIMemInfo
+8030V404.ROM	30348984	0x1CF16B8	utf16le	memory,mem	NBMemoryLength
+8030V404.ROM	30349604	0x1CF1924	utf16le	mem	MemDetect
+8030V404.ROM	30368520	0x1CF6308	ascii	SMU	  Locate Nbio Smu Services Ppi fail
+8030V404.ROM	30368796	0x1CF641C	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30369844	0x1CF6834	ascii	DDR	Set PSPADDR MSR for BSP 0x%lx
+8030V404.ROM	30370584	0x1CF6B18	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	30375596	0x1CF7EAC	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30376860	0x1CF839C	ascii	DDR	LogData Address: 0x%08x
+8030V404.ROM	30382356	0x1CF9914	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30388836	0x1CFB264	ascii	APCB	Fail to get ApobApcbRecoveryFlag
+8030V404.ROM	30388872	0x1CFB288	ascii	APCB	GetApcbInstanceSsp
+8030V404.ROM	30388892	0x1CFB29C	ascii	APCB	Fail to get ApobApcbInstance
+8030V404.ROM	30388924	0x1CFB2BC	ascii	DIMM,DF	Fail to get DimmCfgUpdatedFlag
+8030V404.ROM	30388956	0x1CFB2DC	ascii	DIMM,DF	DimmCfgUpdatedFlag %x
+8030V404.ROM	30389080	0x1CFB358	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30389136	0x1CFB390	ascii	DDR	APOB Addr %x
+8030V404.ROM	30408500	0x1CFFF34	ascii	DDR	 ApSyncFlagAddr %x
+8030V404.ROM	30408620	0x1CFFFAC	ascii	APCB	APCB_TOKEN_UID_ACTION_ON_BIST_FAILURE = %x
+8030V404.ROM	30409608	0x1D00388	ascii	SMU	    Can not locate SMU PPI
+8030V404.ROM	30409636	0x1D003A4	ascii	SMU	    SMU PPI returned an error
+8030V404.ROM	30409716	0x1D003F4	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30412504	0x1D00ED8	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30412560	0x1D00F10	ascii	DDR	APOB Addr %x
+8030V404.ROM	30414117	0x1D01525	ascii	memory,mem	[AMD MemRestore] Discard current memory context
+8030V404.ROM	30436796	0x1D06DBC	ascii	fabric,DF	  AmdFabricSspPeiInit Entry
+8030V404.ROM	30436828	0x1D06DDC	ascii	clock	    Clock Gating Init
+8030V404.ROM	30436936	0x1D06E48	ascii	fabric,DF	  AmdFabricSspPeiInit End
+8030V404.ROM	30436964	0x1D06E64	ascii	DF	  DF Hardware Assert Low: Socket %d, Die %d, InstanceID %d, Value %x
+8030V404.ROM	30437036	0x1D06EAC	ascii	DF	  DF Hardware Assert High: Socket %d, Die %d, InstanceID %d, Value %x
+8030V404.ROM	30437108	0x1D06EF4	ascii	clock	Performance Tracing disable medium grain clock gating
+8030V404.ROM	30437196	0x1D06F4C	ascii	fabric	 ERROR: Fabric scrub init failure! No supported SOC detected.
+8030V404.ROM	30437260	0x1D06F8C	ascii	DRAM	DRAM Regions count for scrubber Socket 0 has %d (DstSocketDramRegion[0]), Socket 1 has %d (DstSocketDramRegion[1]) 
+8030V404.ROM	30437380	0x1D07004	ascii	DRAM	    DramHoleControlOfPie[%d]=0x%08x Valid:%d DramHoleBase:0x%08x00_0000 
+8030V404.ROM	30437456	0x1D07050	ascii	DRAM	    DRAM Hole size:0x%08x00_0000
+8030V404.ROM	30437494	0x1D07076	ascii	DRAM	Combine DRAM regions for scrubber...
+8030V404.ROM	30437553	0x1D070B1	ascii	DRAM	ERROR: Merge DRAM regions failure.
+8030V404.ROM	30437592	0x1D070D8	ascii	DRAM	ERROR: Merge DRAM regions failure.
+8030V404.ROM	30437629	0x1D070FD	ascii	DRAM	ERROR: Failed to merge DRAM Regions to requested number of scrubber. Current=%d Requested=%d
+8030V404.ROM	30437725	0x1D0715D	ascii	DRAM	Merged DRAM Regions. Current=%d Requested=%d
+8030V404.ROM	30437772	0x1D0718C	utf16le	DRAM	END DramMapForScrubber
+8030V404.ROM	30437820	0x1D071BC	utf16le	DRAM	DramMapForScrubber
+8030V404.ROM	30437872	0x1D071F0	utf16le	DRAM	FINAL DramMapForScrubber
+8030V404.ROM	30437948	0x1D0723C	utf16le	DRAM	To program scrubber with FIANL DramMapForScrubber
+8030V404.ROM	30438136	0x1D072F8	ascii	DRAM	    DramScrubRate is set to 0x%x on Socket %d Die %d
+8030V404.ROM	30438192	0x1D07330	ascii	DRAM	MergeDramRegions Entry
+8030V404.ROM	30438276	0x1D07384	ascii	DRAM	MergeDramRegions Exit
+8030V404.ROM	30438528	0x1D07480	ascii	interleave	    System Interleave Mode detected is (%d) %s
+8030V404.ROM	30438580	0x1D074B4	ascii	DDR,fabric,DF	    %s[%d] Base/Limit: 0x%08X/0x%08X [0x%08X000_0000 ~ 0x%08XFFF_FFFF] Size:0x%08lX AddrRngVal:%d DstFabricID: 0x%02x (S%dFid%d) LgcyMmioHoleEn: %d IntLvNum[Sockets/Dies/Chan]: 0x%x/0x%x/0x%x IntlvAddrSel: 0x%x
+8030V404.ROM	30438797	0x1D0758D	ascii	DRAM	  RetrieveDramRegionMap DramMap Socket %d Die %d Instance %d MaxRegions %d
+8030V404.ROM	30438876	0x1D075DC	utf16le	DRAM	DramMap
+8030V404.ROM	30438892	0x1D075EC	ascii	DRAM,UMC,UMC	    DramScrubCsUmcSize: 0x%lX
+8030V404.ROM	30438964	0x1D07634	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30440136	0x1D07AC8	ascii	CBS	CBS data exceed the boundary
+8030V404.ROM	30440168	0x1D07AE8	ascii	fabric	FabricGnFreezeModuleQueuesOnError Option
+8030V404.ROM	30441204	0x1D07EF4	ascii	fabric	0123456789ABCDEF  FabricAllocateMmio v3
+8030V404.ROM	30441676	0x1D080CC	ascii	fabric	  FabricAllocateIo v3
+8030V404.ROM	30441784	0x1D08138	ascii	fabric	  FabricGetAvailableResource v3
+8030V404.ROM	30443064	0x1D08638	utf16le	fabric,DF	AmdFabricSspPei
+8030V404.ROM	30457164	0x1D0BD4C	ascii	SMU	InstallSmuV11Ppi
+8030V404.ROM	30457220	0x1D0BD84	ascii	SMU	DispatchSmuV11Callback
+8030V404.ROM	30457268	0x1D0BDB4	ascii	SMU	SmuV11PeiEntry
+8030V404.ROM	30457284	0x1D0BDC4	ascii	SMU	About to call  AmdNbioSmuEarlyInit
+8030V404.ROM	30457340	0x1D0BDFC	ascii	SMU	DispatchSmuCc6EarlyInitCallback
+8030V404.ROM	30457372	0x1D0BE1C	ascii	SMU	  SmuArg 0x%x, 0x%x, 0x%x, 0x%x, 0x%x, 0x%x
+8030V404.ROM	30457440	0x1D0BE60	ascii	SMU	AmdNbioSmuEarlyInit
+8030V404.ROM	30457640	0x1D0BF28	ascii	DF,SMU	SmuReadFuseByName
+8030V404.ROM	30457764	0x1D0BFA4	ascii	DDR	AlignedAddress %x RealAddress %x
+8030V404.ROM	30457852	0x1D0BFFC	ascii	DDR	Read SMN address %x 
+8030V404.ROM	30457976	0x1D0C078	ascii	SMU	SmuServiceRequest Entry
+8030V404.ROM	30458028	0x1D0C0AC	ascii	SMU	SmuServiceRequest Exit Status = %d
+8030V404.ROM	30458064	0x1D0C0D0	ascii	SMU	SmuDxioServiceRequest Entry
+8030V404.ROM	30458116	0x1D0C104	ascii	SMU	SmuDxioServiceRequest Exit Status = %d
+8030V404.ROM	30458156	0x1D0C12C	ascii	SMU	SmuReadBrandString
+8030V404.ROM	30458176	0x1D0C140	ascii	SMU	SmuRequestFail!!
+8030V404.ROM	30458220	0x1D0C16C	ascii	SMU	SmuSetDownCoreRegister
+8030V404.ROM	30458320	0x1D0C1D0	ascii	SMU	SmuDisableSmt
+8030V404.ROM	30458352	0x1D0C1F0	ascii	SMU	SmuReadBistInfo
+8030V404.ROM	30458388	0x1D0C214	ascii	SMU	%a BIST call failed to SMU
+8030V404.ROM	30458416	0x1D0C230	ascii	SMU	SmuV11GetCoreTopologyOnDie
+8030V404.ROM	30458444	0x1D0C24C	ascii	SMU	SmuV11LaunchThread
+8030V404.ROM	30458464	0x1D0C260	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30458480	0x1D0C270	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	30459448	0x1D0C638	ascii	SMU	NbioSmuServiceRequestV11 Enter
+8030V404.ROM	30459480	0x1D0C658	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+8030V404.ROM	30459604	0x1D0C6D4	ascii	SMU	Poll SMU Message Response until non-zero!! Current SMU Message Response 0x%x
+8030V404.ROM	30459684	0x1D0C724	ascii	SMU	After SMU Message Responded!!
+8030V404.ROM	30459716	0x1D0C744	ascii	SMU	SMU Assert AccessFlags
+8030V404.ROM	30459740	0x1D0C75C	ascii	SMU	NbioSmuServiceRequestV11 Exit
+8030V404.ROM	30460028	0x1D0C87C	ascii	CBS	CBS data exceed the boundary
+8030V404.ROM	30460160	0x1D0C900	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30460216	0x1D0C938	ascii	DDR	APOB Addr %x
+8030V404.ROM	30461536	0x1D0CE60	utf16le	SMU	SmuV11PeiGN
+8030V404.ROM	30513560	0x1D19998	ascii	speed	PcieSetSpeed
+8030V404.ROM	30513960	0x1D19B28	ascii	train,training	-- set training success for NIC
+8030V404.ROM	30513996	0x1D19B4C	ascii	train,training	-- set training success for BMC
+8030V404.ROM	30514140	0x1D19BDC	ascii	DDR	Read 0x%x from port %d using address 0x%x
+8030V404.ROM	30514184	0x1D19C08	ascii	train	Found early train link at Device %d, Function %d
+8030V404.ROM	30514547	0x1D19D73	ascii	speed	    LinkSpeedCapability - %d
+8030V404.ROM	30515904	0x1D1A2C0	ascii	train,training	//////// PCIe Training Data /////////
+8030V404.ROM	30515964	0x1D1A2FC	ascii	speed	Link Speed = %d
+8030V404.ROM	30516184	0x1D1A3D8	ascii	MPIO	MpioCfgBeforeReconfigCallbackAllPorts
+8030V404.ROM	30516256	0x1D1A420	ascii	DDR	addr: <%08x>, eqpre: <%d>
+8030V404.ROM	30517404	0x1D1A89C	ascii	SMU	Unable to locate SMU services
+8030V404.ROM	30517436	0x1D1A8BC	ascii	speed	PCIE_LC_SPEED_CNTL = 0x%x
+8030V404.ROM	30517780	0x1D1AA14	ascii	DDR	  Port.Address = %x
+8030V404.ROM	30518032	0x1D1AB10	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30518116	0x1D1AB64	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	30519328	0x1D1B020	ascii	train,training	          Port Training - %a
+8030V404.ROM	30519448	0x1D1B098	ascii	DDR	          PCI Address - %d:%d:%d
+8030V404.ROM	30519676	0x1D1B17C	ascii	speed	          Speed   - %d
+8030V404.ROM	30519724	0x1D1B1AC	ascii	speed	      EsmSpeedBump   - %d
+8030V404.ROM	30520492	0x1D1B4AC	ascii	SMU	      SmuPresent     - %d
+8030V404.ROM	30520548	0x1D1B4E4	ascii	DDR	      Host PCI Address - %d:%d:%d
+8030V404.ROM	30520728	0x1D1B598	ascii	train,training	SetPCIeTrainingTimers: LinkResetToTrainingTime = %d LinkReceiverDetectionPolling = %d LinkL0Polling = %d
+8030V404.ROM	30520896	0x1D1B640	ascii	SMU	SMU simulation is not enabled%d
+8030V404.ROM	30521524	0x1D1B8B4	ascii	train	EarlyTrained state detected...
+8030V404.ROM	30521556	0x1D1B8D4	ascii	train	EarlyTrainLink NOT FOUND
+8030V404.ROM	30521585	0x1D1B8F1	ascii	train	EarlyTrainLink found at 0x%x
+8030V404.ROM	30521909	0x1D1BA35	ascii	speed	    maxLinkSpeedCap - %d
+8030V404.ROM	30521934	0x1D1BA4E	ascii	speed	    targetLinkSpeed = %d
+8030V404.ROM	30522036	0x1D1BAB4	ascii	SMU	Sending this Platform Descriptor to SMU...
+8030V404.ROM	30522080	0x1D1BAE0	ascii	SMU	Sending this Ancillary Data to SMU...
+8030V404.ROM	30522244	0x1D1BB84	ascii	train,training	DxioUpdatePortTrainingStatus
+8030V404.ROM	30522276	0x1D1BBA4	ascii	train,training	  Training State for Device %d Function %d is 0x%x
+8030V404.ROM	30522328	0x1D1BBD8	ascii	train,training	  linkTrainingState indicates SUCCESS
+8030V404.ROM	30522368	0x1D1BC00	ascii	train,training	  linkTrainingState indicates FAILURE
+8030V404.ROM	30522408	0x1D1BC28	ascii	train,training	Training failed on Device %x Function %x
+8030V404.ROM	30522452	0x1D1BC54	ascii	train,training	Training SUCCESS on Device %x Function %x
+8030V404.ROM	30523064	0x1D1BEB8	ascii	SMU	Sending this Platform Descriptor back to SMU...
+8030V404.ROM	30523268	0x1D1BF84	ascii	CBS	CBS data exceed the boundary
+8030V404.ROM	30523768	0x1D1C178	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30523824	0x1D1C1B0	ascii	DDR	APOB Addr %x
+8030V404.ROM	30529756	0x1D1D8DC	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	30558176	0x1D247E0	ascii	PMU	NbioSdpMuxConfigureCallbackPpi
+8030V404.ROM	30558260	0x1D24834	ascii	memory,mem	AmdMemoryInfoHob NOT FOUND!!
+8030V404.ROM	30558292	0x1D24854	ascii	mem	MSR TOP_MEM2[63:32] is 0x%08x
+8030V404.ROM	30558324	0x1D24874	ascii	mem	MSR TOP_MEM2[31:0] is 0x%08x
+8030V404.ROM	30558496	0x1D24920	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30558512	0x1D24930	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	30559580	0x1D24D5C	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	30560716	0x1D251CC	ascii	CBS	CBS data exceed the boundary
+8030V404.ROM	30560896	0x1D25280	ascii	fabric	%a : FabricAllocateMmio : Socket %d , RB # %d
+8030V404.ROM	30561120	0x1D25360	ascii	DDR	NbioConfigureVerbTable: HdaBaseAddress = %x, CodecVerbTable = %x
+8030V404.ROM	30561188	0x1D253A4	ascii	DDR	    ERROR::HdaBaseAddress == 0 || VerbTableAddress == NULL
+8030V404.ROM	30573324	0x1D2830C	ascii	DDR	%a : IOMMU MMIO at address 0x%x for Socket 0x%x Silicon 0x%x
+8030V404.ROM	30573400	0x1D28358	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30573416	0x1D28368	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	30574416	0x1D28750	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	30596584	0x1D2DDE8	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30600924	0x1D2EEDC	ascii	SMU	NbioSmuServiceRequestV11 Enter
+8030V404.ROM	30600956	0x1D2EEFC	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+8030V404.ROM	30601080	0x1D2EF78	ascii	SMU	Poll SMU Message Response until non-zero!! Current SMU Message Response 0x%x
+8030V404.ROM	30601160	0x1D2EFC8	ascii	SMU	After SMU Message Responded!!
+8030V404.ROM	30601192	0x1D2EFE8	ascii	SMU	SMU Assert AccessFlags
+8030V404.ROM	30601216	0x1D2F000	ascii	SMU	NbioSmuServiceRequestV11 Exit
+8030V404.ROM	30601248	0x1D2F020	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	30619796	0x1D33894	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30623932	0x1D348BC	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	30624388	0x1D34A84	ascii	SMU	NbioSmuServiceRequestV11 Enter
+8030V404.ROM	30624420	0x1D34AA4	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+8030V404.ROM	30624548	0x1D34B24	ascii	SMU	Poll SMU Message Response until non-zero!! Current SMU Message Response 0x%x
+8030V404.ROM	30624628	0x1D34B74	ascii	SMU	After SMU Message Responded!!
+8030V404.ROM	30624660	0x1D34B94	ascii	SMU	SMU Assert AccessFlags
+8030V404.ROM	30624684	0x1D34BAC	ascii	SMU	NbioSmuServiceRequestV11 Exit
+8030V404.ROM	30624716	0x1D34BCC	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+8030V404.ROM	30641024	0x1D38B80	ascii	memory,mem	AmdMemSp3PeimSsp: BuildMemoryConfigInfoData!
+8030V404.ROM	30641072	0x1D38BB0	ascii	memory,mem	  Memory Channel Translation Table located
+8030V404.ROM	30641116	0x1D38BDC	ascii	mem	Successfully get  APOB_MEM_GENERAL_CONFIGURATION_INFO_TYPE of Socket#%d, Die#%d
+8030V404.ROM	30641200	0x1D38C30	ascii	mem	AmdMemSp3PeimSsp: Failed to allocate pool!
+8030V404.ROM	30641244	0x1D38C5C	ascii	mem	AmdMemSp3PeimSsp: Get started!
+8030V404.ROM	30641276	0x1D38C7C	ascii	DIMM	SPD data dump (Socket#%d::Channel#%d::Dimm#%d):
+8030V404.ROM	30641329	0x1D38CB1	ascii	DIMM,memory,mem,PMU	Memory PMU revision, RDIMM: 0x%04x, LRDIMM: 0x%04x
+8030V404.ROM	30641384	0x1D38CE8	ascii	memory,mem	AmdMemSp3PeimSsp: BuildMemoryConfigInfoData FAILED!
+8030V404.ROM	30641444	0x1D38D24	ascii	memory,mem	AmdMemSp3PeimSsp: Failed to install gAmdMemoryInitCompletePpiGuid!
+8030V404.ROM	30641512	0x1D38D68	ascii	DIMM	NVDIMM base = 0x%08x -> 
+8030V404.ROM	30641553	0x1D38D91	ascii	memory,mem,train,training,PMU	Move memory PMU training failure info from APOB to HOB
+8030V404.ROM	30641612	0x1D38DCC	ascii	PMU	  PmuFailureSocket0Count = %d
+8030V404.ROM	30641644	0x1D38DEC	ascii	PMU	  PmuFailureSocket1Count = %d
+8030V404.ROM	30641676	0x1D38E0C	ascii	mem,train,training,PMU	gAmdMemPmuTrainingFailureHobGuid HOB Build fail
+8030V404.ROM	30641733	0x1D38E45	ascii	memory,mem,train,training,PMU	Memory PMU training failure info HOB gAmdMemPmuTrainingFailureHobGuid created
+8030V404.ROM	30641812	0x1D38E94	ascii	mem	gAmdMemEventLogHobGuid HOB Build fail
+8030V404.ROM	30641853	0x1D38EBD	ascii	memory,mem	Memory event log HOB gAmdMemEventLogHobGuid created
+8030V404.ROM	30641909	0x1D38EF5	ascii	mem	mAmdMemEventLogHobReadyPpi published
+8030V404.ROM	30642976	0x1D39320	ascii	DDR	Set PSPADDR MSR for BSP 0x%lx
+8030V404.ROM	30643108	0x1D393A4	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30643164	0x1D393DC	ascii	DDR	APOB Addr %x
+8030V404.ROM	30643364	0x1D394A4	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	30644744	0x1D39A08	utf16le	mem	AmdMemSspSp3Pei
+8030V404.ROM	30680240	0x1D424B0	ascii	DDR	APOB Addr %x
+8030V404.ROM	30681072	0x1D427F0	ascii	fabric,AGESA	  AGESA set MMIO pair #%X, 0x%X0000 ~ 0x%XFFFF DstFabricID: 0x%X
+8030V404.ROM	30681140	0x1D42834	ascii	fabric,AGESA	  AGESA set IO pair #%X, 0x%X000 ~ 0x%XFFF DstFabricID: 0x%X
+8030V404.ROM	30681204	0x1D42874	ascii	DDR,fabric,AGESA	  AGESA set CfgAddrMap #%X, 0x%2X ~ 0x%2X DstFabricID: 0x%X
+8030V404.ROM	30681404	0x1D4293C	ascii	DDR	Set PSPADDR MSR for BSP 0x%lx
+8030V404.ROM	30681436	0x1D4295C	ascii	fabric	  FabricAllocateMmio v3
+8030V404.ROM	30684924	0x1D436FC	utf16le	mem	AmdMemChanXLatSspPei
+8030V404.ROM	30694596	0x1D45CC4	ascii	mem	  AmdMemSmbiosV2Pei Entry
+8030V404.ROM	30694656	0x1D45D00	ascii	memory,mem	  Memory Channel Translation Table located
+8030V404.ROM	30694700	0x1D45D2C	ascii	memory,mem	  Get MemoryInfo HOB
+8030V404.ROM	30694724	0x1D45D44	ascii	mem	  AmdMemSmbiosV2Pei Exit
+8030V404.ROM	30694752	0x1D45D60	ascii	AGESA	AGESA_TP:[%x]
+8030V404.ROM	30695800	0x1D46178	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30695856	0x1D461B0	ascii	DDR	APOB Addr %x
+8030V404.ROM	30696488	0x1D46428	ascii	DIMM	SPD Socket %d Channel %d Dimm %d: %08x
+8030V404.ROM	30696620	0x1D464AC	ascii	DIMM	Dummy Type 17 Created for Socket %d, Channel %d, Dimm %d
+8030V404.ROM	30696765	0x1D4653D	ascii	DIMM	Max Dimm = %dn
+8030V404.ROM	30696801	0x1D46561	ascii	DDR	Type 17 Entry address = %08x
+8030V404.ROM	30696889	0x1D465B9	ascii	DIMM	Constructing Dimm %d
+8030V404.ROM	30696932	0x1D465E4	ascii	memory,mem	BuildT19 AmdMemoryInfoHob->NumberOfDescriptor=%x
+8030V404.ROM	30696985	0x1D46619	ascii	mem	TotalMemSize=%x
+8030V404.ROM	30697081	0x1D46679	ascii	DDR	DmiBuffer->T19[%x].ExtStartingAddr=%16lX
+8030V404.ROM	30697125	0x1D466A5	ascii	DDR	DmiBuffer->T19[%x].ExtEndingAddr=%16lX
+8030V404.ROM	30697225	0x1D46709	ascii	DDR	DmiBuffer->T19[%x].StartingAddr=%08X
+8030V404.ROM	30697265	0x1D46731	ascii	DDR	DmiBuffer->T19[%x].EndingAddr=%08X
+8030V404.ROM	30697304	0x1D46758	ascii	memory,mem	WARNING!Data AmdMemoryInfoHob Not Ready
+8030V404.ROM	30697349	0x1D46785	ascii	DIMM	NVDIMM SLOT0_FWREV = %x, SLOT1_FWREV = %x
+8030V404.ROM	30697752	0x1D46918	utf16le	mem	AmdMemSmbiosV2SspPei
+8030V404.ROM	30699317	0x1D46F35	ascii	mem	AmdMemRestorePei Entry
+8030V404.ROM	30699349	0x1D46F55	ascii	memory,mem	[AMD MemRestore] Install callback to mark S3 completion by memory context restore
+8030V404.ROM	30699461	0x1D46FC5	ascii	mem	AmdMemRestorePei Exit
+8030V404.ROM	30699781	0x1D47105	ascii	mem	[AMD MemRestore] Sign off Mem restore boot
+8030V404.ROM	30700296	0x1D47308	utf16le	mem	AmdMemRestorePei
+8030V404.ROM	30706800	0x1D48C70	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30706856	0x1D48CA8	ascii	DDR	APOB Addr %x
+8030V404.ROM	30713292	0x1D4A5CC	ascii	DIMM,memory,mem	ABL Memory Test fail at Die = %d, Channel %d, Dimm %d
+8030V404.ROM	30713348	0x1D4A604	ascii	DIMM,memory,mem	Memory Healing BIST error at Die = %d, Channel %d, Dimm %d
+8030V404.ROM	30713412	0x1D4A644	ascii	DDR,DIMM,memory,mem	Memory Address Validation error at Die = %d, Channel %d, Dimm %d
+8030V404.ROM	30713481	0x1D4A689	ascii	UMC,UMC	Die %d MCA_DESTAT_UMC %d = %08x_%08x
+8030V404.ROM	30713521	0x1D4A6B1	ascii	UMC,UMC	Die %d MCA_SYND_UMC   %d = %08x_%08x
+8030V404.ROM	30713562	0x1D4A6DA	ascii	UMC,UMC	Machine Check Deferred Error at Die %d UMC %d
+8030V404.ROM	30713612	0x1D4A70C	ascii	DIMM	Issuing warm reset to map out bad DIMMs.
+8030V404.ROM	30714604	0x1D4AAEC	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30714660	0x1D4AB24	ascii	DDR	APOB Addr %x
+8030V404.ROM	30715197	0x1D4AD3D	ascii	memory,mem	[AMD MemRestore] Discard current memory context
+8030V404.ROM	30715712	0x1D4AF40	utf16le	mem	AmdMemTestExPei
+8030V404.ROM	30720712	0x1D4C2C8	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30720768	0x1D4C300	ascii	DDR	APOB Addr %x
+8030V404.ROM	30727288	0x1D4DC78	ascii	memory,mem	BuildHobInfo: BuildHobMemoryConfigInfoData!
+8030V404.ROM	30727400	0x1D4DCE8	ascii	mem	    MemRangeIndex: 0x%x
+8030V404.ROM	30727664	0x1D4DDF0	ascii	mem	    SizeOfMemInfoHob: 0x%x
+8030V404.ROM	30727692	0x1D4DE0C	ascii	memory,mem	BuildHobInfo: Failed to build gAmdMemoryInfoHobGuid Hob!
+8030V404.ROM	30727752	0x1D4DE48	ascii	memory,mem	BuildHobInfo: BuildHobMemoryConfigInfoData FAILED!
+8030V404.ROM	30728476	0x1D4E11C	utf16le	memory,mem	AmdMemoryHobInfoPeimV2
+8030V404.ROM	30729226	0x1D4E40A	ascii	AGESA	%pAGESA!V9
+8030V404.ROM	30729237	0x1D4E415	ascii	Milan	MilanPI-SP3 1.0.0.G
+8030V404.ROM	30735664	0x1D4FD30	ascii	NUMA,fabric,DF	Set PCD PcdAmdFabricCcxAsNumaDomain = %d
+8030V404.ROM	30735708	0x1D4FD5C	ascii	APBDIS	Set PCD PcdCfgApbDis = 1
+8030V404.ROM	30735736	0x1D4FD78	ascii	Pstate	Set PCD PcdCfgFixedSocPstate = %d
+8030V404.ROM	30735772	0x1D4FD9C	ascii	Fmax,Boost	Set PCD PcdAmdBoostFmax = %d
+8030V404.ROM	30735836	0x1D4FDDC	ascii	DF	Set PCD PcdDfCstateEnable = %d
+8030V404.ROM	30736448	0x1D50040	ascii	SMU	WorkloadProfileAfterSmuServicesCallback
+8030V404.ROM	30736564	0x1D500B4	ascii	DRAM,fabric,DF	Set PCD PcdAmdFabricDramScrubTime = 0
+8030V404.ROM	30736604	0x1D500DC	ascii	fabric,DF	Set PCD PcdAmdFabricEccScrubRedirection = 0
+8030V404.ROM	30736652	0x1D5010C	ascii	fabric,DF	Set PCD PcdAmdFabricEccScrubPoisoned = 0
+8030V404.ROM	30736696	0x1D50138	ascii	DF	Set PCD PcdDfCstateEnable = 0
+8030V404.ROM	30736728	0x1D50158	ascii	APCB	APCB_TOKEN_UID_WORKLOAD_PROFILE = %x
+8030V404.ROM	30737776	0x1D50570	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+8030V404.ROM	30737832	0x1D505A8	ascii	DDR	APOB Addr %x
+8030V404.ROM	30751184	0x1D539D0	utf16le	CBS	CbsBasePeiGN
+8030V404.ROM	30763390	0x1D5697E	ascii	PMU	8$CPMu
+8030V404.ROM	30816912	0x1D63A90	ascii	DF	#DF - Double Fault
+8030V404.ROM	30826184	0x1D65EC8	utf16le	AGESA	AmiAgesaPei
+8030V404.ROM	30889336	0x1D75578	utf16le	mem	AmiTcgPlatformPeiBeforeMem
+8030V404.ROM	30900372	0x1D78094	utf16le	mem	AmiTcgPlatformPeiAfterMem
+8030V404.ROM	31086748	0x1DA589C	ascii	memory,mem	Memory not installed
+8030V404.ROM	31086772	0x1DA58B4	ascii	memory,mem	Memory installed twice
+8030V404.ROM	31112532	0x1DABD54	ascii	DF	#DF - Double Fault
+8030V404.ROM	31218990	0x1DC5D2E	ascii	mem,DF	?jsmembers Redfish:oem:MappingOut:DeviceList
+8030V404.ROM	31239840	0x1DCAEA0	utf16le	fabric	OemInitFabricResource
+03_00DB9188_PEIM_86d70125-baa3-4296-a62f-602bebbb9081_DxeIpl.efi	13376	0x3440	utf16le	memory,mem	MemoryTypeInformation
+03_00DB9188_PEIM_86d70125-baa3-4296-a62f-602bebbb9081_DxeIpl.efi	13420	0x346C	utf16le	memory,mem	PreviousMemoryTypeInformation
+03_00DBFBA8_PEIM_15cf24a9-f9ab-46d0-8dcf-83664c632fd8_MemDetect.efi	4432	0x1150	utf16le	mem	AMIMemInfo
+03_00DBFBA8_PEIM_15cf24a9-f9ab-46d0-8dcf-83664c632fd8_MemDetect.efi	4456	0x1168	utf16le	memory,mem	NBMemoryLength
+03_00DC2168_PEIM_5f0cab3e-f820-4fd3-b5f1-4568ada0acc6_PiSmmCommunicationPei.efi	624	0x270	utf16le	DDR	AmiAcpiTableAddrS3
+03_00DC24D0_PEIM_993e9acb-288c-4788-87ea-09f7a15fd765_AmdCcxVhPei.efi	24016	0x5DD0	ascii	DDR	 ApSyncFlagAddr %x
+03_00DC24D0_PEIM_993e9acb-288c-4788-87ea-09f7a15fd765_AmdCcxVhPei.efi	26656	0x6820	ascii	SMU	    Can not locate SMU PPI
+03_00DC24D0_PEIM_993e9acb-288c-4788-87ea-09f7a15fd765_AmdCcxVhPei.efi	26684	0x683C	ascii	SMU	    SMU PPI returned an error
+03_00DC24D0_PEIM_993e9acb-288c-4788-87ea-09f7a15fd765_AmdCcxVhPei.efi	26716	0x685C	ascii	AGESA	AGESA_TP:[%x]
+03_00DC24D0_PEIM_993e9acb-288c-4788-87ea-09f7a15fd765_AmdCcxVhPei.efi	26840	0x68D8	ascii	DDR	APOB Addr %x
+03_00DC24D0_PEIM_993e9acb-288c-4788-87ea-09f7a15fd765_AmdCcxVhPei.efi	27217	0x6A51	ascii	memory,mem	[AMD MemRestore] Discard current memory context
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23616	0x5C40	ascii	fabric,DF	  AmdFabricSspPeiInit Entry
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23648	0x5C60	ascii	clock	    Clock Gating Init
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23740	0x5CBC	ascii	fabric,DF	  AmdFabricSspPeiInit End
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23768	0x5CD8	ascii	DF	  DF Hardware Assert Low: Socket %d, Die %d, InstanceID %d, Value %x
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23840	0x5D20	ascii	DF	  DF Hardware Assert High: Socket %d, Die %d, InstanceID %d, Value %x
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23912	0x5D68	ascii	DRAM	    DramScrubRate is set to 0x%x on Socket %d Die %d
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23968	0x5DA0	ascii	AGESA	AGESA_TP:[%x]
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	25136	0x6230	ascii	CBS	CBS data exceed the boundary
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	25168	0x6250	ascii	fabric	FabricSspFreezeModuleQueuesOnError Option
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	25212	0x627C	ascii	fabric	  FabricAllocateMmio v3
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	25664	0x6440	ascii	fabric	  FabricAllocateIo v3
+03_00DC99B8_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	25772	0x64AC	ascii	fabric	  FabricGetAvailableResource v3
+03_00DD0330_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	10560	0x2940	ascii	AGESA	AGESA_TP:[%x]
+03_00DD0330_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	13252	0x33C4	ascii	SMU	NbioSmuServiceRequestV11 Enter
+03_00DD0330_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	13284	0x33E4	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+03_00DD0330_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	13408	0x3460	ascii	SMU	SMU Assert AccessFlags
+03_00DD0330_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	13432	0x3478	ascii	SMU	NbioSmuServiceRequestV11 Exit
+03_00DD0330_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	13464	0x3498	ascii	fabric	  FabricAllocateMmio v3
+03_00DD0330_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	13920	0x3660	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+03_00DD3F40_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	28368	0x6ED0	ascii	AGESA	AGESA_TP:[%x]
+03_00DD3F40_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	31232	0x7A00	ascii	SMU	NbioSmuServiceRequestV11 Enter
+03_00DD3F40_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	31264	0x7A20	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+03_00DD3F40_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	31388	0x7A9C	ascii	SMU	SMU Assert AccessFlags
+03_00DD3F40_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	31412	0x7AB4	ascii	SMU	NbioSmuServiceRequestV11 Exit
+03_00DD3F40_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	31444	0x7AD4	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+03_00DDC7B0_PEIM_738ecae2-dbf9-4c00-a0f6-586f3a506139_FchMultiFchPei.efi	9024	0x2340	ascii	AGESA	AGESA_TP:[%x]
+03_00DDC7B0_PEIM_738ecae2-dbf9-4c00-a0f6-586f3a506139_FchMultiFchPei.efi	9040	0x2350	ascii	fabric	  FabricAllocateMmio v3
+03_00DDF1E0_PEIM_27b1960a-ee02-47a8-87b0-1222f119257f_FchTaishanPei.efi	26696	0x6848	ascii	AGESA	AGESA_TP:[%x]
+03_00DE6B80_PEIM_e79cc9da-1ed9-47b3-b95a-9c8fe9f2b333_AmdMbistSspPei.efi	4692	0x1254	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+03_00DE6B80_PEIM_e79cc9da-1ed9-47b3-b95a-9c8fe9f2b333_AmdMbistSspPei.efi	4748	0x128C	ascii	DDR	APOB Addr %x
+03_00DE8490_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	5400	0x1518	ascii	memory,mem	BuildHobInfo: BuildHobMemoryConfigInfoData!
+03_00DE8490_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	5512	0x1588	ascii	mem	    MemRangeIndex: 0x%x
+03_00DE8490_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	5776	0x1690	ascii	mem	    SizeOfMemInfoHob: 0x%x
+03_00DE8490_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	5804	0x16AC	ascii	memory,mem	BuildHobInfo: Failed to build gAmdMemoryInfoHobGuid Hob!
+03_00DE8490_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	5864	0x16E8	ascii	memory,mem	BuildHobInfo: BuildHobMemoryConfigInfoData FAILED!
+03_00DE9D38_PEIM_46233426-744e-4763-958d-44b1200b320a_AmdMemoryHobInfoPeim.efi	2896	0xB50	ascii	mem	    MemRangeIndex: 0x%x
+03_00DE9D38_PEIM_46233426-744e-4763-958d-44b1200b320a_AmdMemoryHobInfoPeim.efi	3160	0xC58	ascii	mem	    SizeOfMemInfoHob: 0x%x
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	8688	0x21F0	ascii	mem	  AmdMemSmbiosV2Pei Entry
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	8748	0x222C	ascii	memory,mem	  Memory Channel Translation Table located
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	8792	0x2258	ascii	memory,mem	  Get MemoryInfo HOB
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	8816	0x2270	ascii	mem	  AmdMemSmbiosV2Pei Exit
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	8844	0x228C	ascii	AGESA	AGESA_TP:[%x]
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9044	0x2354	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9100	0x238C	ascii	DDR	APOB Addr %x
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9496	0x2518	ascii	AGESA	      AgesaReadSpd Entry
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9524	0x2534	ascii	DIMM	       PlatformDimmSpdRead Exit
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10516	0x2914	ascii	DIMM	SPD Socket %d Channel %d Dimm %d: %08x
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10572	0x294C	ascii	DRAM,DIMM,memory,mem	Asymmetric DIMM, DramDensityRatio = %d, MemorySize = %x
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10632	0x2988	ascii	DIMM	Dummy Type 17 Created for Socket %d, Channel %d, Dimm %d
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10777	0x2A19	ascii	DIMM	Max Dimm = %dn
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10813	0x2A3D	ascii	DDR	Type 17 Entry address = %08x
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10901	0x2A95	ascii	DIMM	Constructing Dimm %d
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10944	0x2AC0	ascii	memory,mem	BuildT19 AmdMemoryInfoHob->NumberOfDescriptor=%x
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10997	0x2AF5	ascii	mem	TotalMemSize=%x
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11093	0x2B55	ascii	DDR	DmiBuffer->T19[%x].ExtStartingAddr=%16lX
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11137	0x2B81	ascii	DDR	DmiBuffer->T19[%x].ExtEndingAddr=%16lX
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11181	0x2BAD	ascii	DDR	DmiBuffer->T19[%x].StartingAddr=%16lX
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11221	0x2BD5	ascii	DDR	DmiBuffer->T19[%x].EndingAddr=%16lX
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11261	0x2BFD	ascii	DDR	DmiBuffer->T19[%x].StartingAddr=%08X
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11301	0x2C25	ascii	DDR	DmiBuffer->T19[%x].EndingAddr=%08X
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11396	0x2C84	ascii	memory,mem	WARNING!Data AmdMemoryInfoHob Not Ready
+03_00DEAAD8_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11441	0x2CB1	ascii	DIMM	NVDIMM SLOT0_FWREV = %x, SLOT1_FWREV = %x
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7012	0x1B64	ascii	memory,mem	AmdMemSp3PeimSsp: BuildMemoryConfigInfoData!
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7060	0x1B94	ascii	memory,mem	  Memory Channel Translation Table located
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7104	0x1BC0	ascii	mem	Successfully get  APOB_MEM_GENERAL_CONFIGURATION_INFO_TYPE of Socket#%d, Die#%d
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7188	0x1C14	ascii	mem	AmdMemSp3PeimSsp: Failed to allocate pool!
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7232	0x1C40	ascii	mem	AmdMemSp3PeimSsp: Get started!
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7264	0x1C60	ascii	mem,fabric,DF	AmdMemSp3PeimSsp: Failed to locate gAmdFabricTopologyServices2PpiGuid!
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7336	0x1CA8	ascii	DIMM	SPD data dump (Socket#%d::Channel#%d::Dimm#%d):
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7389	0x1CDD	ascii	DIMM,memory,mem,PMU	Memory PMU revision, RDIMM: 0x%04x, LRDIMM: 0x%04x
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7444	0x1D14	ascii	memory,mem	AmdMemSp3PeimSsp: BuildMemoryConfigInfoData FAILED!
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7504	0x1D50	ascii	memory,mem	AmdMemSp3PeimSsp: Failed to install gAmdMemoryInitCompletePpiGuid!
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7572	0x1D94	ascii	DIMM	NVDIMM base = 0x%08x -> 
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7613	0x1DBD	ascii	memory,mem,train,training,PMU	Move memory PMU training failure info from APOB to HOB
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7672	0x1DF8	ascii	PMU	  PmuFailureSocket0Count = %d
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7704	0x1E18	ascii	PMU	  PmuFailureSocket1Count = %d
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7736	0x1E38	ascii	mem,train,training,PMU	gAmdMemPmuTrainingFailureHobGuid HOB Build fail
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7793	0x1E71	ascii	memory,mem,train,training,PMU	Memory PMU training failure info HOB gAmdMemPmuTrainingFailureHobGuid created
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	7972	0x1F24	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+03_00DED968_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	8028	0x1F5C	ascii	DDR	APOB Addr %x
+03_00DEFFC8_PEIM_fd022ae6-cf36-42f8-e360-2309237257b9_AmdNbioIOMMUSSPPei.efi	5488	0x1570	ascii	AGESA	AGESA_TP:[%x]
+03_00DEFFC8_PEIM_fd022ae6-cf36-42f8-e360-2309237257b9_AmdNbioIOMMUSSPPei.efi	5504	0x1580	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	33428	0x8294	ascii	memory,mem	AmdMemoryInfoHob NOT FOUND!!
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	33460	0x82B4	ascii	mem	MSR TOP_MEM2[63:32] is 0x%08x
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	33492	0x82D4	ascii	mem	MSR TOP_MEM2[31:0] is 0x%08x
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	33664	0x8380	ascii	AGESA	AGESA_TP:[%x]
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	33680	0x8390	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	34736	0x87B0	ascii	fabric	  FabricAllocateMmio v3
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	35876	0x8C24	ascii	CBS	CBS data exceed the boundary
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	36056	0x8CD8	ascii	fabric	%a : FabricAllocateMmio : Socket %d , RB # %d
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	36148	0x8D34	ascii	fabric	%a : Try FabricAllocateMmio Below4G : Socket %d , RB # %d
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	36432	0x8E50	ascii	DDR	NbioConfigureVerbTable: HdaBaseAddress = %x, CodecVerbTable = %x
+03_00DF1C90_PEIM_a67a75d2-ccce-49c1-1bcd-61c310527e89_AmdNbioBaseSspPei.efi	36500	0x8E94	ascii	DDR	    ERROR::HdaBaseAddress == 0 || VerbTableAddress == NULL
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	59296	0xE7A0	ascii	speed	PcieSetSpeed
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	59912	0xEA08	ascii	train,training	//////// PCIe Training Data /////////
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	59972	0xEA44	ascii	speed	Link Speed = %d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	60435	0xEC13	ascii	speed	    LinkSpeedCapability - %d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	61180	0xEEFC	ascii	train,training	-- set training success for NIC
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	61216	0xEF20	ascii	train,training	-- set training success for BMC
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	61376	0xEFC0	ascii	DDR	Read 0x%x from port %d using address 0x%x
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	61420	0xEFEC	ascii	train	Found early train link at Device %d, Function %d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	61612	0xF0AC	ascii	DDR	addr: <%08x>, eqpre: <%d>
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	62784	0xF540	ascii	SMU	Unable to locate SMU services
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	62816	0xF560	ascii	speed	PCIE_LC_SPEED_CNTL = 0x%x
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	63040	0xF640	ascii	DDR	  Port.Address = %x
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	63316	0xF754	ascii	AGESA	AGESA_TP:[%x]
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	63400	0xF7A8	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	64696	0xFCB8	ascii	train,training	          Port Training - %a
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	64816	0xFD30	ascii	DDR	          PCI Address - %d:%d:%d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	65044	0xFE14	ascii	speed	          Speed   - %d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	65148	0xFE7C	ascii	speed	      EsmSpeedBump   - %d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	65928	0x10188	ascii	SMU	      SmuPresent     - %d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	65984	0x101C0	ascii	DDR	      Host PCI Address - %d:%d:%d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	66168	0x10278	ascii	train,training	SetPCIeTrainingTimers: LinkResetToTrainingTime = %d LinkReceiverDetectionPolling = %d LinkL0Polling = %d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	66336	0x10320	ascii	SMU	SMU simulation is not enabled%d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	66557	0x103FD	ascii	speed	    maxLinkSpeedCap - %d
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	66660	0x10464	ascii	SMU	Sending this Platform Descriptor to SMU...
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	66704	0x10490	ascii	SMU	Sending this Ancillary Data to SMU...
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	66840	0x10518	ascii	train	EarlyTrained state detected...
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	66872	0x10538	ascii	train	EarlyTrainLink NOT FOUND
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	66901	0x10555	ascii	train	EarlyTrainLink found at 0x%x
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	67572	0x107F4	ascii	train,training	DxioUpdatePortTrainingStatus
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	67604	0x10814	ascii	train,training	  Training State for Device %d Function %d is 0x%x
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	67656	0x10848	ascii	train,training	  linkTrainingState indicates SUCCESS
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	67696	0x10870	ascii	train,training	  linkTrainingState indicates FAILURE
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	67736	0x10898	ascii	train,training	Training failed on Device %x Function %x
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	67780	0x108C4	ascii	train,training	Training SUCCESS on Device %x Function %x
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	68120	0x10A18	ascii	CBS	CBS data exceed the boundary
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	69064	0x10DC8	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+03_00DFAFE0_PEIM_21be6180-733a-443b-df46-41c008047687_AmdNbioPciePei.efi	69120	0x10E00	ascii	DDR	APOB Addr %x
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	23920	0x5D70	ascii	SMU	InstallSmuV11Ppi
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	23976	0x5DA8	ascii	SMU	DispatchSmuV11Callback
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24024	0x5DD8	ascii	SMU	SmuV11PeiEntry
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24040	0x5DE8	ascii	SMU	About to call  AmdNbioSmuEarlyInit
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24076	0x5E0C	ascii	SMU	SmuV11GetCoreTopologyOnDie
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24104	0x5E28	ascii	SMU	SmuV11LaunchThread
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24124	0x5E3C	ascii	SMU	AmdNbioSmuEarlyInit
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24324	0x5F04	ascii	DF,SMU	SmuReadFuseByName
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24448	0x5F80	ascii	DDR	AlignedAddress %x RealAddress %x
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24536	0x5FD8	ascii	DDR	Read SMN address %x 
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24660	0x6054	ascii	SMU	SmuServiceRequest Entry
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24712	0x6088	ascii	SMU	SmuServiceRequest Exit Status = %d
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24748	0x60AC	ascii	SMU	SmuDxioServiceRequest Entry
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24800	0x60E0	ascii	SMU	SmuDxioServiceRequest Exit Status = %d
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24840	0x6108	ascii	SMU	SmuReadBrandString
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24860	0x611C	ascii	SMU	SmuRequestFail!!
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	24904	0x6148	ascii	SMU	SmuSetDownCoreRegister
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	25004	0x61AC	ascii	SMU	SmuDisableSmt
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	25036	0x61CC	ascii	SMU	SmuReadBistInfo
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	25072	0x61F0	ascii	SMU	%a BIST call failed to SMU
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	25100	0x620C	ascii	AGESA	AGESA_TP:[%x]
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	25116	0x621C	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	26160	0x6630	ascii	SMU	NbioSmuServiceRequestV11 Enter
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	26192	0x6650	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	26316	0x66CC	ascii	SMU	SMU Assert AccessFlags
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	26340	0x66E4	ascii	SMU	NbioSmuServiceRequestV11 Exit
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	26628	0x6804	ascii	CBS	CBS data exceed the boundary
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	26760	0x6888	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+03_00E0C740_PEIM_841c04a6-a8b5-49d8-b65d-86cdb36d4416_SmuV11Pei.efi	26816	0x68C0	ascii	DDR	APOB Addr %x
+03_00E13528_PEIM_1b06c65d-466e-35c9-154d-4d91bc4b9f8f_AmdPspDtpmPei.efi	1932	0x78C	ascii	AGESA	AGESA_TP:[%x]
+03_00E13528_PEIM_1b06c65d-466e-35c9-154d-4d91bc4b9f8f_AmdPspDtpmPei.efi	2176	0x880	ascii	DDR	LogData Address: 0x%08x
+03_00E14260_PEIM_0c556bff-b16a-439d-a3ec-1164378e2c2a_AmdPspPeiV2.efi	8552	0x2168	ascii	SMU	  Locate Nbio Smu Services Ppi fail
+03_00E14260_PEIM_0c556bff-b16a-439d-a3ec-1164378e2c2a_AmdPspPeiV2.efi	8924	0x22DC	ascii	AGESA	AGESA_TP:[%x]
+03_00E14260_PEIM_0c556bff-b16a-439d-a3ec-1164378e2c2a_AmdPspPeiV2.efi	9432	0x24D8	ascii	DF	Psp.C2PMbox.LockDFReg
+03_00E14260_PEIM_0c556bff-b16a-439d-a3ec-1164378e2c2a_AmdPspPeiV2.efi	9556	0x2554	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+03_00E14260_PEIM_0c556bff-b16a-439d-a3ec-1164378e2c2a_AmdPspPeiV2.efi	9612	0x258C	ascii	DDR	APOB Addr %x
+03_00E14260_PEIM_0c556bff-b16a-439d-a3ec-1164378e2c2a_AmdPspPeiV2.efi	10008	0x2718	ascii	fabric	  FabricAllocateMmio v3
+03_00E170C0_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	7928	0x1EF8	ascii	SMU	  Locate Nbio Smu Services Ppi fail
+03_00E170C0_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	8136	0x1FC8	ascii	AGESA	AGESA_TP:[%x]
+03_00E170C0_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	8744	0x2228	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+03_00E170C0_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	8800	0x2260	ascii	DDR	APOB Addr %x
+03_00E170C0_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	9116	0x239C	ascii	fabric	  FabricAllocateMmio v3
+03_00E19B78_PEIM_e4cdf1a7-7659-491b-9079-b961e0e486fb_AmdPspPsbDisablePei.efi	2124	0x84C	ascii	AGESA	AGESA_TP:[%x]
+03_00E1A878_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5000	0x1388	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+03_00E1A878_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5056	0x13C0	ascii	DDR	APOB Addr %x
+03_00E1A878_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5452	0x154C	ascii	APCB	Fail to get ApobApcbRecoveryFlag
+03_00E1A878_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5488	0x1570	ascii	APCB	GetApcbInstanceSsp
+03_00E1A878_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5508	0x1584	ascii	APCB	Fail to get ApobApcbInstance
+03_00E1A878_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5540	0x15A4	ascii	DIMM,DF	Fail to get DimmCfgUpdatedFlag
+03_00E1A878_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5572	0x15C4	ascii	DIMM,DF	DimmCfgUpdatedFlag %x
+03_00E1C368_PEIM_3e905f4d-4ab9-f1ce-9359-56a247b3eb79_AmdSocSp3RmPei.efi	25400	0x6338	ascii	fabric,AGESA	  AGESA set MMIO pair #%X, 0x%X0000 ~ 0x%XFFFF DstFabricID: 0x%X
+03_00E1C368_PEIM_3e905f4d-4ab9-f1ce-9359-56a247b3eb79_AmdSocSp3RmPei.efi	25468	0x637C	ascii	fabric,AGESA	  AGESA set IO pair #%X, 0x%X000 ~ 0x%XFFF DstFabricID: 0x%X
+03_00E1C368_PEIM_3e905f4d-4ab9-f1ce-9359-56a247b3eb79_AmdSocSp3RmPei.efi	25532	0x63BC	ascii	DDR,fabric,AGESA	  AGESA set CfgAddrMap #%X, 0x%2X ~ 0x%2X DstFabricID: 0x%X
+03_00E22AA0_PEIM_70456853-d70e-496c-b6b1-cf88a30be1a9_AmdVersionPei.efi	414	0x19E	ascii	AGESA	%pAGESA!V9
+03_00E22AA0_PEIM_70456853-d70e-496c-b6b1-cf88a30be1a9_AmdVersionPei.efi	425	0x1A9	ascii	Rome	RomePI-SP3 1.0.0.L
+03_00E5F998_PEIM_e9dd7f62-25ec-4f9d-a4ab-aad20bf59a10_StatusCodePei.efi	10076	0x275C	ascii	memory,mem	Memory installed twice
+03_00E5F998_PEIM_e9dd7f62-25ec-4f9d-a4ab-aad20bf59a10_StatusCodePei.efi	10100	0x2774	ascii	memory,mem	Memory not installed
+03_00E649C0_PEIM_f7fde4a6-294c-493c-b50f-9734553bb757_CapsuleX64.efi	12304	0x3010	ascii	DF	#DF - Double Fault
+03_00E7CCC8_PEIM_51c9df0f-21b9-1015-9151-12872f032a51_HardwareHealthManagementPei.efi	1924	0x784	ascii	mem,DF	smembers Redfish:oem:MappingOut:DeviceList
+07_01CE9E18_PEIM_86d70125-baa3-4296-a62f-602bebbb9081_DxeIpl.efi	15572	0x3CD4	utf16le	memory,mem	MemoryTypeInformation
+07_01CE9E18_PEIM_86d70125-baa3-4296-a62f-602bebbb9081_DxeIpl.efi	15676	0x3D3C	utf16le	memory,mem	PreviousMemoryTypeInformation
+07_01CF0968_PEIM_15cf24a9-f9ab-46d0-8dcf-83664c632fd8_MemDetect.efi	3296	0xCE0	utf16le	mem	AMIMemInfo
+07_01CF0968_PEIM_15cf24a9-f9ab-46d0-8dcf-83664c632fd8_MemDetect.efi	3320	0xCF8	utf16le	memory,mem	NBMemoryLength
+07_01CF3620_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	11392	0x2C80	ascii	SMU	  Locate Nbio Smu Services Ppi fail
+07_01CF3620_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	11668	0x2D94	ascii	AGESA	AGESA_TP:[%x]
+07_01CF3620_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	12716	0x31AC	ascii	DDR	Set PSPADDR MSR for BSP 0x%lx
+07_01CF3620_PEIM_b0649250-512b-41ab-8608-fe0757311b8b_AmdPspPeiV2Ssp.efi	13456	0x3490	ascii	fabric	  FabricAllocateMmio v3
+07_01CF7020_PEIM_1b06c65d-466e-35c9-154d-4d91bc4b9f8f_AmdPspDtpmPei.efi	3636	0xE34	ascii	AGESA	AGESA_TP:[%x]
+07_01CF7020_PEIM_1b06c65d-466e-35c9-154d-4d91bc4b9f8f_AmdPspDtpmPei.efi	4900	0x1324	ascii	DDR	LogData Address: 0x%08x
+07_01CF8608_PEIM_e4cdf1a7-7659-491b-9079-b961e0e486fb_AmdPspPsbDisablePei.efi	4788	0x12B4	ascii	AGESA	AGESA_TP:[%x]
+07_01CF9B10_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5884	0x16FC	ascii	APCB	Fail to get ApobApcbRecoveryFlag
+07_01CF9B10_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5920	0x1720	ascii	APCB	GetApcbInstanceSsp
+07_01CF9B10_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5940	0x1734	ascii	APCB	Fail to get ApobApcbInstance
+07_01CF9B10_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	5972	0x1754	ascii	DIMM,DF	Fail to get DimmCfgUpdatedFlag
+07_01CF9B10_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	6004	0x1774	ascii	DIMM,DF	DimmCfgUpdatedFlag %x
+07_01CF9B10_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	6128	0x17F0	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01CF9B10_PEIM_158e2079-23f3-4e83-8a35-657a76408c0a_ApobSspPei.efi	6184	0x1828	ascii	DDR	APOB Addr %x
+07_01CFB6F8_PEIM_e947cbdb-858a-423e-95f6-019d1814de2a_AmdCcxZen3Pei.efi	18296	0x4778	ascii	DDR	 ApSyncFlagAddr %x
+07_01CFB6F8_PEIM_e947cbdb-858a-423e-95f6-019d1814de2a_AmdCcxZen3Pei.efi	18416	0x47F0	ascii	APCB	APCB_TOKEN_UID_ACTION_ON_BIST_FAILURE = %x
+07_01CFB6F8_PEIM_e947cbdb-858a-423e-95f6-019d1814de2a_AmdCcxZen3Pei.efi	19404	0x4BCC	ascii	SMU	    Can not locate SMU PPI
+07_01CFB6F8_PEIM_e947cbdb-858a-423e-95f6-019d1814de2a_AmdCcxZen3Pei.efi	19432	0x4BE8	ascii	SMU	    SMU PPI returned an error
+07_01CFB6F8_PEIM_e947cbdb-858a-423e-95f6-019d1814de2a_AmdCcxZen3Pei.efi	19512	0x4C38	ascii	AGESA	AGESA_TP:[%x]
+07_01CFB6F8_PEIM_e947cbdb-858a-423e-95f6-019d1814de2a_AmdCcxZen3Pei.efi	22300	0x571C	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01CFB6F8_PEIM_e947cbdb-858a-423e-95f6-019d1814de2a_AmdCcxZen3Pei.efi	22356	0x5754	ascii	DDR	APOB Addr %x
+07_01CFB6F8_PEIM_e947cbdb-858a-423e-95f6-019d1814de2a_AmdCcxZen3Pei.efi	23913	0x5D69	ascii	memory,mem	[AMD MemRestore] Discard current memory context
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	21736	0x54E8	ascii	fabric,DF	  AmdFabricSspPeiInit Entry
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	21768	0x5508	ascii	clock	    Clock Gating Init
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	21876	0x5574	ascii	fabric,DF	  AmdFabricSspPeiInit End
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	21904	0x5590	ascii	DF	  DF Hardware Assert Low: Socket %d, Die %d, InstanceID %d, Value %x
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	21976	0x55D8	ascii	DF	  DF Hardware Assert High: Socket %d, Die %d, InstanceID %d, Value %x
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22048	0x5620	ascii	clock	Performance Tracing disable medium grain clock gating
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22136	0x5678	ascii	fabric	 ERROR: Fabric scrub init failure! No supported SOC detected.
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22200	0x56B8	ascii	DRAM	DRAM Regions count for scrubber Socket 0 has %d (DstSocketDramRegion[0]), Socket 1 has %d (DstSocketDramRegion[1]) 
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22320	0x5730	ascii	DRAM	    DramHoleControlOfPie[%d]=0x%08x Valid:%d DramHoleBase:0x%08x00_0000 
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22396	0x577C	ascii	DRAM	    DRAM Hole size:0x%08x00_0000
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22434	0x57A2	ascii	DRAM	Combine DRAM regions for scrubber...
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22493	0x57DD	ascii	DRAM	ERROR: Merge DRAM regions failure.
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22532	0x5804	ascii	DRAM	ERROR: Merge DRAM regions failure.
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22569	0x5829	ascii	DRAM	ERROR: Failed to merge DRAM Regions to requested number of scrubber. Current=%d Requested=%d
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22665	0x5889	ascii	DRAM	Merged DRAM Regions. Current=%d Requested=%d
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22712	0x58B8	utf16le	DRAM	END DramMapForScrubber
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22760	0x58E8	utf16le	DRAM	DramMapForScrubber
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22812	0x591C	utf16le	DRAM	FINAL DramMapForScrubber
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	22888	0x5968	utf16le	DRAM	To program scrubber with FIANL DramMapForScrubber
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23076	0x5A24	ascii	DRAM	    DramScrubRate is set to 0x%x on Socket %d Die %d
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23132	0x5A5C	ascii	DRAM	MergeDramRegions Entry
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23216	0x5AB0	ascii	DRAM	MergeDramRegions Exit
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23468	0x5BAC	ascii	interleave	    System Interleave Mode detected is (%d) %s
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23520	0x5BE0	ascii	DDR,fabric,DF	    %s[%d] Base/Limit: 0x%08X/0x%08X [0x%08X000_0000 ~ 0x%08XFFF_FFFF] Size:0x%08lX AddrRngVal:%d DstFabricID: 0x%02x (S%dFid%d) LgcyMmioHoleEn: %d IntLvNum[Sockets/Dies/Chan]: 0x%x/0x%x/0x%x IntlvAddrSel: 0x%x
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23737	0x5CB9	ascii	DRAM	  RetrieveDramRegionMap DramMap Socket %d Die %d Instance %d MaxRegions %d
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23816	0x5D08	utf16le	DRAM	DramMap
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23832	0x5D18	ascii	DRAM,UMC,UMC	    DramScrubCsUmcSize: 0x%lX
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	23904	0x5D60	ascii	AGESA	AGESA_TP:[%x]
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	25076	0x61F4	ascii	CBS	CBS data exceed the boundary
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	25108	0x6214	ascii	fabric	FabricGnFreezeModuleQueuesOnError Option
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	26144	0x6620	ascii	fabric	0123456789ABCDEF  FabricAllocateMmio v3
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	26616	0x67F8	ascii	fabric	  FabricAllocateIo v3
+07_01D01858_PEIM_fe72846d-6c19-4237-9052-9c693cf409e3_AmdFabricSspPei.efi	26724	0x6864	ascii	fabric	  FabricGetAvailableResource v3
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	13912	0x3658	ascii	SMU	InstallSmuV11Ppi
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	13968	0x3690	ascii	SMU	DispatchSmuV11Callback
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14016	0x36C0	ascii	SMU	SmuV11PeiEntry
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14032	0x36D0	ascii	SMU	About to call  AmdNbioSmuEarlyInit
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14088	0x3708	ascii	SMU	DispatchSmuCc6EarlyInitCallback
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14120	0x3728	ascii	SMU	  SmuArg 0x%x, 0x%x, 0x%x, 0x%x, 0x%x, 0x%x
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14188	0x376C	ascii	SMU	AmdNbioSmuEarlyInit
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14388	0x3834	ascii	DF,SMU	SmuReadFuseByName
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14512	0x38B0	ascii	DDR	AlignedAddress %x RealAddress %x
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14600	0x3908	ascii	DDR	Read SMN address %x 
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14724	0x3984	ascii	SMU	SmuServiceRequest Entry
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14776	0x39B8	ascii	SMU	SmuServiceRequest Exit Status = %d
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14812	0x39DC	ascii	SMU	SmuDxioServiceRequest Entry
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14864	0x3A10	ascii	SMU	SmuDxioServiceRequest Exit Status = %d
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14904	0x3A38	ascii	SMU	SmuReadBrandString
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14924	0x3A4C	ascii	SMU	SmuRequestFail!!
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	14968	0x3A78	ascii	SMU	SmuSetDownCoreRegister
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	15068	0x3ADC	ascii	SMU	SmuDisableSmt
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	15100	0x3AFC	ascii	SMU	SmuReadBistInfo
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	15136	0x3B20	ascii	SMU	%a BIST call failed to SMU
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	15164	0x3B3C	ascii	SMU	SmuV11GetCoreTopologyOnDie
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	15192	0x3B58	ascii	SMU	SmuV11LaunchThread
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	15212	0x3B6C	ascii	AGESA	AGESA_TP:[%x]
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	15228	0x3B7C	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16196	0x3F44	ascii	SMU	NbioSmuServiceRequestV11 Enter
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16228	0x3F64	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16352	0x3FE0	ascii	SMU	Poll SMU Message Response until non-zero!! Current SMU Message Response 0x%x
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16432	0x4030	ascii	SMU	After SMU Message Responded!!
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16464	0x4050	ascii	SMU	SMU Assert AccessFlags
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16488	0x4068	ascii	SMU	NbioSmuServiceRequestV11 Exit
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16776	0x4188	ascii	CBS	CBS data exceed the boundary
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16908	0x420C	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01D08668_PEIM_fb4e2da5-c336-45b3-a976-c9b35376d2e0_SmuV11PeiGN.efi	16964	0x4244	ascii	DDR	APOB Addr %x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	51824	0xCA70	ascii	speed	PcieSetSpeed
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	52224	0xCC00	ascii	train,training	-- set training success for NIC
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	52260	0xCC24	ascii	train,training	-- set training success for BMC
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	52404	0xCCB4	ascii	DDR	Read 0x%x from port %d using address 0x%x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	52448	0xCCE0	ascii	train	Found early train link at Device %d, Function %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	52811	0xCE4B	ascii	speed	    LinkSpeedCapability - %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	54168	0xD398	ascii	train,training	//////// PCIe Training Data /////////
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	54228	0xD3D4	ascii	speed	Link Speed = %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	54448	0xD4B0	ascii	MPIO	MpioCfgBeforeReconfigCallbackAllPorts
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	54520	0xD4F8	ascii	DDR	addr: <%08x>, eqpre: <%d>
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	55668	0xD974	ascii	SMU	Unable to locate SMU services
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	55700	0xD994	ascii	speed	PCIE_LC_SPEED_CNTL = 0x%x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	56044	0xDAEC	ascii	DDR	  Port.Address = %x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	56296	0xDBE8	ascii	AGESA	AGESA_TP:[%x]
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	56380	0xDC3C	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	57592	0xE0F8	ascii	train,training	          Port Training - %a
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	57712	0xE170	ascii	DDR	          PCI Address - %d:%d:%d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	57940	0xE254	ascii	speed	          Speed   - %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	57988	0xE284	ascii	speed	      EsmSpeedBump   - %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	58756	0xE584	ascii	SMU	      SmuPresent     - %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	58812	0xE5BC	ascii	DDR	      Host PCI Address - %d:%d:%d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	58992	0xE670	ascii	train,training	SetPCIeTrainingTimers: LinkResetToTrainingTime = %d LinkReceiverDetectionPolling = %d LinkL0Polling = %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	59160	0xE718	ascii	SMU	SMU simulation is not enabled%d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	59788	0xE98C	ascii	train	EarlyTrained state detected...
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	59820	0xE9AC	ascii	train	EarlyTrainLink NOT FOUND
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	59849	0xE9C9	ascii	train	EarlyTrainLink found at 0x%x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60173	0xEB0D	ascii	speed	    maxLinkSpeedCap - %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60198	0xEB26	ascii	speed	    targetLinkSpeed = %d
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60300	0xEB8C	ascii	SMU	Sending this Platform Descriptor to SMU...
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60344	0xEBB8	ascii	SMU	Sending this Ancillary Data to SMU...
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60508	0xEC5C	ascii	train,training	DxioUpdatePortTrainingStatus
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60540	0xEC7C	ascii	train,training	  Training State for Device %d Function %d is 0x%x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60592	0xECB0	ascii	train,training	  linkTrainingState indicates SUCCESS
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60632	0xECD8	ascii	train,training	  linkTrainingState indicates FAILURE
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60672	0xED00	ascii	train,training	Training failed on Device %x Function %x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	60716	0xED2C	ascii	train,training	Training SUCCESS on Device %x Function %x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	61328	0xEF90	ascii	SMU	Sending this Platform Descriptor back to SMU...
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	61532	0xF05C	ascii	CBS	CBS data exceed the boundary
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	62032	0xF250	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01D0CE88_PEIM_3057f0e9-1617-4d16-9740-424a48d34b63_AmdNbioPciePei.efi	62088	0xF288	ascii	DDR	APOB Addr %x
+07_01D1CAC0_PEIM_dbafed06-a439-4166-b051-c1c5339bc3ba_AmdNbioIOAPICPei.efi	3508	0xDB4	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	27568	0x6BB0	ascii	PMU	NbioSdpMuxConfigureCallbackPpi
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	27652	0x6C04	ascii	memory,mem	AmdMemoryInfoHob NOT FOUND!!
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	27684	0x6C24	ascii	mem	MSR TOP_MEM2[63:32] is 0x%08x
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	27716	0x6C44	ascii	mem	MSR TOP_MEM2[31:0] is 0x%08x
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	27888	0x6CF0	ascii	AGESA	AGESA_TP:[%x]
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	27904	0x6D00	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	28972	0x712C	ascii	fabric	  FabricAllocateMmio v3
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	30108	0x759C	ascii	CBS	CBS data exceed the boundary
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	30288	0x7650	ascii	fabric	%a : FabricAllocateMmio : Socket %d , RB # %d
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	30512	0x7730	ascii	DDR	NbioConfigureVerbTable: HdaBaseAddress = %x, CodecVerbTable = %x
+07_01D1DBC8_PEIM_0ca995f8-17d4-4402-bd37-ee4da6229751_AmdNbioBaseGnPei.efi	30580	0x7774	ascii	DDR	    ERROR::HdaBaseAddress == 0 || VerbTableAddress == NULL
+07_01D258C8_PEIM_fd022ae6-cf36-42f8-e360-2309237257b9_AmdNbioIOMMUGNPei.efi	10696	0x29C8	ascii	DDR	%a : IOMMU MMIO at address 0x%x for Socket 0x%x Silicon 0x%x
+07_01D258C8_PEIM_fd022ae6-cf36-42f8-e360-2309237257b9_AmdNbioIOMMUGNPei.efi	10772	0x2A14	ascii	AGESA	AGESA_TP:[%x]
+07_01D258C8_PEIM_fd022ae6-cf36-42f8-e360-2309237257b9_AmdNbioIOMMUGNPei.efi	10788	0x2A24	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+07_01D258C8_PEIM_fd022ae6-cf36-42f8-e360-2309237257b9_AmdNbioIOMMUGNPei.efi	11788	0x2E0C	ascii	fabric	  FabricAllocateMmio v3
+07_01D28DE0_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	20384	0x4FA0	ascii	AGESA	AGESA_TP:[%x]
+07_01D28DE0_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	24724	0x6094	ascii	SMU	NbioSmuServiceRequestV11 Enter
+07_01D28DE0_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	24756	0x60B4	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+07_01D28DE0_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	24880	0x6130	ascii	SMU	Poll SMU Message Response until non-zero!! Current SMU Message Response 0x%x
+07_01D28DE0_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	24960	0x6180	ascii	SMU	After SMU Message Responded!!
+07_01D28DE0_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	24992	0x61A0	ascii	SMU	SMU Assert AccessFlags
+07_01D28DE0_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	25016	0x61B8	ascii	SMU	NbioSmuServiceRequestV11 Exit
+07_01D28DE0_PEIM_21073ef1-ff66-41ff-9bf4-a3e936db1901_FchHuashanPei.efi	25048	0x61D8	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	14120	0x3728	ascii	AGESA	AGESA_TP:[%x]
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	18256	0x4750	ascii	fabric	  FabricAllocateMmio v3
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	18712	0x4918	ascii	SMU	NbioSmuServiceRequestV11 Enter
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	18744	0x4938	ascii	SMU	NbioSmuServiceRequestV11 INVALID!!
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	18872	0x49B8	ascii	SMU	Poll SMU Message Response until non-zero!! Current SMU Message Response 0x%x
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	18952	0x4A08	ascii	SMU	After SMU Message Responded!!
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	18984	0x4A28	ascii	SMU	SMU Assert AccessFlags
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	19008	0x4A40	ascii	SMU	NbioSmuServiceRequestV11 Exit
+07_01D300F0_PEIM_aab5438c-f15b-4def-b61a-5280b62bfb58_FchHuashanMultiFchPei.efi	19040	0x4A60	ascii	DDR	  R S3 SAVE Script: Address 0x%08x, Width 0x%08x 
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15324	0x3BDC	ascii	memory,mem	AmdMemSp3PeimSsp: BuildMemoryConfigInfoData!
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15372	0x3C0C	ascii	memory,mem	  Memory Channel Translation Table located
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15416	0x3C38	ascii	mem	Successfully get  APOB_MEM_GENERAL_CONFIGURATION_INFO_TYPE of Socket#%d, Die#%d
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15500	0x3C8C	ascii	mem	AmdMemSp3PeimSsp: Failed to allocate pool!
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15544	0x3CB8	ascii	mem	AmdMemSp3PeimSsp: Get started!
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15576	0x3CD8	ascii	DIMM	SPD data dump (Socket#%d::Channel#%d::Dimm#%d):
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15629	0x3D0D	ascii	DIMM,memory,mem,PMU	Memory PMU revision, RDIMM: 0x%04x, LRDIMM: 0x%04x
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15684	0x3D44	ascii	memory,mem	AmdMemSp3PeimSsp: BuildMemoryConfigInfoData FAILED!
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15744	0x3D80	ascii	memory,mem	AmdMemSp3PeimSsp: Failed to install gAmdMemoryInitCompletePpiGuid!
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15812	0x3DC4	ascii	DIMM	NVDIMM base = 0x%08x -> 
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15853	0x3DED	ascii	memory,mem,train,training,PMU	Move memory PMU training failure info from APOB to HOB
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15912	0x3E28	ascii	PMU	  PmuFailureSocket0Count = %d
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15944	0x3E48	ascii	PMU	  PmuFailureSocket1Count = %d
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	15976	0x3E68	ascii	mem,train,training,PMU	gAmdMemPmuTrainingFailureHobGuid HOB Build fail
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	16033	0x3EA1	ascii	memory,mem,train,training,PMU	Memory PMU training failure info HOB gAmdMemPmuTrainingFailureHobGuid created
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	16112	0x3EF0	ascii	mem	gAmdMemEventLogHobGuid HOB Build fail
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	16153	0x3F19	ascii	memory,mem	Memory event log HOB gAmdMemEventLogHobGuid created
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	16209	0x3F51	ascii	mem	mAmdMemEventLogHobReadyPpi published
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	17276	0x437C	ascii	DDR	Set PSPADDR MSR for BSP 0x%lx
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	17408	0x4400	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	17464	0x4438	ascii	DDR	APOB Addr %x
+07_01D34F18_PEIM_70f582f8-1d71-4480-a64e-9755f5a9e225_AmdMemSspSp3Pei.efi	17664	0x4500	ascii	fabric	  FabricAllocateMmio v3
+07_01D39A38_PEIM_d2a639e3-4ea3-9cd9-7280-379f2bd3f959_AmdSocSp3GnPei.efi	35360	0x8A20	ascii	DDR	APOB Addr %x
+07_01D39A38_PEIM_d2a639e3-4ea3-9cd9-7280-379f2bd3f959_AmdSocSp3GnPei.efi	36192	0x8D60	ascii	fabric,AGESA	  AGESA set MMIO pair #%X, 0x%X0000 ~ 0x%XFFFF DstFabricID: 0x%X
+07_01D39A38_PEIM_d2a639e3-4ea3-9cd9-7280-379f2bd3f959_AmdSocSp3GnPei.efi	36260	0x8DA4	ascii	fabric,AGESA	  AGESA set IO pair #%X, 0x%X000 ~ 0x%XFFF DstFabricID: 0x%X
+07_01D39A38_PEIM_d2a639e3-4ea3-9cd9-7280-379f2bd3f959_AmdSocSp3GnPei.efi	36324	0x8DE4	ascii	DDR,fabric,AGESA	  AGESA set CfgAddrMap #%X, 0x%2X ~ 0x%2X DstFabricID: 0x%X
+07_01D39A38_PEIM_d2a639e3-4ea3-9cd9-7280-379f2bd3f959_AmdSocSp3GnPei.efi	36524	0x8EAC	ascii	DDR	Set PSPADDR MSR for BSP 0x%lx
+07_01D39A38_PEIM_d2a639e3-4ea3-9cd9-7280-379f2bd3f959_AmdSocSp3GnPei.efi	36556	0x8ECC	ascii	fabric	  FabricAllocateMmio v3
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9488	0x2510	ascii	mem	  AmdMemSmbiosV2Pei Entry
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9548	0x254C	ascii	memory,mem	  Memory Channel Translation Table located
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9592	0x2578	ascii	memory,mem	  Get MemoryInfo HOB
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9616	0x2590	ascii	mem	  AmdMemSmbiosV2Pei Exit
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	9644	0x25AC	ascii	AGESA	AGESA_TP:[%x]
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10692	0x29C4	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	10748	0x29FC	ascii	DDR	APOB Addr %x
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11380	0x2C74	ascii	DIMM	SPD Socket %d Channel %d Dimm %d: %08x
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11512	0x2CF8	ascii	DIMM	Dummy Type 17 Created for Socket %d, Channel %d, Dimm %d
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11657	0x2D89	ascii	DIMM	Max Dimm = %dn
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11693	0x2DAD	ascii	DDR	Type 17 Entry address = %08x
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11781	0x2E05	ascii	DIMM	Constructing Dimm %d
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11824	0x2E30	ascii	memory,mem	BuildT19 AmdMemoryInfoHob->NumberOfDescriptor=%x
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11877	0x2E65	ascii	mem	TotalMemSize=%x
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	11973	0x2EC5	ascii	DDR	DmiBuffer->T19[%x].ExtStartingAddr=%16lX
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	12017	0x2EF1	ascii	DDR	DmiBuffer->T19[%x].ExtEndingAddr=%16lX
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	12117	0x2F55	ascii	DDR	DmiBuffer->T19[%x].StartingAddr=%08X
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	12157	0x2F7D	ascii	DDR	DmiBuffer->T19[%x].EndingAddr=%08X
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	12196	0x2FA4	ascii	memory,mem	WARNING!Data AmdMemoryInfoHob Not Ready
+07_01D43738_PEIM_296088b0-5ad7-46b7-a42b-004c2a0f00bb_AmdMemSmbiosV2SspPei.efi	12241	0x2FD1	ascii	DIMM	NVDIMM SLOT0_FWREV = %x, SLOT1_FWREV = %x
+07_01D46958_PEIM_4b6e1294-08d2-4131-83e4-14be9fcd42c1_AmdMemRestorePei.efi	1433	0x599	ascii	mem	AmdMemRestorePei Entry
+07_01D46958_PEIM_4b6e1294-08d2-4131-83e4-14be9fcd42c1_AmdMemRestorePei.efi	1465	0x5B9	ascii	memory,mem	[AMD MemRestore] Install callback to mark S3 completion by memory context restore
+07_01D46958_PEIM_4b6e1294-08d2-4131-83e4-14be9fcd42c1_AmdMemRestorePei.efi	1577	0x629	ascii	mem	AmdMemRestorePei Exit
+07_01D46958_PEIM_4b6e1294-08d2-4131-83e4-14be9fcd42c1_AmdMemRestorePei.efi	1897	0x769	ascii	mem	[AMD MemRestore] Sign off Mem restore boot
+07_01D47340_PEIM_e79cc9da-1ed9-47b3-b95a-9c8fe9f2b333_AmdMbistSspPei.efi	6344	0x18C8	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01D47340_PEIM_e79cc9da-1ed9-47b3-b95a-9c8fe9f2b333_AmdMbistSspPei.efi	6400	0x1900	ascii	DDR	APOB Addr %x
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	5624	0x15F8	ascii	DIMM,memory,mem	ABL Memory Test fail at Die = %d, Channel %d, Dimm %d
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	5680	0x1630	ascii	DIMM,memory,mem	Memory Healing BIST error at Die = %d, Channel %d, Dimm %d
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	5744	0x1670	ascii	DDR,DIMM,memory,mem	Memory Address Validation error at Die = %d, Channel %d, Dimm %d
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	5813	0x16B5	ascii	UMC,UMC	Die %d MCA_DESTAT_UMC %d = %08x_%08x
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	5853	0x16DD	ascii	UMC,UMC	Die %d MCA_SYND_UMC   %d = %08x_%08x
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	5894	0x1706	ascii	UMC,UMC	Machine Check Deferred Error at Die %d UMC %d
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	5944	0x1738	ascii	DIMM	Issuing warm reset to map out bad DIMMs.
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	6936	0x1B18	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	6992	0x1B50	ascii	DDR	APOB Addr %x
+07_01D48F48_PEIM_60ac9815-473a-4fc5-8bc2-dfa13ebd1bc4_AmdMemTestExPei.efi	7529	0x1D69	ascii	memory,mem	[AMD MemRestore] Discard current memory context
+07_01D4AF70_PEIM_a5c02c56-19a7-43b5-a0d0-04518a1ca69e_AmdErrorPei.efi	4864	0x1300	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01D4AF70_PEIM_a5c02c56-19a7-43b5-a0d0-04518a1ca69e_AmdErrorPei.efi	4920	0x1338	ascii	DDR	APOB Addr %x
+07_01D4C558_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	5832	0x16C8	ascii	memory,mem	BuildHobInfo: BuildHobMemoryConfigInfoData!
+07_01D4C558_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	5944	0x1738	ascii	mem	    MemRangeIndex: 0x%x
+07_01D4C558_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	6208	0x1840	ascii	mem	    SizeOfMemInfoHob: 0x%x
+07_01D4C558_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	6236	0x185C	ascii	memory,mem	BuildHobInfo: Failed to build gAmdMemoryInfoHobGuid Hob!
+07_01D4C558_PEIM_b670e168-bd14-4d33-86b0-e632848403f1_AmdMemoryHobInfoPeimV2.efi	6296	0x1898	ascii	memory,mem	BuildHobInfo: BuildHobMemoryConfigInfoData FAILED!
+07_01D4E160_PEIM_70456853-d70e-496c-b6b1-cf88a30be1a9_AmdVersionPei.efi	630	0x276	ascii	AGESA	%pAGESA!V9
+07_01D4E160_PEIM_70456853-d70e-496c-b6b1-cf88a30be1a9_AmdVersionPei.efi	641	0x281	ascii	Milan	MilanPI-SP3 1.0.0.G
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	5800	0x16A8	ascii	NUMA,fabric,DF	Set PCD PcdAmdFabricCcxAsNumaDomain = %d
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	5844	0x16D4	ascii	APBDIS	Set PCD PcdCfgApbDis = 1
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	5872	0x16F0	ascii	Pstate	Set PCD PcdCfgFixedSocPstate = %d
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	5908	0x1714	ascii	Fmax,Boost	Set PCD PcdAmdBoostFmax = %d
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	5972	0x1754	ascii	DF	Set PCD PcdDfCstateEnable = %d
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	6584	0x19B8	ascii	SMU	WorkloadProfileAfterSmuServicesCallback
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	6700	0x1A2C	ascii	DRAM,fabric,DF	Set PCD PcdAmdFabricDramScrubTime = 0
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	6740	0x1A54	ascii	fabric,DF	Set PCD PcdAmdFabricEccScrubRedirection = 0
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	6788	0x1A84	ascii	fabric,DF	Set PCD PcdAmdFabricEccScrubPoisoned = 0
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	6832	0x1AB0	ascii	DF	Set PCD PcdDfCstateEnable = 0
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	6864	0x1AD0	ascii	APCB	APCB_TOKEN_UID_WORKLOAD_PROFILE = %x
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	7912	0x1EE8	ascii	DDR	ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x
+07_01D4E630_PEIM_dbb799c4-be4a-4bcc-a04e-ab724dd1a23b_WorkloadProfileGnPei.efi	7968	0x1F20	ascii	DDR	APOB Addr %x
+07_01D562B8_PEIM_de3e049c-a218-4891-7469-4fc0ae853298_AmdCpmGpioInitPeim.efi	1682	0x692	ascii	PMU	8$CPMu
+07_01D5E050_PEIM_edadeb9d-ddba-48bd-9d22-c1c169c8c5c6_CpuMpPei.efi	23052	0x5A0C	ascii	DF	#DF - Double Fault
+07_01DA3670_PEIM_e9dd7f62-25ec-4f9d-a4ab-aad20bf59a10_StatusCodePei.efi	8696	0x21F8	ascii	memory,mem	Memory not installed
+07_01DA3670_PEIM_e9dd7f62-25ec-4f9d-a4ab-aad20bf59a10_StatusCodePei.efi	8720	0x2210	ascii	memory,mem	Memory installed twice
+07_01DA8770_PEIM_f7fde4a6-294c-493c-b50f-9734553bb757_CapsuleX64.efi	13760	0x35C0	ascii	DF	#DF - Double Fault
+07_01DC5420_PEIM_51c9df0f-21b9-1015-9151-12872f032a51_HardwareHealthManagementPei.efi	2230	0x8B6	ascii	mem,DF	?jsmembers Redfish:oem:MappingOut:DeviceList

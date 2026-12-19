@@ -1,0 +1,2603 @@
+{
+  "source": "G:\\7R13UbuntuSSH\\work\\s8030-bios-v404\\evidence\\uefi_extract\\decompressed\\modules\\d015E80D8_section_000C40C8_DRIVER_526f13b1-ebfa-4101-a2d7-82208877e1b7_SmuV11DxeGN.efi",
+  "processor": "metapc",
+  "imagebase": 0,
+  "entry": 1184,
+  "is_64bit": true,
+  "segments": [
+    {
+      "start": 0,
+      "end": 768,
+      "name": "HEADER",
+      "class": "DATA",
+      "perm": 0,
+      "bitness": 2
+    },
+    {
+      "start": 768,
+      "end": 28928,
+      "name": ".text",
+      "class": "CODE",
+      "perm": 5,
+      "bitness": 2
+    },
+    {
+      "start": 28928,
+      "end": 41984,
+      "name": ".data",
+      "class": "DATA",
+      "perm": 6,
+      "bitness": 2
+    },
+    {
+      "start": 41984,
+      "end": 43008,
+      "name": "seg003",
+      "class": "DATA",
+      "perm": 4,
+      "bitness": 2
+    },
+    {
+      "start": 43008,
+      "end": 44032,
+      "name": ".xdata",
+      "class": "DATA",
+      "perm": 4,
+      "bitness": 2
+    },
+    {
+      "start": 44032,
+      "end": 44288,
+      "name": ".reloc",
+      "class": "DATA",
+      "perm": 4,
+      "bitness": 2
+    },
+    {
+      "start": 44288,
+      "end": 45056,
+      "name": "GAP",
+      "class": "DATA",
+      "perm": 6,
+      "bitness": 2
+    }
+  ],
+  "functions": [
+    {
+      "start": 768,
+      "end": 797,
+      "name": "sub_300",
+      "flags": 21504
+    },
+    {
+      "start": 800,
+      "end": 817,
+      "name": "sub_320",
+      "flags": 21504
+    },
+    {
+      "start": 832,
+      "end": 892,
+      "name": "sub_340",
+      "flags": 21504
+    },
+    {
+      "start": 992,
+      "end": 1031,
+      "name": "sub_3E0",
+      "flags": 21504
+    },
+    {
+      "start": 1040,
+      "end": 1047,
+      "name": "sub_410",
+      "flags": 21504
+    },
+    {
+      "start": 1072,
+      "end": 1079,
+      "name": "sub_430",
+      "flags": 21504
+    },
+    {
+      "start": 1088,
+      "end": 1092,
+      "name": "sub_440",
+      "flags": 21504
+    },
+    {
+      "start": 1104,
+      "end": 1111,
+      "name": "sub_450",
+      "flags": 21504
+    },
+    {
+      "start": 1120,
+      "end": 1124,
+      "name": "sub_460",
+      "flags": 21504
+    },
+    {
+      "start": 1136,
+      "end": 1140,
+      "name": "sub_470",
+      "flags": 21504
+    },
+    {
+      "start": 1152,
+      "end": 1156,
+      "name": "sub_480",
+      "flags": 21504
+    },
+    {
+      "start": 1184,
+      "end": 1261,
+      "name": "_ModuleEntryPoint",
+      "flags": 21504
+    },
+    {
+      "start": 1264,
+      "end": 1785,
+      "name": "sub_4F0",
+      "flags": 21520
+    },
+    {
+      "start": 1788,
+      "end": 3134,
+      "name": "sub_6FC",
+      "flags": 21520
+    },
+    {
+      "start": 3136,
+      "end": 4761,
+      "name": "sub_C40",
+      "flags": 21520
+    },
+    {
+      "start": 4764,
+      "end": 5474,
+      "name": "sub_129C",
+      "flags": 21504
+    },
+    {
+      "start": 5476,
+      "end": 5692,
+      "name": "sub_1564",
+      "flags": 21504
+    },
+    {
+      "start": 5692,
+      "end": 6601,
+      "name": "sub_163C",
+      "flags": 21520
+    },
+    {
+      "start": 6604,
+      "end": 6615,
+      "name": "sub_19CC",
+      "flags": 21504
+    },
+    {
+      "start": 6616,
+      "end": 7041,
+      "name": "sub_19D8",
+      "flags": 21504
+    },
+    {
+      "start": 7044,
+      "end": 7128,
+      "name": "sub_1B84",
+      "flags": 21504
+    },
+    {
+      "start": 7128,
+      "end": 7216,
+      "name": "sub_1BD8",
+      "flags": 21504
+    },
+    {
+      "start": 7216,
+      "end": 7350,
+      "name": "sub_1C30",
+      "flags": 21504
+    },
+    {
+      "start": 7352,
+      "end": 7693,
+      "name": "sub_1CB8",
+      "flags": 21504
+    },
+    {
+      "start": 7696,
+      "end": 8298,
+      "name": "sub_1E10",
+      "flags": 21520
+    },
+    {
+      "start": 8300,
+      "end": 8554,
+      "name": "sub_206C",
+      "flags": 21504
+    },
+    {
+      "start": 8556,
+      "end": 8884,
+      "name": "sub_216C",
+      "flags": 21504
+    },
+    {
+      "start": 8884,
+      "end": 9042,
+      "name": "sub_22B4",
+      "flags": 21504
+    },
+    {
+      "start": 9044,
+      "end": 9066,
+      "name": "sub_2354",
+      "flags": 21504
+    },
+    {
+      "start": 9068,
+      "end": 9807,
+      "name": "sub_236C",
+      "flags": 21520
+    },
+    {
+      "start": 9808,
+      "end": 10133,
+      "name": "sub_2650",
+      "flags": 21520
+    },
+    {
+      "start": 10136,
+      "end": 10220,
+      "name": "sub_2798",
+      "flags": 21504
+    },
+    {
+      "start": 10220,
+      "end": 10449,
+      "name": "sub_27EC",
+      "flags": 21504
+    },
+    {
+      "start": 10452,
+      "end": 10602,
+      "name": "sub_28D4",
+      "flags": 21504
+    },
+    {
+      "start": 10604,
+      "end": 11355,
+      "name": "sub_296C",
+      "flags": 21504
+    },
+    {
+      "start": 11356,
+      "end": 12726,
+      "name": "sub_2C5C",
+      "flags": 21504
+    },
+    {
+      "start": 12728,
+      "end": 13049,
+      "name": "sub_31B8",
+      "flags": 21504
+    },
+    {
+      "start": 13052,
+      "end": 13810,
+      "name": "sub_32FC",
+      "flags": 21520
+    },
+    {
+      "start": 13812,
+      "end": 14535,
+      "name": "sub_35F4",
+      "flags": 21504
+    },
+    {
+      "start": 14536,
+      "end": 14688,
+      "name": "sub_38C8",
+      "flags": 21504
+    },
+    {
+      "start": 14688,
+      "end": 15552,
+      "name": "sub_3960",
+      "flags": 21504
+    },
+    {
+      "start": 15552,
+      "end": 16124,
+      "name": "sub_3CC0",
+      "flags": 21504
+    },
+    {
+      "start": 16124,
+      "end": 18538,
+      "name": "sub_3EFC",
+      "flags": 21520
+    },
+    {
+      "start": 18540,
+      "end": 18716,
+      "name": "sub_486C",
+      "flags": 21504
+    },
+    {
+      "start": 18716,
+      "end": 18773,
+      "name": "sub_491C",
+      "flags": 21504
+    },
+    {
+      "start": 18776,
+      "end": 18833,
+      "name": "sub_4958",
+      "flags": 21504
+    },
+    {
+      "start": 18836,
+      "end": 18878,
+      "name": "sub_4994",
+      "flags": 5120
+    },
+    {
+      "start": 18880,
+      "end": 19062,
+      "name": "sub_49C0",
+      "flags": 21504
+    },
+    {
+      "start": 19064,
+      "end": 19181,
+      "name": "sub_4A78",
+      "flags": 21504
+    },
+    {
+      "start": 19184,
+      "end": 19246,
+      "name": "sub_4AF0",
+      "flags": 21504
+    },
+    {
+      "start": 19248,
+      "end": 19338,
+      "name": "sub_4B30",
+      "flags": 21504
+    },
+    {
+      "start": 19340,
+      "end": 19430,
+      "name": "sub_4B8C",
+      "flags": 21504
+    },
+    {
+      "start": 19432,
+      "end": 19698,
+      "name": "sub_4BE8",
+      "flags": 21504
+    },
+    {
+      "start": 19700,
+      "end": 19710,
+      "name": "sub_4CF4",
+      "flags": 21504
+    },
+    {
+      "start": 19712,
+      "end": 19804,
+      "name": "sub_4D00",
+      "flags": 21504
+    },
+    {
+      "start": 19804,
+      "end": 19916,
+      "name": "sub_4D5C",
+      "flags": 21504
+    },
+    {
+      "start": 19916,
+      "end": 20005,
+      "name": "sub_4DCC",
+      "flags": 21504
+    },
+    {
+      "start": 20008,
+      "end": 20088,
+      "name": "sub_4E28",
+      "flags": 21504
+    },
+    {
+      "start": 20088,
+      "end": 20135,
+      "name": "sub_4E78",
+      "flags": 21504
+    },
+    {
+      "start": 20136,
+      "end": 20184,
+      "name": "sub_4EA8",
+      "flags": 21504
+    },
+    {
+      "start": 20184,
+      "end": 20234,
+      "name": "sub_4ED8",
+      "flags": 21504
+    },
+    {
+      "start": 20236,
+      "end": 20286,
+      "name": "sub_4F0C",
+      "flags": 21504
+    },
+    {
+      "start": 20288,
+      "end": 20344,
+      "name": "sub_4F40",
+      "flags": 21504
+    },
+    {
+      "start": 20344,
+      "end": 20399,
+      "name": "sub_4F78",
+      "flags": 21504
+    },
+    {
+      "start": 20400,
+      "end": 20496,
+      "name": "sub_4FB0",
+      "flags": 21504
+    },
+    {
+      "start": 20496,
+      "end": 20593,
+      "name": "sub_5010",
+      "flags": 21504
+    },
+    {
+      "start": 20596,
+      "end": 20599,
+      "name": "nullsub_1",
+      "flags": 21568
+    },
+    {
+      "start": 20600,
+      "end": 20718,
+      "name": "sub_5078",
+      "flags": 21504
+    },
+    {
+      "start": 20720,
+      "end": 20900,
+      "name": "sub_50F0",
+      "flags": 21504
+    },
+    {
+      "start": 20900,
+      "end": 20947,
+      "name": "sub_51A4",
+      "flags": 21504
+    },
+    {
+      "start": 20948,
+      "end": 20987,
+      "name": "sub_51D4",
+      "flags": 21504
+    },
+    {
+      "start": 20988,
+      "end": 21287,
+      "name": "sub_51FC",
+      "flags": 21504
+    },
+    {
+      "start": 21288,
+      "end": 21369,
+      "name": "sub_5328",
+      "flags": 21504
+    },
+    {
+      "start": 21372,
+      "end": 21613,
+      "name": "sub_537C",
+      "flags": 21504
+    },
+    {
+      "start": 21616,
+      "end": 21691,
+      "name": "sub_5470",
+      "flags": 21504
+    },
+    {
+      "start": 21692,
+      "end": 22004,
+      "name": "sub_54BC",
+      "flags": 21504
+    },
+    {
+      "start": 22004,
+      "end": 22528,
+      "name": "sub_55F4",
+      "flags": 21504
+    },
+    {
+      "start": 22528,
+      "end": 22575,
+      "name": "sub_5800",
+      "flags": 21504
+    },
+    {
+      "start": 22576,
+      "end": 22636,
+      "name": "sub_5830",
+      "flags": 21504
+    },
+    {
+      "start": 22636,
+      "end": 22815,
+      "name": "sub_586C",
+      "flags": 21504
+    },
+    {
+      "start": 22816,
+      "end": 23008,
+      "name": "sub_5920",
+      "flags": 21504
+    },
+    {
+      "start": 23008,
+      "end": 23084,
+      "name": "sub_59E0",
+      "flags": 21504
+    },
+    {
+      "start": 23084,
+      "end": 23186,
+      "name": "sub_5A2C",
+      "flags": 21504
+    },
+    {
+      "start": 23188,
+      "end": 23331,
+      "name": "sub_5A94",
+      "flags": 21504
+    },
+    {
+      "start": 23344,
+      "end": 23439,
+      "name": "sub_5B30",
+      "flags": 21504
+    },
+    {
+      "start": 23440,
+      "end": 23553,
+      "name": "sub_5B90",
+      "flags": 21504
+    },
+    {
+      "start": 23568,
+      "end": 23571,
+      "name": "sub_5C10",
+      "flags": 21504
+    },
+    {
+      "start": 23584,
+      "end": 23585,
+      "name": "nullsub_2",
+      "flags": 21568
+    },
+    {
+      "start": 23600,
+      "end": 23608,
+      "name": "sub_5C30",
+      "flags": 21504
+    },
+    {
+      "start": 23616,
+      "end": 23650,
+      "name": "sub_5C40",
+      "flags": 21504
+    },
+    {
+      "start": 23664,
+      "end": 23672,
+      "name": "sub_5C70",
+      "flags": 21504
+    },
+    {
+      "start": 23680,
+      "end": 24001,
+      "name": "sub_5C80",
+      "flags": 21504
+    },
+    {
+      "start": 24016,
+      "end": 24122,
+      "name": "sub_5DD0",
+      "flags": 21504
+    },
+    {
+      "start": 24128,
+      "end": 24261,
+      "name": "sub_5E40",
+      "flags": 21504
+    },
+    {
+      "start": 24272,
+      "end": 24347,
+      "name": "sub_5ED0",
+      "flags": 21504
+    },
+    {
+      "start": 24352,
+      "end": 24403,
+      "name": "sub_5F20",
+      "flags": 21504
+    },
+    {
+      "start": 24416,
+      "end": 24557,
+      "name": "sub_5F60",
+      "flags": 21504
+    },
+    {
+      "start": 24560,
+      "end": 24655,
+      "name": "sub_5FF0",
+      "flags": 21504
+    },
+    {
+      "start": 24656,
+      "end": 24905,
+      "name": "sub_6050",
+      "flags": 21504
+    },
+    {
+      "start": 24912,
+      "end": 25052,
+      "name": "sub_6150",
+      "flags": 21504
+    },
+    {
+      "start": 25056,
+      "end": 25222,
+      "name": "sub_61E0",
+      "flags": 21504
+    },
+    {
+      "start": 25224,
+      "end": 25294,
+      "name": "sub_6288",
+      "flags": 21504
+    },
+    {
+      "start": 25296,
+      "end": 25844,
+      "name": "sub_62D0",
+      "flags": 21504
+    },
+    {
+      "start": 25844,
+      "end": 25882,
+      "name": "sub_64F4",
+      "flags": 21504
+    },
+    {
+      "start": 25884,
+      "end": 26045,
+      "name": "sub_651C",
+      "flags": 21504
+    },
+    {
+      "start": 26048,
+      "end": 26755,
+      "name": "sub_65C0",
+      "flags": 21520
+    },
+    {
+      "start": 26756,
+      "end": 27012,
+      "name": "sub_6884",
+      "flags": 21504
+    },
+    {
+      "start": 27012,
+      "end": 27558,
+      "name": "sub_6984",
+      "flags": 21520
+    },
+    {
+      "start": 27560,
+      "end": 27563,
+      "name": "sub_6BA8",
+      "flags": 21504
+    },
+    {
+      "start": 27564,
+      "end": 28444,
+      "name": "sub_6BAC",
+      "flags": 21520
+    },
+    {
+      "start": 28444,
+      "end": 28475,
+      "name": "sub_6F1C",
+      "flags": 21504
+    },
+    {
+      "start": 28476,
+      "end": 28525,
+      "name": "sub_6F3C",
+      "flags": 21504
+    },
+    {
+      "start": 28528,
+      "end": 28606,
+      "name": "sub_6F70",
+      "flags": 21504
+    },
+    {
+      "start": 28608,
+      "end": 28659,
+      "name": "sub_6FC0",
+      "flags": 21504
+    },
+    {
+      "start": 28660,
+      "end": 28766,
+      "name": "sub_6FF4",
+      "flags": 21504
+    },
+    {
+      "start": 28768,
+      "end": 28805,
+      "name": "sub_7060",
+      "flags": 21504
+    },
+    {
+      "start": 28864,
+      "end": 28877,
+      "name": "sub_70C0",
+      "flags": 21504
+    }
+  ],
+  "strings": [
+    {
+      "ea": 456,
+      "length": 8,
+      "type": 0,
+      "text": ".text"
+    },
+    {
+      "ea": 496,
+      "length": 8,
+      "type": 0,
+      "text": ".data"
+    },
+    {
+      "ea": 576,
+      "length": 8,
+      "type": 0,
+      "text": ".xdata"
+    },
+    {
+      "ea": 616,
+      "length": 8,
+      "type": 0,
+      "text": ".reloc"
+    },
+    {
+      "ea": 28940,
+      "length": 5,
+      "type": 0,
+      "text": "S\u001b=\b\u0007"
+    },
+    {
+      "ea": 29149,
+      "length": 6,
+      "type": 0,
+      "text": "4/4=gb"
+    },
+    {
+      "ea": 31360,
+      "length": 15,
+      "type": 0,
+      "text": "SmuV11DxeEntry"
+    },
+    {
+      "ea": 31384,
+      "length": 18,
+      "type": 0,
+      "text": "PackageType = %d\n"
+    },
+    {
+      "ea": 31408,
+      "length": 36,
+      "type": 0,
+      "text": "%a : Allocation FAILED for PPTable\n"
+    },
+    {
+      "ea": 31448,
+      "length": 14,
+      "type": 0,
+      "text": "CPU Fmax= %d\n"
+    },
+    {
+      "ea": 31464,
+      "length": 17,
+      "type": 0,
+      "text": "SMU Version End\n"
+    },
+    {
+      "ea": 31488,
+      "length": 45,
+      "type": 0,
+      "text": "%a : Allocation FAILED for LaneMappingTable\n"
+    },
+    {
+      "ea": 31536,
+      "length": 40,
+      "type": 0,
+      "text": "AgmLogDram Address = 0x%x, size = 0x%x\n"
+    },
+    {
+      "ea": 31576,
+      "length": 15,
+      "type": 0,
+      "text": "Status = 0x%x\n"
+    },
+    {
+      "ea": 31592,
+      "length": 34,
+      "type": 0,
+      "text": "Allocating DramBufferSize = 0x%x\n"
+    },
+    {
+      "ea": 31632,
+      "length": 29,
+      "type": 0,
+      "text": "SmuDramBufferAddress = 0x%x\n"
+    },
+    {
+      "ea": 31664,
+      "length": 21,
+      "type": 0,
+      "text": "Allocation FAILED!!\n"
+    },
+    {
+      "ea": 31688,
+      "length": 38,
+      "type": 0,
+      "text": "-- Enhanced PIO set to MAX_LCLK_FREQ\n"
+    },
+    {
+      "ea": 31728,
+      "length": 45,
+      "type": 0,
+      "text": "-- Socket%d NBIO%d Pcd LclkFreqValue = 0x%x\n"
+    },
+    {
+      "ea": 31776,
+      "length": 76,
+      "type": 0,
+      "text": "Send BIOSSMC_MSG_SetLclkDpmLevelRange Socket:%d NBIO:%d LclkFreqValue:0x%x\n"
+    },
+    {
+      "ea": 31856,
+      "length": 24,
+      "type": 0,
+      "text": "CallbackAfterCcxDxeDone"
+    },
+    {
+      "ea": 31880,
+      "length": 17,
+      "type": 0,
+      "text": "%a First notify\n"
+    },
+    {
+      "ea": 31904,
+      "length": 10,
+      "type": 0,
+      "text": "%a Start\n"
+    },
+    {
+      "ea": 31920,
+      "length": 29,
+      "type": 0,
+      "text": "Set SmuFeatureControls 0x%x\n"
+    },
+    {
+      "ea": 31952,
+      "length": 27,
+      "type": 0,
+      "text": "DcBtc Enable on socket %d\n"
+    },
+    {
+      "ea": 31984,
+      "length": 31,
+      "type": 0,
+      "text": "DcBtc VID is %x and margin %x\n"
+    },
+    {
+      "ea": 32016,
+      "length": 30,
+      "type": 0,
+      "text": "SocDcBtc Enable on socket %d\n"
+    },
+    {
+      "ea": 32048,
+      "length": 28,
+      "type": 0,
+      "text": "FllBtc Enable on socket %d\n"
+    },
+    {
+      "ea": 32080,
+      "length": 28,
+      "type": 0,
+      "text": "FddBtc Enable on socket %d\n"
+    },
+    {
+      "ea": 32112,
+      "length": 29,
+      "type": 0,
+      "text": "Set up callback for AC BTC \n"
+    },
+    {
+      "ea": 32144,
+      "length": 7,
+      "type": 0,
+      "text": "fmax2\n"
+    },
+    {
+      "ea": 32152,
+      "length": 44,
+      "type": 0,
+      "text": "Send PcdSyncFloodToApml = %x Status to SMU\n"
+    },
+    {
+      "ea": 32200,
+      "length": 34,
+      "type": 0,
+      "text": "Send EnableHSMPInterrupts to SMU\n"
+    },
+    {
+      "ea": 32240,
+      "length": 47,
+      "type": 0,
+      "text": "Send PcdAddiFeatDfPstateIrritator = %x to SMU\n"
+    },
+    {
+      "ea": 32288,
+      "length": 8,
+      "type": 0,
+      "text": "%a End\n"
+    },
+    {
+      "ea": 32296,
+      "length": 26,
+      "type": 0,
+      "text": "SmuFixupPlatformConfigSP3"
+    },
+    {
+      "ea": 32328,
+      "length": 53,
+      "type": 0,
+      "text": "Setting PcdSmuFeatureControlDefines to 0x%x for SP3\n"
+    },
+    {
+      "ea": 32384,
+      "length": 13,
+      "type": 0,
+      "text": "enable (B0)\n"
+    },
+    {
+      "ea": 32400,
+      "length": 8,
+      "type": 0,
+      "text": "Enabled"
+    },
+    {
+      "ea": 32408,
+      "length": 9,
+      "type": 0,
+      "text": "Disabled"
+    },
+    {
+      "ea": 32424,
+      "length": 19,
+      "type": 0,
+      "text": "DLWM Support - %a\n"
+    },
+    {
+      "ea": 32448,
+      "length": 9,
+      "type": 0,
+      "text": "cppc on\n"
+    },
+    {
+      "ea": 32464,
+      "length": 10,
+      "type": 0,
+      "text": "cppc off\n"
+    },
+    {
+      "ea": 32480,
+      "length": 63,
+      "type": 0,
+      "text": "Disable PC6 by default on Milan A0 (can be overridden by CBS)\n"
+    },
+    {
+      "ea": 32544,
+      "length": 24,
+      "type": 0,
+      "text": "PcdDfCstateEnable = %d\n"
+    },
+    {
+      "ea": 32568,
+      "length": 22,
+      "type": 0,
+      "text": "Diagnostic Mode - %a\n"
+    },
+    {
+      "ea": 32592,
+      "length": 28,
+      "type": 0,
+      "text": "SmuFixupPlatformConfigSP3r2"
+    },
+    {
+      "ea": 32624,
+      "length": 55,
+      "type": 0,
+      "text": "Setting PcdSmuFeatureControlDefines to 0x%x for SP3r2\n"
+    },
+    {
+      "ea": 32680,
+      "length": 23,
+      "type": 0,
+      "text": "SmuFixupPlatformConfig"
+    },
+    {
+      "ea": 32704,
+      "length": 29,
+      "type": 0,
+      "text": "SmuPackageTypeWorkaroundsAM4"
+    },
+    {
+      "ea": 32736,
+      "length": 22,
+      "type": 0,
+      "text": "SetStaticPowerGating\n"
+    },
+    {
+      "ea": 32760,
+      "length": 25,
+      "type": 0,
+      "text": "   bus/value: %02x/%08x\n"
+    },
+    {
+      "ea": 32792,
+      "length": 16,
+      "type": 0,
+      "text": "   Index    %d\n"
+    },
+    {
+      "ea": 32808,
+      "length": 34,
+      "type": 0,
+      "text": "     Enable nbif %d clock gating\n"
+    },
+    {
+      "ea": 32848,
+      "length": 26,
+      "type": 0,
+      "text": "CacWeightAdj <bus: %02x>\n"
+    },
+    {
+      "ea": 32880,
+      "length": 14,
+      "type": 0,
+      "text": "VIDCap: %08x\n"
+    },
+    {
+      "ea": 32896,
+      "length": 54,
+      "type": 0,
+      "text": "SetEDCExcursionReporting <socket: %02x> value=0x%08X\n"
+    },
+    {
+      "ea": 32952,
+      "length": 38,
+      "type": 0,
+      "text": "SetL1IoDropChainEn Socket%d value=%d\n"
+    },
+    {
+      "ea": 32992,
+      "length": 29,
+      "type": 0,
+      "text": "SmuPackageTypeWorkaroundsSP3"
+    },
+    {
+      "ea": 33024,
+      "length": 31,
+      "type": 0,
+      "text": "SmuPackageTypeWorkaroundsSP3r2"
+    },
+    {
+      "ea": 33056,
+      "length": 26,
+      "type": 0,
+      "text": "SmuPackageTypeWorkarounds"
+    },
+    {
+      "ea": 33088,
+      "length": 21,
+      "type": 0,
+      "text": "AmdSmuServiceRequest"
+    },
+    {
+      "ea": 33112,
+      "length": 10,
+      "type": 0,
+      "text": "%a Entry\n"
+    },
+    {
+      "ea": 33128,
+      "length": 17,
+      "type": 0,
+      "text": "GnbHandle Found\n"
+    },
+    {
+      "ea": 33152,
+      "length": 26,
+      "type": 0,
+      "text": "SMU service return(0x%x)\n"
+    },
+    {
+      "ea": 33184,
+      "length": 37,
+      "type": 0,
+      "text": "  SMU service request(0x%x) failed.\n"
+    },
+    {
+      "ea": 33224,
+      "length": 41,
+      "type": 0,
+      "text": "  SMU service request(0x%x) unknow Cmd.\n"
+    },
+    {
+      "ea": 33272,
+      "length": 46,
+      "type": 0,
+      "text": "  SMU service request(0x%x) rejected Prereq.\n"
+    },
+    {
+      "ea": 33320,
+      "length": 44,
+      "type": 0,
+      "text": "  SMU service request(0x%x) rejected busy.\n"
+    },
+    {
+      "ea": 33368,
+      "length": 38,
+      "type": 0,
+      "text": "  SMU service request(0x%x) unknown.\n"
+    },
+    {
+      "ea": 33408,
+      "length": 21,
+      "type": 0,
+      "text": "%a Exit Status = %d\n"
+    },
+    {
+      "ea": 33432,
+      "length": 22,
+      "type": 0,
+      "text": "AmdSmuReadBrandString"
+    },
+    {
+      "ea": 33456,
+      "length": 18,
+      "type": 0,
+      "text": "SmuRequestFail!!\n"
+    },
+    {
+      "ea": 33480,
+      "length": 21,
+      "type": 0,
+      "text": "AmdSmuReadCacWeights"
+    },
+    {
+      "ea": 33504,
+      "length": 24,
+      "type": 0,
+      "text": "CacWeightsOrg[%d] = %x\n"
+    },
+    {
+      "ea": 33528,
+      "length": 30,
+      "type": 0,
+      "text": "RxSmuMessageResponse[0] = %x\n"
+    },
+    {
+      "ea": 33560,
+      "length": 30,
+      "type": 0,
+      "text": "RxSmuMessageResponse[1] = %x\n"
+    },
+    {
+      "ea": 33592,
+      "length": 23,
+      "type": 0,
+      "text": "CacWeights[%d] = %llx\n"
+    },
+    {
+      "ea": 33616,
+      "length": 22,
+      "type": 0,
+      "text": "ApmWeights[0] = %llx\n"
+    },
+    {
+      "ea": 33640,
+      "length": 24,
+      "type": 0,
+      "text": "InstanceId not found!!\n"
+    },
+    {
+      "ea": 33664,
+      "length": 27,
+      "type": 0,
+      "text": "mCacWeightsMod[%d] = %llx\n"
+    },
+    {
+      "ea": 33696,
+      "length": 27,
+      "type": 0,
+      "text": "HarvestCppcDoorbellAddress"
+    },
+    {
+      "ea": 33728,
+      "length": 14,
+      "type": 0,
+      "text": "%a : %x = %x\n"
+    },
+    {
+      "ea": 33744,
+      "length": 9,
+      "type": 0,
+      "text": "%a Exit\n"
+    },
+    {
+      "ea": 33760,
+      "length": 12,
+      "type": 0,
+      "text": "CppcGetInfo"
+    },
+    {
+      "ea": 33776,
+      "length": 13,
+      "type": 0,
+      "text": "CppcSetTable"
+    },
+    {
+      "ea": 33792,
+      "length": 29,
+      "type": 0,
+      "text": "CppcPopulateApicIdsInPPTable"
+    },
+    {
+      "ea": 33824,
+      "length": 26,
+      "type": 0,
+      "text": "%a Found %d Logical CPUs\n"
+    },
+    {
+      "ea": 33856,
+      "length": 18,
+      "type": 0,
+      "text": "SmuServiceRequest"
+    },
+    {
+      "ea": 33880,
+      "length": 28,
+      "type": 0,
+      "text": "Smu Feature Control(0x%x):\n"
+    },
+    {
+      "ea": 33908,
+      "length": 7,
+      "type": 0,
+      "text": "Enable"
+    },
+    {
+      "ea": 33920,
+      "length": 8,
+      "type": 0,
+      "text": "Disable"
+    },
+    {
+      "ea": 33928,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_DATA_CALCULATION     %a\n"
+    },
+    {
+      "ea": 33968,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_PPT                  %a\n"
+    },
+    {
+      "ea": 34008,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_TDC                  %a\n"
+    },
+    {
+      "ea": 34048,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_THERMAL              %a\n"
+    },
+    {
+      "ea": 34088,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_FIT                  %a\n"
+    },
+    {
+      "ea": 34128,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_EDC                  %a\n"
+    },
+    {
+      "ea": 34168,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_CSTATE_BOOST         %a\n"
+    },
+    {
+      "ea": 34208,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_PROCHOT              %a\n"
+    },
+    {
+      "ea": 34248,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_CCLK_DPM             %a\n"
+    },
+    {
+      "ea": 34288,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_FCLK_DPM             %a\n"
+    },
+    {
+      "ea": 34328,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_LCLK_DPM             %a\n"
+    },
+    {
+      "ea": 34368,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_DLWM                 %a\n"
+    },
+    {
+      "ea": 34408,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_DLDO                 %a\n"
+    },
+    {
+      "ea": 34448,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_SOCCLK_DEEP_SLEEP    %a\n"
+    },
+    {
+      "ea": 34488,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_LCLK_DEEP_SLEEP      %a\n"
+    },
+    {
+      "ea": 34528,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_SHUBCLK_DEEP_SLEEP   %a\n"
+    },
+    {
+      "ea": 34568,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_CC6                  %a\n"
+    },
+    {
+      "ea": 34608,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_PC6                  %a\n"
+    },
+    {
+      "ea": 34648,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_DF_CSTATES           %a\n"
+    },
+    {
+      "ea": 34688,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_CLOCK_GATING         %a\n"
+    },
+    {
+      "ea": 34728,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_FAN_CONTROLLER       %a\n"
+    },
+    {
+      "ea": 34768,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_CPPC                 %a\n"
+    },
+    {
+      "ea": 34808,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_DLDO_DROPOUT_LIMITER %a\n"
+    },
+    {
+      "ea": 34848,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_CPPC_PREFERRED_CORES %a\n"
+    },
+    {
+      "ea": 34888,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_DVO                  %a\n"
+    },
+    {
+      "ea": 34928,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_AGE                  %a\n"
+    },
+    {
+      "ea": 34968,
+      "length": 34,
+      "type": 0,
+      "text": " FEATURE_DIAGNOSTIC_MODE      %a\n"
+    },
+    {
+      "ea": 35008,
+      "length": 34,
+      "type": 0,
+      "text": "\nSMU BIOS INTERFACE TABLE VALUES\n"
+    },
+    {
+      "ea": 35048,
+      "length": 32,
+      "type": 0,
+      "text": "\nDEFAULT INFRASTRUCTURE LIMITS\n"
+    },
+    {
+      "ea": 35080,
+      "length": 14,
+      "type": 0,
+      "text": "  TDP = 0x%x\n"
+    },
+    {
+      "ea": 35096,
+      "length": 14,
+      "type": 0,
+      "text": "  PPT = 0x%x\n"
+    },
+    {
+      "ea": 35112,
+      "length": 14,
+      "type": 0,
+      "text": "  TDC = 0x%x\n"
+    },
+    {
+      "ea": 35128,
+      "length": 14,
+      "type": 0,
+      "text": "  EDC = 0x%x\n"
+    },
+    {
+      "ea": 35144,
+      "length": 16,
+      "type": 0,
+      "text": "  TjMax = 0x%x\n"
+    },
+    {
+      "ea": 35160,
+      "length": 33,
+      "type": 0,
+      "text": "\nPLATFORM INFRASTRUCTURE LIMITS\n"
+    },
+    {
+      "ea": 35200,
+      "length": 28,
+      "type": 0,
+      "text": "  TDP_PlatformLimit = 0x%x\n"
+    },
+    {
+      "ea": 35232,
+      "length": 28,
+      "type": 0,
+      "text": "  PPT_PlatformLimit = 0x%x\n"
+    },
+    {
+      "ea": 35264,
+      "length": 28,
+      "type": 0,
+      "text": "  TDC_PlatformLimit = 0x%x\n"
+    },
+    {
+      "ea": 35296,
+      "length": 28,
+      "type": 0,
+      "text": "  EDC_PlatformLimit = 0x%x\n"
+    },
+    {
+      "ea": 35328,
+      "length": 20,
+      "type": 0,
+      "text": "\nCBS debug options\n"
+    },
+    {
+      "ea": 35352,
+      "length": 34,
+      "type": 0,
+      "text": "  CoreDldoPsmMargin       = 0x%x\n"
+    },
+    {
+      "ea": 35392,
+      "length": 34,
+      "type": 0,
+      "text": "  VddcrCpuVoltageMargin   = 0x%x\n"
+    },
+    {
+      "ea": 35432,
+      "length": 34,
+      "type": 0,
+      "text": "  VddcrSocVoltageMargin   = 0x%x\n"
+    },
+    {
+      "ea": 35472,
+      "length": 34,
+      "type": 0,
+      "text": "  PcieEsmMode             = 0x%x\n"
+    },
+    {
+      "ea": 35512,
+      "length": 34,
+      "type": 0,
+      "text": "  DeterminismPercentageEn = 0x%x\n"
+    },
+    {
+      "ea": 35552,
+      "length": 34,
+      "type": 0,
+      "text": "  DeterminismPercentage   = 0x%x\n"
+    },
+    {
+      "ea": 35592,
+      "length": 34,
+      "type": 0,
+      "text": "  CC1Dis                  = 0x%x\n"
+    },
+    {
+      "ea": 35632,
+      "length": 34,
+      "type": 0,
+      "text": "  CCX_VdciAsync           = 0x%x\n"
+    },
+    {
+      "ea": 35672,
+      "length": 34,
+      "type": 0,
+      "text": "  DFFO Disable            = 0x%x\n"
+    },
+    {
+      "ea": 35712,
+      "length": 34,
+      "type": 0,
+      "text": "  DFLO Disable            = 0x%x\n"
+    },
+    {
+      "ea": 35752,
+      "length": 19,
+      "type": 0,
+      "text": "\nDF CSTATE CONFIG\n"
+    },
+    {
+      "ea": 35776,
+      "length": 34,
+      "type": 0,
+      "text": "  DfCstateConfigOverride  = 0x%x\n"
+    },
+    {
+      "ea": 35816,
+      "length": 34,
+      "type": 0,
+      "text": "  DfCstateClkPwrDnEn      = 0x%x\n"
+    },
+    {
+      "ea": 35856,
+      "length": 34,
+      "type": 0,
+      "text": "  DfCstateSelfRefrEn      = 0x%x\n"
+    },
+    {
+      "ea": 35896,
+      "length": 34,
+      "type": 0,
+      "text": "  DfCstateGmiPwrDnEn      = 0x%x\n"
+    },
+    {
+      "ea": 35936,
+      "length": 34,
+      "type": 0,
+      "text": "  DfCstateGopPwrDnEn      = 0x%x\n"
+    },
+    {
+      "ea": 35976,
+      "length": 12,
+      "type": 0,
+      "text": "\nxGMI LINK\n"
+    },
+    {
+      "ea": 35992,
+      "length": 31,
+      "type": 0,
+      "text": "  xGMIForceLinkWidthEn = 0x%x\n"
+    },
+    {
+      "ea": 36024,
+      "length": 31,
+      "type": 0,
+      "text": "  xGMIForceLinkWidth   = 0x%x\n"
+    },
+    {
+      "ea": 36056,
+      "length": 31,
+      "type": 0,
+      "text": "  xGMIMaxLinkWidthEn   = 0x%x\n"
+    },
+    {
+      "ea": 36088,
+      "length": 31,
+      "type": 0,
+      "text": "  xGMIMaxLinkWidth     = 0x%x\n"
+    },
+    {
+      "ea": 36120,
+      "length": 24,
+      "type": 0,
+      "text": "\nTELEMETRY CALIBRATION\n"
+    },
+    {
+      "ea": 36144,
+      "length": 44,
+      "type": 0,
+      "text": "  Telemetry_VddcrCpu_FullScaleCurrent = %x\n"
+    },
+    {
+      "ea": 36192,
+      "length": 34,
+      "type": 0,
+      "text": "  Telemetry_VddcrCpu_Offset = %x\n"
+    },
+    {
+      "ea": 36232,
+      "length": 44,
+      "type": 0,
+      "text": "  Telemetry_VddcrSoc_FullScaleCurrent = %x\n"
+    },
+    {
+      "ea": 36280,
+      "length": 34,
+      "type": 0,
+      "text": "  Telemetry_VddcrSoc_Offset = %x\n"
+    },
+    {
+      "ea": 36320,
+      "length": 28,
+      "type": 0,
+      "text": "  HTFmaxTemperature = 0x%x\n"
+    },
+    {
+      "ea": 36352,
+      "length": 26,
+      "type": 0,
+      "text": "  HTFmaxFrequency = 0x%x\n"
+    },
+    {
+      "ea": 36384,
+      "length": 28,
+      "type": 0,
+      "text": "  MTFmaxTemperature = 0x%x\n"
+    },
+    {
+      "ea": 36416,
+      "length": 26,
+      "type": 0,
+      "text": "  MTFmaxFrequency = 0x%x\n"
+    },
+    {
+      "ea": 36448,
+      "length": 39,
+      "type": 0,
+      "text": "  CstateBoostThresholdOverride = 0x%x\n"
+    },
+    {
+      "ea": 36488,
+      "length": 31,
+      "type": 0,
+      "text": "  AllCoresFmaxOverride = 0x%x\n"
+    },
+    {
+      "ea": 36520,
+      "length": 30,
+      "type": 0,
+      "text": "  MaxDidDeltaOverride = 0x%x\n"
+    },
+    {
+      "ea": 36552,
+      "length": 21,
+      "type": 0,
+      "text": "  CcaEnabled = 0x%x\n"
+    },
+    {
+      "ea": 36576,
+      "length": 32,
+      "type": 0,
+      "text": "  L3CreditThresholdCeil = 0x%x\n"
+    },
+    {
+      "ea": 36608,
+      "length": 16,
+      "type": 0,
+      "text": "\nCPPC APIC IDs\n"
+    },
+    {
+      "ea": 36624,
+      "length": 31,
+      "type": 0,
+      "text": "  Logical ID %d -> APIC ID %d\n"
+    },
+    {
+      "ea": 36656,
+      "length": 28,
+      "type": 0,
+      "text": "Sending this to the SMU...\n"
+    },
+    {
+      "ea": 36688,
+      "length": 27,
+      "type": 0,
+      "text": "SmuV11GetCoreTopologyOnDie"
+    },
+    {
+      "ea": 36720,
+      "length": 26,
+      "type": 0,
+      "text": "SmuV11LaunchThread Entry\n"
+    },
+    {
+      "ea": 36752,
+      "length": 19,
+      "type": 0,
+      "text": "SmuV11LaunchThread"
+    },
+    {
+      "ea": 36776,
+      "length": 13,
+      "type": 0,
+      "text": "SmuFinalInit"
+    },
+    {
+      "ea": 36792,
+      "length": 55,
+      "type": 0,
+      "text": "Publish DXE_AMD_NBIO_SMU_INIT_COMPLETE_PROTOCOL(0x%x)\n"
+    },
+    {
+      "ea": 36848,
+      "length": 31,
+      "type": 0,
+      "text": "ServerHotplugFinalInitCallback"
+    },
+    {
+      "ea": 36880,
+      "length": 10,
+      "type": 0,
+      "text": "%a Enter\n"
+    },
+    {
+      "ea": 36896,
+      "length": 33,
+      "type": 0,
+      "text": "Found Server Hotplug Engine at:\n"
+    },
+    {
+      "ea": 36936,
+      "length": 20,
+      "type": 0,
+      "text": "  Port.PortId = %d\n"
+    },
+    {
+      "ea": 36960,
+      "length": 26,
+      "type": 0,
+      "text": "  Port.PcieBridgeId = %d\n"
+    },
+    {
+      "ea": 36992,
+      "length": 21,
+      "type": 0,
+      "text": "  Port.Address = %x\n"
+    },
+    {
+      "ea": 37016,
+      "length": 10,
+      "type": 0,
+      "text": "  Type = "
+    },
+    {
+      "ea": 37032,
+      "length": 20,
+      "type": 0,
+      "text": "  PROG DevNum = %d\n"
+    },
+    {
+      "ea": 37056,
+      "length": 20,
+      "type": 0,
+      "text": "  PROG FunNum = %d\n"
+    },
+    {
+      "ea": 37080,
+      "length": 18,
+      "type": 0,
+      "text": "  PROG Addr = %x\n"
+    },
+    {
+      "ea": 37104,
+      "length": 26,
+      "type": 0,
+      "text": "  Found SlotNum     = %d\n"
+    },
+    {
+      "ea": 37136,
+      "length": 30,
+      "type": 0,
+      "text": "        Mask        = 0x%02x\n"
+    },
+    {
+      "ea": 37168,
+      "length": 26,
+      "type": 0,
+      "text": "  SlotCap (in)      = %x\n"
+    },
+    {
+      "ea": 37200,
+      "length": 26,
+      "type": 0,
+      "text": "  SlotCap (out)     = %x\n"
+    },
+    {
+      "ea": 37232,
+      "length": 26,
+      "type": 0,
+      "text": "  SlotCtl           = %x\n"
+    },
+    {
+      "ea": 37264,
+      "length": 33,
+      "type": 0,
+      "text": "Found endpoint -> power on slot\n"
+    },
+    {
+      "ea": 37304,
+      "length": 31,
+      "type": 0,
+      "text": "No endpoint -> power off slot\n"
+    },
+    {
+      "ea": 37336,
+      "length": 26,
+      "type": 0,
+      "text": "  SlotCtl (out)     = %x\n"
+    },
+    {
+      "ea": 37368,
+      "length": 29,
+      "type": 0,
+      "text": "ServerHotplugPreInitCallback"
+    },
+    {
+      "ea": 37400,
+      "length": 19,
+      "type": 0,
+      "text": "  Addr/Val= %x/%x\n"
+    },
+    {
+      "ea": 37424,
+      "length": 24,
+      "type": 0,
+      "text": "ServerHotplugInitV11Dxe"
+    },
+    {
+      "ea": 37448,
+      "length": 56,
+      "type": 0,
+      "text": "ServerHotplugInitV11Dxe Exit protocol is not published\n"
+    },
+    {
+      "ea": 37504,
+      "length": 15,
+      "type": 0,
+      "text": "  SlotNum: %x\n"
+    },
+    {
+      "ea": 37520,
+      "length": 12,
+      "type": 0,
+      "text": "  Addr: %x\n"
+    },
+    {
+      "ea": 37536,
+      "length": 15,
+      "type": 0,
+      "text": "  Entries: %x\n"
+    },
+    {
+      "ea": 37552,
+      "length": 48,
+      "type": 0,
+      "text": "Found this slot at StartLane %d and EndLane %d\n"
+    },
+    {
+      "ea": 37600,
+      "length": 24,
+      "type": 0,
+      "text": "  PcieTileInstance: %x\n"
+    },
+    {
+      "ea": 37624,
+      "length": 24,
+      "type": 0,
+      "text": "  PciePortInstance: %x\n"
+    },
+    {
+      "ea": 37648,
+      "length": 13,
+      "type": 0,
+      "text": "  DieID: %x\n"
+    },
+    {
+      "ea": 37664,
+      "length": 23,
+      "type": 0,
+      "text": "  LogicalBridgeId: %x\n"
+    },
+    {
+      "ea": 37688,
+      "length": 51,
+      "type": 0,
+      "text": "ServerHotplugInitV11Dxe Exit LinkHotplug Disabled\n"
+    },
+    {
+      "ea": 37744,
+      "length": 65,
+      "type": 0,
+      "text": "Fail: Hotplug Descriptor Table ended on a non-terminated entry!\n"
+    },
+    {
+      "ea": 37816,
+      "length": 25,
+      "type": 0,
+      "text": "  HotplugI2cAddress: %x\n"
+    },
+    {
+      "ea": 37848,
+      "length": 55,
+      "type": 0,
+      "text": "SMC_MSG_SetI2CBusSwitchBaseAddress Return Status = %d\n"
+    },
+    {
+      "ea": 37904,
+      "length": 47,
+      "type": 0,
+      "text": "SMC_MSG_SetBiosDramAddrLow Return Status = %d\n"
+    },
+    {
+      "ea": 37952,
+      "length": 50,
+      "type": 0,
+      "text": "SMC_MSG_TransferTableDram2Smu Return Status = %d\n"
+    },
+    {
+      "ea": 38008,
+      "length": 53,
+      "type": 0,
+      "text": "BIOSSMC_MSG_SetHotplugDebugFlags Return Status = %d\n"
+    },
+    {
+      "ea": 38064,
+      "length": 42,
+      "type": 0,
+      "text": "SMC_MSG_EnableHotPlug Return Status = %d\n"
+    },
+    {
+      "ea": 38112,
+      "length": 15,
+      "type": 0,
+      "text": "AGESA_TP:[%x]\n"
+    },
+    {
+      "ea": 38128,
+      "length": 51,
+      "type": 0,
+      "text": "  R S3 SAVE Script: Address 0x%08x, Width 0x%08x \n"
+    },
+    {
+      "ea": 38180,
+      "length": 6,
+      "type": 0,
+      "text": "%02x "
+    },
+    {
+      "ea": 38188,
+      "length": 6,
+      "type": 0,
+      "text": "%04x "
+    },
+    {
+      "ea": 38196,
+      "length": 6,
+      "type": 0,
+      "text": "%08x "
+    },
+    {
+      "ea": 38208,
+      "length": 8,
+      "type": 0,
+      "text": "%08x%08"
+    },
+    {
+      "ea": 38216,
+      "length": 29,
+      "type": 0,
+      "text": "ERROR! Incorrect Data Width\n"
+    },
+    {
+      "ea": 38248,
+      "length": 37,
+      "type": 0,
+      "text": "AmdS3Lib table Signature check fail\n"
+    },
+    {
+      "ea": 38288,
+      "length": 36,
+      "type": 0,
+      "text": "AmdS3Lib table boundary check fail\n"
+    },
+    {
+      "ea": 38328,
+      "length": 30,
+      "type": 0,
+      "text": "AmdS3Lib table allocate fail\n"
+    },
+    {
+      "ea": 38360,
+      "length": 34,
+      "type": 0,
+      "text": "No enough space for s3 data save\n"
+    },
+    {
+      "ea": 38400,
+      "length": 29,
+      "type": 0,
+      "text": "AmdS3SaveCloseTableCallBack\n"
+    },
+    {
+      "ea": 38432,
+      "length": 52,
+      "type": 0,
+      "text": "AmdS3SaveLib locate SmmCommunicationProtocol fail \n"
+    },
+    {
+      "ea": 38488,
+      "length": 30,
+      "type": 0,
+      "text": "mAmdS3LibPrivateData is NULL\n"
+    },
+    {
+      "ea": 38520,
+      "length": 32,
+      "type": 0,
+      "text": "AmdS3LibPrivateData allocation\n"
+    },
+    {
+      "ea": 38552,
+      "length": 35,
+      "type": 0,
+      "text": "AmdS3LibPrivateData allocate fail\n"
+    },
+    {
+      "ea": 38592,
+      "length": 47,
+      "type": 0,
+      "text": "AmdS3SaveLib create BootScriptLock Event fail\n"
+    },
+    {
+      "ea": 38640,
+      "length": 43,
+      "type": 0,
+      "text": "AmdS3SaveLib create CloseTable Event fail\n"
+    },
+    {
+      "ea": 38688,
+      "length": 40,
+      "type": 0,
+      "text": "AmdS3LibTableHeader buffer size = 0x%x\n"
+    },
+    {
+      "ea": 40440,
+      "length": 26,
+      "type": 0,
+      "text": "AmdPspGetApobEntry %x %x\n"
+    },
+    {
+      "ea": 40472,
+      "length": 33,
+      "type": 0,
+      "text": "APOBLIB Info data uninitialized\n"
+    },
+    {
+      "ea": 40512,
+      "length": 33,
+      "type": 0,
+      "text": "Error detected in the APOB DATA\n"
+    },
+    {
+      "ea": 40552,
+      "length": 53,
+      "type": 0,
+      "text": "ApobInfoPtr %x Supported %x ApobAddr %x ApobSize %x\n"
+    },
+    {
+      "ea": 40608,
+      "length": 14,
+      "type": 0,
+      "text": "APOB Addr %x\n"
+    },
+    {
+      "ea": 40624,
+      "length": 31,
+      "type": 0,
+      "text": "APOB version is not supported\n"
+    },
+    {
+      "ea": 40656,
+      "length": 18,
+      "type": 0,
+      "text": "Type found @0x%x\n"
+    },
+    {
+      "ea": 40680,
+      "length": 25,
+      "type": 0,
+      "text": "Total  %d entries found\n"
+    },
+    {
+      "ea": 40712,
+      "length": 21,
+      "type": 0,
+      "text": "ApobEntry NOT found\n"
+    },
+    {
+      "ea": 40736,
+      "length": 37,
+      "type": 0,
+      "text": "AmdPspGetApobEntryInstance %x %x %x\n"
+    },
+    {
+      "ea": 40776,
+      "length": 16,
+      "type": 0,
+      "text": "No entry found\n"
+    },
+    {
+      "ea": 40792,
+      "length": 22,
+      "type": 0,
+      "text": "Instance found @0x%x\n"
+    },
+    {
+      "ea": 40816,
+      "length": 32,
+      "type": 0,
+      "text": "NbioSmuServiceRequestV11 Enter\n"
+    },
+    {
+      "ea": 40848,
+      "length": 36,
+      "type": 0,
+      "text": "NbioSmuServiceRequestV11 INVALID!!\n"
+    },
+    {
+      "ea": 40888,
+      "length": 24,
+      "type": 0,
+      "text": "  Service Request 0x%x\n"
+    },
+    {
+      "ea": 40912,
+      "length": 63,
+      "type": 0,
+      "text": "  Service Request Argument 0x%x, 0x%x, 0x%x, 0x%x, 0x%x, 0x%x\n"
+    },
+    {
+      "ea": 40976,
+      "length": 78,
+      "type": 0,
+      "text": "Poll SMU Message Response until non-zero!! Current SMU Message Response 0x%x\n"
+    },
+    {
+      "ea": 41056,
+      "length": 31,
+      "type": 0,
+      "text": "After SMU Message Responded!!\n"
+    },
+    {
+      "ea": 41088,
+      "length": 24,
+      "type": 0,
+      "text": "SMU Assert AccessFlags\n"
+    },
+    {
+      "ea": 41112,
+      "length": 31,
+      "type": 0,
+      "text": "NbioSmuServiceRequestV11 Exit\n"
+    },
+    {
+      "ea": 41144,
+      "length": 23,
+      "type": 0,
+      "text": "IdsHookFunc HookId %x\n"
+    },
+    {
+      "ea": 41168,
+      "length": 31,
+      "type": 0,
+      "text": "IdsNvTableSize return 0, exit\n"
+    },
+    {
+      "ea": 41200,
+      "length": 27,
+      "type": 0,
+      "text": "Get IdsNV table size 0x%x\n"
+    },
+    {
+      "ea": 41232,
+      "length": 26,
+      "type": 0,
+      "text": "Allocate Heap fail, exit\n"
+    },
+    {
+      "ea": 41264,
+      "length": 40,
+      "type": 0,
+      "text": "GetIdsNvTable Status return fail, exit\n"
+    },
+    {
+      "ea": 41304,
+      "length": 30,
+      "type": 0,
+      "text": "CBS data exceed the boundary\n"
+    },
+    {
+      "ea": 41336,
+      "length": 37,
+      "type": 0,
+      "text": "PcdSmuFeatureControlDefines(0x%08x)\n"
+    },
+    {
+      "ea": 41376,
+      "length": 29,
+      "type": 0,
+      "text": "-- LCLK Frequency Config --\n"
+    },
+    {
+      "ea": 41416,
+      "length": 7,
+      "type": 0,
+      "text": "593Mhz"
+    },
+    {
+      "ea": 41424,
+      "length": 8,
+      "type": 0,
+      "text": "unknown"
+    },
+    {
+      "ea": 41440,
+      "length": 75,
+      "type": 0,
+      "text": "Socket%x RootComplex 0x%02X (NBIO%x) LclkFreq=%a, PCD(BitField[%d:%d]=%x)\n"
+    },
+    {
+      "ea": 41520,
+      "length": 39,
+      "type": 0,
+      "text": "-- PcdAmdNbioLclkDpmLevel = 0x%08x --\n"
+    }
+  ],
+  "key_hits": [
+    {
+      "ea": 32296,
+      "text": "SmuFixupPlatformConfigSP3",
+      "hits": [
+        "SmuFixupPlatformConfigSP3"
+      ],
+      "xrefs": [
+        {
+          "from": 4787,
+          "to": 32296,
+          "type": 1,
+          "func_start": 4764,
+          "func_name": "sub_129C"
+        },
+        {
+          "from": 5426,
+          "to": 32296,
+          "type": 1,
+          "func_start": 4764,
+          "func_name": "sub_129C"
+        }
+      ]
+    },
+    {
+      "ea": 32328,
+      "text": "Setting PcdSmuFeatureControlDefines to 0x%x for SP3\n",
+      "hits": [
+        "Setting PcdSmuFeatureControlDefines"
+      ],
+      "xrefs": [
+        {
+          "from": 4875,
+          "to": 32328,
+          "type": 1,
+          "func_start": 4764,
+          "func_name": "sub_129C"
+        }
+      ]
+    },
+    {
+      "ea": 32592,
+      "text": "SmuFixupPlatformConfigSP3r2",
+      "hits": [
+        "SmuFixupPlatformConfigSP3"
+      ],
+      "xrefs": [
+        {
+          "from": 5558,
+          "to": 32592,
+          "type": 1,
+          "func_start": 5476,
+          "func_name": "sub_1564"
+        },
+        {
+          "from": 5629,
+          "to": 32592,
+          "type": 1,
+          "func_start": 5476,
+          "func_name": "sub_1564"
+        }
+      ]
+    },
+    {
+      "ea": 32624,
+      "text": "Setting PcdSmuFeatureControlDefines to 0x%x for SP3r2\n",
+      "hits": [
+        "Setting PcdSmuFeatureControlDefines"
+      ],
+      "xrefs": [
+        {
+          "from": 5592,
+          "to": 32624,
+          "type": 1,
+          "func_start": 5476,
+          "func_name": "sub_1564"
+        }
+      ]
+    },
+    {
+      "ea": 33968,
+      "text": " FEATURE_PPT                  %a\n",
+      "hits": [
+        "FEATURE_PPT"
+      ],
+      "xrefs": [
+        {
+          "from": 10691,
+          "to": 33968,
+          "type": 1,
+          "func_start": 10604,
+          "func_name": "sub_296C"
+        }
+      ]
+    },
+    {
+      "ea": 34008,
+      "text": " FEATURE_TDC                  %a\n",
+      "hits": [
+        "FEATURE_TDC"
+      ],
+      "xrefs": [
+        {
+          "from": 10716,
+          "to": 34008,
+          "type": 1,
+          "func_start": 10604,
+          "func_name": "sub_296C"
+        }
+      ]
+    },
+    {
+      "ea": 34048,
+      "text": " FEATURE_THERMAL              %a\n",
+      "hits": [
+        "THERMAL"
+      ],
+      "xrefs": [
+        {
+          "from": 10741,
+          "to": 34048,
+          "type": 1,
+          "func_start": 10604,
+          "func_name": "sub_296C"
+        }
+      ]
+    },
+    {
+      "ea": 34128,
+      "text": " FEATURE_EDC                  %a\n",
+      "hits": [
+        "FEATURE_EDC"
+      ],
+      "xrefs": [
+        {
+          "from": 10791,
+          "to": 34128,
+          "type": 1,
+          "func_start": 10604,
+          "func_name": "sub_296C"
+        }
+      ]
+    },
+    {
+      "ea": 34208,
+      "text": " FEATURE_PROCHOT              %a\n",
+      "hits": [
+        "PROCHOT"
+      ],
+      "xrefs": [
+        {
+          "from": 10841,
+          "to": 34208,
+          "type": 1,
+          "func_start": 10604,
+          "func_name": "sub_296C"
+        }
+      ]
+    },
+    {
+      "ea": 34288,
+      "text": " FEATURE_FCLK_DPM             %a\n",
+      "hits": [
+        "FEATURE_FCLK_DPM"
+      ],
+      "xrefs": [
+        {
+          "from": 10891,
+          "to": 34288,
+          "type": 1,
+          "func_start": 10604,
+          "func_name": "sub_296C"
+        }
+      ]
+    },
+    {
+      "ea": 34648,
+      "text": " FEATURE_DF_CSTATES           %a\n",
+      "hits": [
+        "FEATURE_DF_CSTATES"
+      ],
+      "xrefs": [
+        {
+          "from": 11116,
+          "to": 34648,
+          "type": 1,
+          "func_start": 10604,
+          "func_name": "sub_296C"
+        }
+      ]
+    },
+    {
+      "ea": 35752,
+      "text": "\nDF CSTATE CONFIG\n",
+      "hits": [
+        "DF CSTATE"
+      ],
+      "xrefs": [
+        {
+          "from": 11966,
+          "to": 35752,
+          "type": 1,
+          "func_start": 11356,
+          "func_name": "sub_2C5C"
+        }
+      ]
+    },
+    {
+      "ea": 41520,
+      "text": "-- PcdAmdNbioLclkDpmLevel = 0x%08x --\n",
+      "hits": [
+        "PcdAmdNbioLclkDpmLevel"
+      ],
+      "xrefs": [
+        {
+          "from": 28225,
+          "to": 41520,
+          "type": 1,
+          "func_start": 27564,
+          "func_name": "sub_6BAC"
+        }
+      ]
+    }
+  ],
+  "raw_key_hits": [
+    {
+      "term": "Temperature",
+      "encoding": "ascii",
+      "file_offset": 36328,
+      "ea": 36328,
+      "xrefs": []
+    },
+    {
+      "term": "Temperature",
+      "encoding": "ascii",
+      "file_offset": 36392,
+      "ea": 36392,
+      "xrefs": []
+    },
+    {
+      "term": "PROCHOT",
+      "encoding": "ascii",
+      "file_offset": 34217,
+      "ea": 34217,
+      "xrefs": []
+    }
+  ],
+  "decompiled_function_count": 117
+}

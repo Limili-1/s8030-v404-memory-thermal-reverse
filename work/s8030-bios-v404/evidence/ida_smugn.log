@@ -1,0 +1,56 @@
+Possible file format: Portable executable for AMD64 (PE) (C:\PROGRA~1\IDAPRO~1.4\loaders\pe.dll)
+
+  bytes   pages size description
+--------- ----- ---- --------------------------------------------
+   524288    64 8192 allocating memory for b-tree...
+   172032    21 8192 allocating memory for virtual array...
+   262144    32 8192 allocating memory for name pointers...
+-----------------------------------------------------------------
+   958464            total memory allocated
+
+Loading file 'G:\7R13UbuntuSSH\work\s8030-bios-v404\evidence\uefi_extract\decompressed\modules\d015E80D8_section_000C40C8_DRIVER_526f13b1-ebfa-4101-a2d7-82208877e1b7_SmuV11DxeGN.efi' into database...
+Detected file format: Portable executable for AMD64 (PE)
+Loading processor module C:\PROGRA~1\IDAPRO~1.4\procs\pc.dll for metapc...OK
+Autoanalysis subsystem has been initialized.
+  0. Creating a new segment  (0000000000000300-0000000000007100) ... ... OK
+  1. Creating a new segment  (0000000000000000-0000000000000300) ... ... OK
+  2. Creating a new segment  (0000000000007100-000000000000A400) ... ... OK
+  3. Creating a new segment  (000000000000A400-000000000000A800) ... ... OK
+  4. Creating a new segment  (000000000000A800-000000000000AC00) ... ... OK
+  5. Creating a new segment  (000000000000AC00-000000000000AD00) ... ... OK
+  6. Creating a new segment  (000000000000AD00-000000000000B000) ... ... OK
+Applying fixups...
+Assuming __fastcall calling convention by default
+Type library 'uefi64' loaded. Applying types...
+Types applied to 0 names.
+Plan  FLIRT signature: SEH for vc64 7-14
+Marking typical code sequences...
+Flushing buffers, please wait...ok
+File 'G:\7R13UbuntuSSH\work\s8030-bios-v404\evidence\uefi_extract\decompressed\modules\d015E80D8_section_000C40C8_DRIVER_526f13b1-ebfa-4101-a2d7-82208877e1b7_SmuV11DxeGN.efi' has been successfully loaded into the database.
+Flushing buffers, please wait...ok
+Hex-Rays Decompiler plugin has been loaded (v9.4.0.260610)
+  License: 14-0000-FFFF-88  (1 user)
+  The hotkeys are F5: decompile, Ctrl-F5: decompile all.
+
+  Please check the Edit/Plugins menu for more information.
+Hex-rays version 9.4.0.260610 has been detected, gooMBA plugin ready to use
+Using type parser: legacy
+IDA is analysing the input file...
+You may start to explore the input file right now.
+Using FLIRT signature: SEH for vc64 7-14
+Propagating type information...
+Function argument information has been propagated
+lumina: bad signature
+The initial autoanalysis has been finished.
+G:\7R13UbuntuSSH\work\s8030-bios-v404\notes\ida_survey.py:144: DeprecationWarning: getseg() is deprecated, use get_segment_info()
+  seg = ida_segment.getseg(seg_ea)
+G:\7R13UbuntuSSH\work\s8030-bios-v404\notes\ida_survey.py:148: DeprecationWarning: get_segm_name() is deprecated, use get_segment_name()
+  "name": ida_segment.get_segm_name(seg),
+G:\7R13UbuntuSSH\work\s8030-bios-v404\notes\ida_survey.py:149: DeprecationWarning: get_segm_class() is deprecated, use get_segment_class()
+  "class": ida_segment.get_segm_class(seg),
+G:\7R13UbuntuSSH\work\s8030-bios-v404\notes\ida_survey.py:156: DeprecationWarning: get_func() is deprecated, use get_func_start or get_func_entry_info()
+  func = ida_funcs.get_func(ea)
+IDA_SURVEY=G:\7R13UbuntuSSH\work\s8030-bios-v404\evidence\uefi_extract\decompressed\modules\d015E80D8_section_000C40C8_DRIVER_526f13b1-ebfa-4101-a2d7-82208877e1b7_SmuV11DxeGN.efi.ida_survey.json
+FUNCTIONS=117 STRINGS=264 KEY_HITS=13
+Flushing buffers, please wait...ok
+Unloading IDP module C:\PROGRA~1\IDAPRO~1.4\procs\pc.dll...

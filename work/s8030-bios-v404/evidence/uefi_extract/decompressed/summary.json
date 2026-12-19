@@ -1,0 +1,10 @@
+{
+  "lzma_sections": 11,
+  "decompressed": 11,
+  "failed": 0,
+  "nested_volumes": 2,
+  "nested_modules": 587,
+  "methods": {
+    "auto": 11
+  }
+}

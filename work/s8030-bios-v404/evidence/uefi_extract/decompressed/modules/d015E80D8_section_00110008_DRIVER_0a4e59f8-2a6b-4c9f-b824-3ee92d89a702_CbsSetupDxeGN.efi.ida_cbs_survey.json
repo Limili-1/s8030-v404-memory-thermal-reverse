@@ -1,0 +1,9 @@
+{
+  "source": "G:\\7R13UbuntuSSH\\work\\s8030-bios-v404\\evidence\\uefi_extract\\decompressed\\modules\\d015E80D8_section_00110008_DRIVER_0a4e59f8-2a6b-4c9f-b824-3ee92d89a702_CbsSetupDxeGN.efi",
+  "imagebase": 0,
+  "entry": 1072,
+  "finding_count": 0,
+  "target_function_count": 0,
+  "findings": [],
+  "decompiled": []
+}

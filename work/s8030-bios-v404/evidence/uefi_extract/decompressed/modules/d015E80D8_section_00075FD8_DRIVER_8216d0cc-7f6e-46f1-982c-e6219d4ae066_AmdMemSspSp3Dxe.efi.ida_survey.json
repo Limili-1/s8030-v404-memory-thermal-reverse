@@ -1,0 +1,654 @@
+{
+  "source": "G:\\7R13UbuntuSSH\\work\\s8030-bios-v404\\evidence\\uefi_extract\\decompressed\\modules\\d015E80D8_section_00075FD8_DRIVER_8216d0cc-7f6e-46f1-982c-e6219d4ae066_AmdMemSspSp3Dxe.efi",
+  "processor": "metapc",
+  "imagebase": 0,
+  "entry": 896,
+  "is_64bit": true,
+  "segments": [
+    {
+      "start": 0,
+      "end": 768,
+      "name": "HEADER",
+      "class": "DATA",
+      "perm": 0,
+      "bitness": 2
+    },
+    {
+      "start": 768,
+      "end": 10496,
+      "name": ".text",
+      "class": "CODE",
+      "perm": 5,
+      "bitness": 2
+    },
+    {
+      "start": 10496,
+      "end": 15616,
+      "name": ".data",
+      "class": "DATA",
+      "perm": 6,
+      "bitness": 2
+    },
+    {
+      "start": 15616,
+      "end": 16128,
+      "name": "seg003",
+      "class": "DATA",
+      "perm": 4,
+      "bitness": 2
+    },
+    {
+      "start": 16128,
+      "end": 16640,
+      "name": ".xdata",
+      "class": "DATA",
+      "perm": 4,
+      "bitness": 2
+    },
+    {
+      "start": 16640,
+      "end": 20480,
+      "name": "GAP",
+      "class": "DATA",
+      "perm": 6,
+      "bitness": 2
+    }
+  ],
+  "functions": [
+    {
+      "start": 768,
+      "end": 828,
+      "name": "sub_300",
+      "flags": 21504
+    },
+    {
+      "start": 832,
+      "end": 861,
+      "name": "sub_340",
+      "flags": 21504
+    },
+    {
+      "start": 864,
+      "end": 893,
+      "name": "sub_360",
+      "flags": 21504
+    },
+    {
+      "start": 896,
+      "end": 1048,
+      "name": "_ModuleEntryPoint",
+      "flags": 21504
+    },
+    {
+      "start": 1048,
+      "end": 1217,
+      "name": "sub_418",
+      "flags": 21504
+    },
+    {
+      "start": 1220,
+      "end": 1366,
+      "name": "sub_4C4",
+      "flags": 21504
+    },
+    {
+      "start": 1368,
+      "end": 1525,
+      "name": "sub_558",
+      "flags": 21504
+    },
+    {
+      "start": 1528,
+      "end": 3136,
+      "name": "sub_5F8",
+      "flags": 21520
+    },
+    {
+      "start": 3136,
+      "end": 3700,
+      "name": "sub_C40",
+      "flags": 21504
+    },
+    {
+      "start": 3700,
+      "end": 3780,
+      "name": "sub_E74",
+      "flags": 21504
+    },
+    {
+      "start": 3780,
+      "end": 3825,
+      "name": "sub_EC4",
+      "flags": 21504
+    },
+    {
+      "start": 3828,
+      "end": 3879,
+      "name": "sub_EF4",
+      "flags": 21504
+    },
+    {
+      "start": 3880,
+      "end": 7250,
+      "name": "sub_F28",
+      "flags": 21520
+    },
+    {
+      "start": 7252,
+      "end": 7286,
+      "name": "sub_1C54",
+      "flags": 21504
+    },
+    {
+      "start": 7288,
+      "end": 7393,
+      "name": "sub_1C78",
+      "flags": 21504
+    },
+    {
+      "start": 7396,
+      "end": 7674,
+      "name": "sub_1CE4",
+      "flags": 21504
+    },
+    {
+      "start": 7676,
+      "end": 7958,
+      "name": "sub_1DFC",
+      "flags": 21504
+    },
+    {
+      "start": 7960,
+      "end": 8043,
+      "name": "sub_1F18",
+      "flags": 21504
+    },
+    {
+      "start": 8044,
+      "end": 8090,
+      "name": "sub_1F6C",
+      "flags": 5120
+    },
+    {
+      "start": 8092,
+      "end": 8184,
+      "name": "sub_1F9C",
+      "flags": 21504
+    },
+    {
+      "start": 8184,
+      "end": 8277,
+      "name": "sub_1FF8",
+      "flags": 21504
+    },
+    {
+      "start": 8280,
+      "end": 8365,
+      "name": "sub_2058",
+      "flags": 21504
+    },
+    {
+      "start": 8368,
+      "end": 8470,
+      "name": "sub_20B0",
+      "flags": 21504
+    },
+    {
+      "start": 8472,
+      "end": 9180,
+      "name": "sub_2118",
+      "flags": 21520
+    },
+    {
+      "start": 9180,
+      "end": 9745,
+      "name": "sub_23DC",
+      "flags": 21520
+    },
+    {
+      "start": 9748,
+      "end": 9887,
+      "name": "sub_2614",
+      "flags": 21504
+    },
+    {
+      "start": 9888,
+      "end": 9929,
+      "name": "sub_26A0",
+      "flags": 21504
+    },
+    {
+      "start": 9932,
+      "end": 9967,
+      "name": "sub_26CC",
+      "flags": 21504
+    },
+    {
+      "start": 9968,
+      "end": 10025,
+      "name": "sub_26F0",
+      "flags": 21504
+    },
+    {
+      "start": 10028,
+      "end": 10074,
+      "name": "sub_272C",
+      "flags": 21504
+    },
+    {
+      "start": 10076,
+      "end": 10120,
+      "name": "sub_275C",
+      "flags": 21504
+    },
+    {
+      "start": 10120,
+      "end": 10262,
+      "name": "sub_2788",
+      "flags": 21504
+    }
+  ],
+  "strings": [
+    {
+      "ea": 464,
+      "length": 8,
+      "type": 0,
+      "text": ".text"
+    },
+    {
+      "ea": 504,
+      "length": 8,
+      "type": 0,
+      "text": ".data"
+    },
+    {
+      "ea": 584,
+      "length": 8,
+      "type": 0,
+      "text": ".xdata"
+    },
+    {
+      "ea": 10546,
+      "length": 6,
+      "type": 0,
+      "text": "en-US"
+    },
+    {
+      "ea": 12301,
+      "length": 5,
+      "type": 0,
+      "text": "A`Bti"
+    },
+    {
+      "ea": 13800,
+      "length": 38,
+      "type": 0,
+      "text": "Dump Post Package Repair Event Logs.\n"
+    },
+    {
+      "ea": 13840,
+      "length": 19,
+      "type": 0,
+      "text": "[AMD Basic Test]: "
+    },
+    {
+      "ea": 13864,
+      "length": 36,
+      "type": 0,
+      "text": "[Vendor Specific Test (SK Hynix)]: "
+    },
+    {
+      "ea": 13904,
+      "length": 35,
+      "type": 0,
+      "text": "[Vendor Specific Test (Samsung)]: "
+    },
+    {
+      "ea": 13944,
+      "length": 22,
+      "type": 0,
+      "text": "[AMD PMU BIST Test]: "
+    },
+    {
+      "ea": 13968,
+      "length": 8,
+      "type": 0,
+      "text": "SUCCESS"
+    },
+    {
+      "ea": 13984,
+      "length": 100,
+      "type": 0,
+      "text": "Repair Socket %d Channel %d ChipsetSelect %d RankMultiplier %d TargetDevice %d Bank %d Row %d : %a\n"
+    },
+    {
+      "ea": 14088,
+      "length": 14,
+      "type": 0,
+      "text": "<null string>"
+    },
+    {
+      "ea": 14104,
+      "length": 12,
+      "type": 0,
+      "text": "<null guid>"
+    },
+    {
+      "ea": 14120,
+      "length": 49,
+      "type": 0,
+      "text": "%08x-%04x-%04x-%02x%02x-%02x%02x%02x%02x%02x%02x"
+    },
+    {
+      "ea": 14176,
+      "length": 12,
+      "type": 0,
+      "text": "<null time>"
+    },
+    {
+      "ea": 14192,
+      "length": 26,
+      "type": 0,
+      "text": "%02d/%02d/%04d  %02d:%02d"
+    },
+    {
+      "ea": 14240,
+      "length": 8,
+      "type": 0,
+      "text": "Success"
+    },
+    {
+      "ea": 14265,
+      "length": 22,
+      "type": 0,
+      "text": "Warning Unknown Glyph"
+    },
+    {
+      "ea": 14290,
+      "length": 23,
+      "type": 0,
+      "text": "Warning Delete Failure"
+    },
+    {
+      "ea": 14315,
+      "length": 22,
+      "type": 0,
+      "text": "Warning Write Failure"
+    },
+    {
+      "ea": 14340,
+      "length": 25,
+      "type": 0,
+      "text": "Warning Buffer Too Small"
+    },
+    {
+      "ea": 14365,
+      "length": 14,
+      "type": 0,
+      "text": "Warning Stale "
+    },
+    {
+      "ea": 14400,
+      "length": 11,
+      "type": 0,
+      "text": "Load Error"
+    },
+    {
+      "ea": 14421,
+      "length": 18,
+      "type": 0,
+      "text": "Invalid Parameter"
+    },
+    {
+      "ea": 14442,
+      "length": 12,
+      "type": 0,
+      "text": "Unsupported"
+    },
+    {
+      "ea": 14463,
+      "length": 16,
+      "type": 0,
+      "text": "Bad Buffer Size"
+    },
+    {
+      "ea": 14484,
+      "length": 17,
+      "type": 0,
+      "text": "Buffer Too Small"
+    },
+    {
+      "ea": 14505,
+      "length": 10,
+      "type": 0,
+      "text": "Not Ready"
+    },
+    {
+      "ea": 14526,
+      "length": 13,
+      "type": 0,
+      "text": "Device Error"
+    },
+    {
+      "ea": 14547,
+      "length": 16,
+      "type": 0,
+      "text": "Write Protected"
+    },
+    {
+      "ea": 14568,
+      "length": 17,
+      "type": 0,
+      "text": "Out of Resources"
+    },
+    {
+      "ea": 14589,
+      "length": 15,
+      "type": 0,
+      "text": "Volume Corrupt"
+    },
+    {
+      "ea": 14610,
+      "length": 12,
+      "type": 0,
+      "text": "Volume Full"
+    },
+    {
+      "ea": 14631,
+      "length": 9,
+      "type": 0,
+      "text": "No Media"
+    },
+    {
+      "ea": 14652,
+      "length": 14,
+      "type": 0,
+      "text": "Media changed"
+    },
+    {
+      "ea": 14673,
+      "length": 10,
+      "type": 0,
+      "text": "Not Found"
+    },
+    {
+      "ea": 14694,
+      "length": 14,
+      "type": 0,
+      "text": "Access Denied"
+    },
+    {
+      "ea": 14715,
+      "length": 12,
+      "type": 0,
+      "text": "No Response"
+    },
+    {
+      "ea": 14736,
+      "length": 11,
+      "type": 0,
+      "text": "No mapping"
+    },
+    {
+      "ea": 14757,
+      "length": 9,
+      "type": 0,
+      "text": "Time out"
+    },
+    {
+      "ea": 14778,
+      "length": 12,
+      "type": 0,
+      "text": "Not started"
+    },
+    {
+      "ea": 14799,
+      "length": 16,
+      "type": 0,
+      "text": "Already started"
+    },
+    {
+      "ea": 14820,
+      "length": 8,
+      "type": 0,
+      "text": "Aborted"
+    },
+    {
+      "ea": 14841,
+      "length": 11,
+      "type": 0,
+      "text": "ICMP Error"
+    },
+    {
+      "ea": 14862,
+      "length": 11,
+      "type": 0,
+      "text": "TFTP Error"
+    },
+    {
+      "ea": 14883,
+      "length": 15,
+      "type": 0,
+      "text": "Protocol Error"
+    },
+    {
+      "ea": 14904,
+      "length": 21,
+      "type": 0,
+      "text": "Incompatible Version"
+    },
+    {
+      "ea": 14925,
+      "length": 19,
+      "type": 0,
+      "text": "Security Violation"
+    },
+    {
+      "ea": 14946,
+      "length": 10,
+      "type": 0,
+      "text": "CRC Error"
+    },
+    {
+      "ea": 14967,
+      "length": 13,
+      "type": 0,
+      "text": "End of Media"
+    },
+    {
+      "ea": 14988,
+      "length": 14,
+      "type": 0,
+      "text": "Reserved (29)"
+    },
+    {
+      "ea": 15009,
+      "length": 14,
+      "type": 0,
+      "text": "Reserved (30)"
+    },
+    {
+      "ea": 15030,
+      "length": 12,
+      "type": 0,
+      "text": "End of File"
+    },
+    {
+      "ea": 15051,
+      "length": 17,
+      "type": 0,
+      "text": "Invalid Language"
+    },
+    {
+      "ea": 15072,
+      "length": 17,
+      "type": 0,
+      "text": "Compromised Data"
+    },
+    {
+      "ea": 15104,
+      "length": 16,
+      "type": 0,
+      "text": "0123456789ABCDEF"
+    },
+    {
+      "ea": 15120,
+      "length": 7,
+      "type": 0,
+      "text": "x-UEFI"
+    }
+  ],
+  "key_hits": [],
+  "raw_key_hits": [
+    {
+      "term": "Dram Temp Controlled Refresh Enable",
+      "encoding": "utf16le",
+      "file_offset": 11433,
+      "ea": 11433,
+      "xrefs": []
+    },
+    {
+      "term": "Dimm Sensor Fine Grain Mode",
+      "encoding": "utf16le",
+      "file_offset": 11229,
+      "ea": 11229,
+      "xrefs": []
+    },
+    {
+      "term": "Mem Bus Freq Limit",
+      "encoding": "utf16le",
+      "file_offset": 11578,
+      "ea": 11578,
+      "xrefs": []
+    },
+    {
+      "term": "Dram Double Refresh Rate",
+      "encoding": "utf16le",
+      "file_offset": 11654,
+      "ea": 11654,
+      "xrefs": []
+    },
+    {
+      "term": "Odts Cmd Throt Enable",
+      "encoding": "utf16le",
+      "file_offset": 12049,
+      "ea": 12049,
+      "xrefs": []
+    },
+    {
+      "term": "Odts Cmd Throt Cycle",
+      "encoding": "utf16le",
+      "file_offset": 12094,
+      "ea": 12094,
+      "xrefs": []
+    },
+    {
+      "term": "Chipsel/Bank Interleave",
+      "encoding": "utf16le",
+      "file_offset": 11136,
+      "ea": 11136,
+      "xrefs": []
+    }
+  ],
+  "decompiled_function_count": 32
+}

@@ -1,0 +1,227 @@
+{
+  "remote_start": "2026-11-25T09:28:32+08:00",
+  "bandwidth": {
+    "high": {
+      "samples": 3,
+      "total_gbs_median": 24.562,
+      "copy_gbs_median": 9.825,
+      "triad_gbs_median": 14.737
+    },
+    "transition": {
+      "samples": 1,
+      "total_gbs_median": 15.129,
+      "copy_gbs_median": 6.052,
+      "triad_gbs_median": 9.078
+    },
+    "low": {
+      "samples": 10,
+      "total_gbs_median": 8.711500000000001,
+      "copy_gbs_median": 3.4850000000000003,
+      "triad_gbs_median": 5.2275
+    },
+    "low_over_high": 0.3546738864913281
+  },
+  "bmc": {
+    "high": {
+      "a0_c": 62,
+      "b0_c": 60,
+      "e0_c": 53,
+      "f0_c": 52,
+      "cpu_tctl_c": 58
+    },
+    "transition": {
+      "a0_c": 68,
+      "b0_c": 66,
+      "e0_c": 55,
+      "f0_c": 55,
+      "cpu_tctl_c": 61
+    },
+    "low": {
+      "a0_c": 73.5,
+      "b0_c": 71.0,
+      "e0_c": 58.5,
+      "f0_c": 58.0,
+      "cpu_tctl_c": 63.0
+    },
+    "low_max": {
+      "a0_c": 76,
+      "b0_c": 73,
+      "e0_c": 60,
+      "f0_c": 59,
+      "cpu_tctl_c": 63
+    }
+  },
+  "hsmp": {
+    "high": {
+      "samples": 9,
+      "fclk_mhz": [
+        1200.0
+      ],
+      "mclk_mhz": [
+        1200.0
+      ],
+      "socket_power_mw_median": 78394.0,
+      "prochot_max": 0.0,
+      "ddr_util_gbps_median": 33.0,
+      "ddr_percent_median": 44.0,
+      "c0_percent_median": 13.0
+    },
+    "transition": {
+      "samples": 3,
+      "fclk_mhz": [
+        1200.0
+      ],
+      "mclk_mhz": [
+        1200.0
+      ],
+      "socket_power_mw_median": 82498.0,
+      "prochot_max": 0.0,
+      "ddr_util_gbps_median": 33.0,
+      "ddr_percent_median": 44.0,
+      "c0_percent_median": 25.0
+    },
+    "low": {
+      "samples": 30,
+      "fclk_mhz": [
+        1200.0
+      ],
+      "mclk_mhz": [
+        1200.0
+      ],
+      "socket_power_mw_median": 77255.0,
+      "prochot_max": 0.0,
+      "ddr_util_gbps_median": 10.0,
+      "ddr_percent_median": 13.0,
+      "c0_percent_median": 25.0
+    }
+  },
+  "df_channels": {
+    "high": {
+      "0": {
+        "rate_median": 129812632.18396063,
+        "rate_p99": 256387031.1269607,
+        "rate_max": 256387031.1269607
+      },
+      "1": {
+        "rate_median": 129576759.09803998,
+        "rate_p99": 256382560.52688253,
+        "rate_max": 256382560.52688253
+      },
+      "2": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "3": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "4": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "5": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "6": {
+        "rate_median": 161431785.28111437,
+        "rate_p99": 178104203.23450783,
+        "rate_max": 178104203.23450783
+      },
+      "7": {
+        "rate_median": 161394833.85013643,
+        "rate_p99": 177869929.28683895,
+        "rate_max": 177869929.28683895
+      }
+    },
+    "transition": {
+      "0": {
+        "rate_median": 159783824.404931,
+        "rate_p99": 159783824.404931,
+        "rate_max": 159783824.404931
+      },
+      "1": {
+        "rate_median": 160196020.60344303,
+        "rate_p99": 160196020.60344303,
+        "rate_max": 160196020.60344303
+      },
+      "2": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "3": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "4": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "5": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "6": {
+        "rate_median": 122963619.94080019,
+        "rate_p99": 122963619.94080019,
+        "rate_max": 122963619.94080019
+      },
+      "7": {
+        "rate_median": 122782188.49289788,
+        "rate_p99": 122782188.49289788,
+        "rate_max": 122782188.49289788
+      }
+    },
+    "low": {
+      "0": {
+        "rate_median": 73984242.80223028,
+        "rate_p99": 76436556.89930399,
+        "rate_max": 76436556.89930399
+      },
+      "1": {
+        "rate_median": 74011714.14376721,
+        "rate_p99": 76409728.01563434,
+        "rate_max": 76409728.01563434
+      },
+      "2": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "3": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "4": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "5": {
+        "rate_median": 0.0,
+        "rate_p99": 0.0,
+        "rate_max": 0.0
+      },
+      "6": {
+        "rate_median": 846886.3525258342,
+        "rate_p99": 881528.1656257317,
+        "rate_max": 881528.1656257317
+      },
+      "7": {
+        "rate_median": 830219.5346494433,
+        "rate_p99": 894341.0517904628,
+        "rate_max": 894341.0517904628
+      }
+    }
+  },
+  "conclusion": "The 72 GiB working set exercised all four populated DF channels. Bandwidth then collapsed from a 24.56 GB/s high state to an 8.71 GB/s floor while FCLK/MCLK remained 1200 MHz and PROCHOT remained zero. The transition occurred at A0/B0 68/66 C while E0/F0 were only 55/55 C, and all four channel rates fell together. This supports a host-wide UMC command-throttle state triggered by the hot A/B pair rather than local throttling caused by E/F temperature."
+}

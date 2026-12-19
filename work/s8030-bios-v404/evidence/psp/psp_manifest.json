@@ -1,0 +1,352 @@
+{
+  "directories": [
+    {
+      "offset": 1531904,
+      "offset_hex": "0x176000",
+      "checksum": 4064145529,
+      "total_entries": 17,
+      "additional_info": 1296,
+      "entries": [
+        {
+          "index": 0,
+          "type": 0,
+          "size": 1088,
+          "address": 1532928,
+          "address_hex": "0x176400",
+          "sha256": "ae2456af6c6ad234badd6c75e58915be61568286766083853bf668e6e23977c3",
+          "path": "psp_00176000_type_00_00176400.bin",
+          "head_hex": "01000000e6002122fb58419399d15fee7b131351e6002122fb58419399d15fee"
+        },
+        {
+          "index": 1,
+          "type": 1,
+          "size": 131072,
+          "address": 4240384,
+          "address_hex": "0x40B400",
+          "sha256": "8cc9ebc9a5fba116bf9b7041745c094cc511f33daf1b1d93d118218b6e24b41f",
+          "path": "psp_00176000_type_01_0040B400.bin",
+          "head_hex": "0000000000000000000000000000000024505331405201000000000000000000"
+        },
+        {
+          "index": 2,
+          "type": 3,
+          "size": 87360,
+          "address": 1534208,
+          "address_hex": "0x176900",
+          "sha256": "45e1df8a8c89fad73d9ddf2d7d1fb570c8dc9a3d627446ee4067e622403a1b8e",
+          "path": "psp_00176000_type_03_00176900.bin",
+          "head_hex": "0000000000000000000000000000000024505331405201000000000000000000"
+        },
+        {
+          "index": 3,
+          "type": 8,
+          "size": 120928,
+          "address": 1621760,
+          "address_hex": "0x18BF00",
+          "sha256": "7221a74a9bbdc2d918c1ef43a055e264d7fec3944a75e4ad65b39f49e66911c1",
+          "path": "psp_00176000_type_08_0018BF00.bin",
+          "head_hex": "ea39e96df72735335d74f96c9598bed524505331000004000000000000000000"
+        },
+        {
+          "index": 4,
+          "type": 10,
+          "size": 1600,
+          "address": 1742848,
+          "address_hex": "0x1A9800",
+          "sha256": "1a9db091bc52fd1bbc0236d3dfa7e874f8bebf92a0a3a00ae47d4f2bbba3645b",
+          "path": "psp_00176000_type_0A_001A9800.bin",
+          "head_hex": "010000001dc2d1f2ea2e436faf0908c549bba5bfe6002122fb58419399d15fee"
+        },
+        {
+          "index": 6,
+          "type": 18,
+          "size": 1056,
+          "address": 1744640,
+          "address_hex": "0x1A9F00",
+          "sha256": "4fd9390265b16eb4f1894796c2c226730934cbc1e66b44da5cf465adae3f9eb4",
+          "path": "psp_00176000_type_12_001A9F00.bin",
+          "head_hex": "db281d22f646477882de654c43890e5024505331000004000000000000000000"
+        },
+        {
+          "index": 7,
+          "type": 19,
+          "size": 15104,
+          "address": 1745920,
+          "address_hex": "0x1AA400",
+          "sha256": "edd4664cdc210079b6a3c6cdd4937ad5c38fcbe896f760901ad9f8ee5d2c09b9",
+          "path": "psp_00176000_type_13_001AA400.bin",
+          "head_hex": "0000000000000000000000000000000024505331003800000000000000000000"
+        },
+        {
+          "index": 8,
+          "type": 33,
+          "size": 16,
+          "address": 1761024,
+          "address_hex": "0x1ADF00",
+          "sha256": "58ffdcbc5938b5536b3fed170afdca0f8b0708be9010703c979dd8ecc868d9a0",
+          "path": "psp_00176000_type_21_001ADF00.bin",
+          "head_hex": "2baa5fbfebc6ae37086c1b0d3b8717c8"
+        },
+        {
+          "index": 9,
+          "type": 34,
+          "size": 4096,
+          "address": 1761280,
+          "address_hex": "0x1AE000",
+          "sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6",
+          "path": "psp_00176000_type_22_001AE000.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 10,
+          "type": 36,
+          "size": 13040,
+          "address": 1765376,
+          "address_hex": "0x1AF000",
+          "sha256": "57440b315f4003d9faa0bc8b9e60f227b780a5a17b315a6b47488bf436e0b7c2",
+          "path": "psp_00176000_type_24_001AF000.bin",
+          "head_hex": "0000000000000000000000000000000024505331c08700000000000000000000"
+        },
+        {
+          "index": 11,
+          "type": 42,
+          "size": 53744,
+          "address": 1778432,
+          "address_hex": "0x1B2300",
+          "sha256": "ea90cdda3cd8b65dfeb2947a8277f192c4d488d4d3a9637c7a2c5210efefbdf3",
+          "path": "psp_00176000_type_2A_001B2300.bin",
+          "head_hex": "fd23796f954a04013a0b8c23d652e1c724505331000004000000000000000000"
+        },
+        {
+          "index": 12,
+          "type": 48,
+          "size": 566464,
+          "address": 1832192,
+          "address_hex": "0x1BF500",
+          "sha256": "ed43ae355a0b52132852abad569c1bcca63866ee811c69058e278d5ccecf8db6",
+          "path": "psp_00176000_type_30_001BF500.bin",
+          "head_hex": "3056c7dbb2435414c1cc7897317cf2c524505331a00000000000000000000000"
+        },
+        {
+          "index": 13,
+          "type": 64,
+          "size": 1024,
+          "address": 4239360,
+          "address_hex": "0x40B000",
+          "sha256": "c88a1e585848701ab532632aa46fb00e7170a03ace1419abefd022cb0c373f4b",
+          "path": "psp_00176000_type_40_0040B000.bin",
+          "head_hex": "24504c328f2a58d71100000000050000010000000000020000b4400000000000"
+        },
+        {
+          "index": 14,
+          "type": 66,
+          "size": 5296,
+          "address": 2398720,
+          "address_hex": "0x249A00",
+          "sha256": "0a4d116b29bb758169dc2a848c673fac525d1616abba03510f58743bbeadaa6e",
+          "path": "psp_00176000_type_42_00249A00.bin",
+          "head_hex": "0000000000000000000000000000000000000000d04000000000000000000000"
+        },
+        {
+          "index": 15,
+          "type": 67,
+          "size": 1600,
+          "address": 2404096,
+          "address_hex": "0x24AF00",
+          "sha256": "bbd3d0d106b62f0357ad2c1ed3bc71781daa302046fb735861a7f17b3dabf056",
+          "path": "psp_00176000_type_43_0024AF00.bin",
+          "head_hex": "0100000060fd3b519db54f67a2dd3125b3970acbe6002122fb58419399d15fee"
+        },
+        {
+          "index": 16,
+          "type": 78,
+          "size": 1600,
+          "address": 2405888,
+          "address_hex": "0x24B600",
+          "sha256": "f2d0c0ae98e64a6ffe4aa4a9ba3bf95e9d0cc872a942c12fe3378619194683bf",
+          "path": "psp_00176000_type_4E_0024B600.bin",
+          "head_hex": "01000000cc0d9a6b137b43809829131a88ca3eade6002122fb58419399d15fee"
+        }
+      ]
+    },
+    {
+      "offset": 17457152,
+      "offset_hex": "0x10A6000",
+      "checksum": 909400440,
+      "total_entries": 18,
+      "additional_info": 536872208,
+      "entries": [
+        {
+          "index": 0,
+          "type": 0,
+          "size": 1088,
+          "address": 680960,
+          "address_hex": "0xA6400",
+          "sha256": "769b7cd9026948adacd8471bc117a9a1ebb2cd7ed9c4fbfdfcd71a61c604ff48",
+          "path": "psp_010A6000_type_00_000A6400.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 1,
+          "type": 1,
+          "size": 131072,
+          "address": 2093056,
+          "address_hex": "0x1FF000",
+          "sha256": "6ad8f09b9ca73654fdee440097c3bf0d7575331b6bd0bc6e518aec3111f678e6",
+          "path": "psp_010A6000_type_01_001FF000.bin",
+          "head_hex": "63d463c58f09c863c108d4fb71eaf1e2c705e4f16024d4d2b997da5bbc5740f6"
+        },
+        {
+          "index": 2,
+          "type": 3,
+          "size": 92160,
+          "address": 682240,
+          "address_hex": "0xA6900",
+          "sha256": "fc7bc70fa8de6eb76d3a6c47669324e70f084c326e0ea1166224c516b5c4e642",
+          "path": "psp_010A6000_type_03_000A6900.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 3,
+          "type": 8,
+          "size": 130144,
+          "address": 774400,
+          "address_hex": "0xBD100",
+          "sha256": "2af1e763d676c2c7325ab668bbfb1a5df4c6bc1d7b81fc9f4974181963348058",
+          "path": "psp_010A6000_type_08_000BD100.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 4,
+          "type": 10,
+          "size": 1600,
+          "address": 904704,
+          "address_hex": "0xDCE00",
+          "sha256": "eac3349c2bcfb43181c9c4487645d3bd386076fa7f517dc8c1e871fba4fc8ba5",
+          "path": "psp_010A6000_type_0A_000DCE00.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 6,
+          "type": 18,
+          "size": 1056,
+          "address": 906496,
+          "address_hex": "0xDD500",
+          "sha256": "cfb8375808408fa803db5b09ab90086eb9fab195ae5b14a2084b1c66f9e567d2",
+          "path": "psp_010A6000_type_12_000DD500.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 7,
+          "type": 19,
+          "size": 10496,
+          "address": 907776,
+          "address_hex": "0xDDA00",
+          "sha256": "b9138c2d5401f022bfebf18791069313e85c3fcac99d257449e8edd042fce9f6",
+          "path": "psp_010A6000_type_13_000DDA00.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 8,
+          "type": 33,
+          "size": 48,
+          "address": 918272,
+          "address_hex": "0xE0300",
+          "sha256": "80a76a18acf8cb64fec3a659ffc4bab4a87cd9a6fde4dab2161a8751d136c9d2",
+          "path": "psp_010A6000_type_21_000E0300.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 9,
+          "type": 34,
+          "size": 4096,
+          "address": 921600,
+          "address_hex": "0xE1000",
+          "sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6",
+          "path": "psp_010A6000_type_22_000E1000.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 10,
+          "type": 36,
+          "size": 46992,
+          "address": 925696,
+          "address_hex": "0xE2000",
+          "sha256": "610f45a6f655902364ef2d6d7cc9f2f33ad08b218f73a3a3312b8cd25f2c0299",
+          "path": "psp_010A6000_type_24_000E2000.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 11,
+          "type": 42,
+          "size": 60800,
+          "address": 972800,
+          "address_hex": "0xED800",
+          "sha256": "5a8ad6c61ce627c8ea4544d4b875f8a78d435e910cd4dce4426678dc12e56749",
+          "path": "psp_010A6000_type_2A_000ED800.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 12,
+          "type": 48,
+          "size": 584944,
+          "address": 1033728,
+          "address_hex": "0xFC600",
+          "sha256": "3ec816c04e401c30df928e97e449212531e3a82acfbf8f305275fb9409ca2aea",
+          "path": "psp_010A6000_type_30_000FC600.bin",
+          "head_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        {
+          "index": 13,
+          "type": 56,
+          "size": 32768,
+          "address": 2060288,
+          "address_hex": "0x1F7000",
+          "sha256": "505ced00bea2d570c02240544095bcbdbfff13ba12abcf127095610426471f25",
+          "path": "psp_010A6000_type_38_001F7000.bin",
+          "head_hex": "310f0d5a922357299c34e501fb2622f6faaf5d8b6ccd83c5c9e1ab1807d24adc"
+        },
+        {
+          "index": 14,
+          "type": 64,
+          "size": 1024,
+          "address": 2056192,
+          "address_hex": "0x1F6000",
+          "sha256": "476d2eadc2c3415bb2475948209d3057623274f61efba38a23e79b1ec51bdbab",
+          "path": "psp_010A6000_type_40_001F6000.bin",
+          "head_hex": "8acb57bd8d1b6e193361ca8c86968e9e390b96ac58b361cb8e604f521c3872e2"
+        },
+        {
+          "index": 15,
+          "type": 66,
+          "size": 5312,
+          "address": 1618688,
+          "address_hex": "0x18B300",
+          "sha256": "907663fb262f4664832ced10e0bfad2637e9378a96cad283135f43557f103fdf",
+          "path": "psp_010A6000_type_42_0018B300.bin",
+          "head_hex": "a10000000003f5200f000000000000000000000000000000a100000000044332"
+        },
+        {
+          "index": 16,
+          "type": 71,
+          "size": 11072,
+          "address": 1624064,
+          "address_hex": "0x18C800",
+          "sha256": "126bf831635c99800211f3a9f139cfe32be930788bb3bccef2d67ec7e16de2bc",
+          "path": "psp_010A6000_type_47_0018C800.bin",
+          "head_hex": "01e7bb629263ee72fbdcadcb6b73f771bc5be95b2235c6b9157093560c1f444d"
+        },
+        {
+          "index": 17,
+          "type": 80,
+          "size": 4992,
+          "address": 1635328,
+          "address_hex": "0x18F400",
+          "sha256": "bb2fccbcbec25bf0ffabd5a224a60b14d594f0d2e90eeafb10fac80bb2a8150e",
+          "path": "psp_010A6000_type_50_0018F400.bin",
+          "head_hex": "a5e01e65c2bf1164012bd80c72695a900fb68342b093f683197d8e7badc73d3f"
+        }
+      ]
+    }
+  ]
+}

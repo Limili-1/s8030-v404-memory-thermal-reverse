@@ -1,0 +1,614 @@
+{
+  "cold": {
+    "prefix": "cold",
+    "baseline_gbs": 22.988,
+    "low_gbs": 6.943421509747759,
+    "transition_level_gbs": 14.965710754873879,
+    "drop_time_s": 53.0,
+    "drop_row": {
+      "elapsed_s": 53.0,
+      "cold_total_gbs": 14.862567852062591,
+      "cold_A0_C": 67.0,
+      "cold_B0_C": 65.83333333333333,
+      "cold_E0_C": 53.0,
+      "cold_F0_C": 51.0,
+      "cold_bmc_tctl_C": 65.0,
+      "cold_ubuntu_tctl_C": 65.5,
+      "cold_tccd1_C": 65.64487978764625,
+      "cold_tccd2_C": 63.68463936293875,
+      "hot_A0_C": 69.0,
+      "hot_B0_C": 68.0,
+      "hot_E0_C": 57.0,
+      "hot_F0_C": 56.0,
+      "hot_bmc_tctl_C": 66.0,
+      "hot_ubuntu_tctl_C": 66.25,
+      "hot_tccd1_C": 66.5390995497286,
+      "hot_tccd2_C": 65.0
+    },
+    "temperatures": {
+      "cold_A0_C": {
+        "at_drop_C": 67.0,
+        "max_0_100_C": 70.0,
+        "correlation_with_bandwidth": -0.846066937607509,
+        "first_cross_C": {
+          "60": 26.0,
+          "64": 38.0,
+          "65": 44.0,
+          "66": 47.0,
+          "67": 51.0,
+          "68": 63.0,
+          "70": 100.0,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_B0_C": {
+        "at_drop_C": 65.83333333333333,
+        "max_0_100_C": 68.0,
+        "correlation_with_bandwidth": -0.842301948324466,
+        "first_cross_C": {
+          "60": 28.0,
+          "64": 44.0,
+          "65": 51.0,
+          "66": 54.0,
+          "67": 72.0,
+          "68": 89.0,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_E0_C": {
+        "at_drop_C": 53.0,
+        "max_0_100_C": 54.0,
+        "correlation_with_bandwidth": -0.8664839352148271,
+        "first_cross_C": {
+          "60": null,
+          "64": null,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_F0_C": {
+        "at_drop_C": 51.0,
+        "max_0_100_C": 53.0,
+        "correlation_with_bandwidth": -0.877400907908026,
+        "first_cross_C": {
+          "60": null,
+          "64": null,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_bmc_tctl_C": {
+        "at_drop_C": 65.0,
+        "max_0_100_C": 66.0,
+        "correlation_with_bandwidth": -0.5750634482691881,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 9.0,
+          "65": 32.0,
+          "66": 72.0,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_ubuntu_tctl_C": {
+        "at_drop_C": 65.5,
+        "max_0_100_C": 66.69741682869287,
+        "correlation_with_bandwidth": -0.557043362543621,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 6.0,
+          "65": 7.0,
+          "66": 69.0,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_tccd1_C": {
+        "at_drop_C": 65.64487978764625,
+        "max_0_100_C": 68.86777908339344,
+        "correlation_with_bandwidth": -0.38026550735519904,
+        "first_cross_C": {
+          "60": 1.0,
+          "64": 5.0,
+          "65": 5.0,
+          "66": 5.0,
+          "67": 6.0,
+          "68": 6.0,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_tccd2_C": {
+        "at_drop_C": 63.68463936293875,
+        "max_0_100_C": 64.39483440667503,
+        "correlation_with_bandwidth": -0.4638856375628434,
+        "first_cross_C": {
+          "60": 4.0,
+          "64": 22.0,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_A0_C": {
+        "at_drop_C": 69.0,
+        "max_0_100_C": 72.0,
+        "correlation_with_bandwidth": -0.8182483355130735,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 14.0,
+          "65": 16.0,
+          "66": 23.0,
+          "67": 26.0,
+          "68": 32.0,
+          "70": 54.0,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_B0_C": {
+        "at_drop_C": 68.0,
+        "max_0_100_C": 70.2509225092251,
+        "correlation_with_bandwidth": -0.8119754740266781,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 20.0,
+          "65": 23.0,
+          "66": 29.0,
+          "67": 36.0,
+          "68": 48.0,
+          "70": 76.0,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_E0_C": {
+        "at_drop_C": 57.0,
+        "max_0_100_C": 58.0,
+        "correlation_with_bandwidth": -0.8311079044210623,
+        "first_cross_C": {
+          "60": null,
+          "64": null,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_F0_C": {
+        "at_drop_C": 56.0,
+        "max_0_100_C": 56.0,
+        "correlation_with_bandwidth": -0.8730182761485747,
+        "first_cross_C": {
+          "60": null,
+          "64": null,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_bmc_tctl_C": {
+        "at_drop_C": 66.0,
+        "max_0_100_C": 68.0,
+        "correlation_with_bandwidth": -0.6317159634881775,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 14.0,
+          "65": 16.0,
+          "66": 23.0,
+          "67": 60.0,
+          "68": 64.0,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_ubuntu_tctl_C": {
+        "at_drop_C": 66.25,
+        "max_0_100_C": 68.14456833475225,
+        "correlation_with_bandwidth": -0.7308984631241834,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 9.0,
+          "65": 14.0,
+          "66": 22.0,
+          "67": 58.0,
+          "68": 60.0,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_tccd1_C": {
+        "at_drop_C": 66.5390995497286,
+        "max_0_100_C": 70.58605252683923,
+        "correlation_with_bandwidth": -0.6078605060908857,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 8.0,
+          "65": 9.0,
+          "66": 19.0,
+          "67": 57.0,
+          "68": 58.0,
+          "70": 59.0,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_tccd2_C": {
+        "at_drop_C": 65.0,
+        "max_0_100_C": 66.10939070919677,
+        "correlation_with_bandwidth": -0.6570926418979034,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 16.0,
+          "65": 39.0,
+          "66": 64.0,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      }
+    }
+  },
+  "hot": {
+    "prefix": "hot",
+    "baseline_gbs": 23.949,
+    "low_gbs": 6.966208989805375,
+    "transition_level_gbs": 15.45760449490269,
+    "drop_time_s": 26.0,
+    "drop_row": {
+      "elapsed_s": 26.0,
+      "hot_total_gbs": 15.4486055028463,
+      "cold_A0_C": 60.0,
+      "cold_B0_C": 59.0,
+      "cold_E0_C": 52.0,
+      "cold_F0_C": 50.0,
+      "cold_bmc_tctl_C": 64.0,
+      "cold_ubuntu_tctl_C": 64.875,
+      "cold_tccd1_C": 65.10475075168935,
+      "cold_tccd2_C": 63.5,
+      "hot_A0_C": 67.0,
+      "hot_B0_C": 65.0,
+      "hot_E0_C": 56.0,
+      "hot_F0_C": 55.0,
+      "hot_bmc_tctl_C": 66.0,
+      "hot_ubuntu_tctl_C": 66.0,
+      "hot_tccd1_C": 66.0,
+      "hot_tccd2_C": 64.07028897009833
+    },
+    "temperatures": {
+      "cold_A0_C": {
+        "at_drop_C": 60.0,
+        "max_0_100_C": 70.0,
+        "correlation_with_bandwidth": -0.9182278339102504,
+        "first_cross_C": {
+          "60": 26.0,
+          "64": 38.0,
+          "65": 44.0,
+          "66": 47.0,
+          "67": 51.0,
+          "68": 63.0,
+          "70": 100.0,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_B0_C": {
+        "at_drop_C": 59.0,
+        "max_0_100_C": 68.0,
+        "correlation_with_bandwidth": -0.9168915483041772,
+        "first_cross_C": {
+          "60": 28.0,
+          "64": 44.0,
+          "65": 51.0,
+          "66": 54.0,
+          "67": 72.0,
+          "68": 89.0,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_E0_C": {
+        "at_drop_C": 52.0,
+        "max_0_100_C": 54.0,
+        "correlation_with_bandwidth": -0.8046327002981012,
+        "first_cross_C": {
+          "60": null,
+          "64": null,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_F0_C": {
+        "at_drop_C": 50.0,
+        "max_0_100_C": 53.0,
+        "correlation_with_bandwidth": -0.7979090890198475,
+        "first_cross_C": {
+          "60": null,
+          "64": null,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_bmc_tctl_C": {
+        "at_drop_C": 64.0,
+        "max_0_100_C": 66.0,
+        "correlation_with_bandwidth": -0.7865881732647768,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 9.0,
+          "65": 32.0,
+          "66": 72.0,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_ubuntu_tctl_C": {
+        "at_drop_C": 64.875,
+        "max_0_100_C": 66.69741682869287,
+        "correlation_with_bandwidth": -0.75765400156123,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 6.0,
+          "65": 7.0,
+          "66": 69.0,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_tccd1_C": {
+        "at_drop_C": 65.10475075168935,
+        "max_0_100_C": 68.86777908339344,
+        "correlation_with_bandwidth": -0.5304786475504168,
+        "first_cross_C": {
+          "60": 1.0,
+          "64": 5.0,
+          "65": 5.0,
+          "66": 5.0,
+          "67": 6.0,
+          "68": 6.0,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "cold_tccd2_C": {
+        "at_drop_C": 63.5,
+        "max_0_100_C": 64.39483440667503,
+        "correlation_with_bandwidth": -0.7459549871442916,
+        "first_cross_C": {
+          "60": 4.0,
+          "64": 22.0,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_A0_C": {
+        "at_drop_C": 67.0,
+        "max_0_100_C": 72.0,
+        "correlation_with_bandwidth": -0.9061885060830868,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 14.0,
+          "65": 16.0,
+          "66": 23.0,
+          "67": 26.0,
+          "68": 32.0,
+          "70": 54.0,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_B0_C": {
+        "at_drop_C": 65.0,
+        "max_0_100_C": 70.2509225092251,
+        "correlation_with_bandwidth": -0.9161554933970327,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 20.0,
+          "65": 23.0,
+          "66": 29.0,
+          "67": 36.0,
+          "68": 48.0,
+          "70": 76.0,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_E0_C": {
+        "at_drop_C": 56.0,
+        "max_0_100_C": 58.0,
+        "correlation_with_bandwidth": -0.7305987954158483,
+        "first_cross_C": {
+          "60": null,
+          "64": null,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_F0_C": {
+        "at_drop_C": 55.0,
+        "max_0_100_C": 56.0,
+        "correlation_with_bandwidth": -0.8517347426386983,
+        "first_cross_C": {
+          "60": null,
+          "64": null,
+          "65": null,
+          "66": null,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_bmc_tctl_C": {
+        "at_drop_C": 66.0,
+        "max_0_100_C": 68.0,
+        "correlation_with_bandwidth": -0.8368565714534938,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 14.0,
+          "65": 16.0,
+          "66": 23.0,
+          "67": 60.0,
+          "68": 64.0,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_ubuntu_tctl_C": {
+        "at_drop_C": 66.0,
+        "max_0_100_C": 68.14456833475225,
+        "correlation_with_bandwidth": -0.7990821535123389,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 9.0,
+          "65": 14.0,
+          "66": 22.0,
+          "67": 58.0,
+          "68": 60.0,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_tccd1_C": {
+        "at_drop_C": 66.0,
+        "max_0_100_C": 70.58605252683923,
+        "correlation_with_bandwidth": -0.7197979672513368,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 8.0,
+          "65": 9.0,
+          "66": 19.0,
+          "67": 57.0,
+          "68": 58.0,
+          "70": 59.0,
+          "75": null,
+          "88": null
+        }
+      },
+      "hot_tccd2_C": {
+        "at_drop_C": 64.07028897009833,
+        "max_0_100_C": 66.10939070919677,
+        "correlation_with_bandwidth": -0.7742957901191665,
+        "first_cross_C": {
+          "60": 0.0,
+          "64": 16.0,
+          "65": 39.0,
+          "66": 64.0,
+          "67": null,
+          "68": null,
+          "70": null,
+          "75": null,
+          "88": null
+        }
+      }
+    }
+  },
+  "round3_jc42": {
+    "event_time_s": 18.657,
+    "nearest_sample_s": 18.647,
+    "values_at_nearest": {
+      "jc42@0-0018.temp1_crit": 80000.0,
+      "jc42@0-0018.temp1_input": 57750.0,
+      "jc42@0-0018.temp1_max": 66000.0,
+      "jc42@0-0018.temp1_max_alarm": 0.0,
+      "jc42@0-001a.temp1_crit": 80000.0,
+      "jc42@0-001a.temp1_input": 57250.0,
+      "jc42@0-001a.temp1_max": 66000.0,
+      "jc42@0-001a.temp1_max_alarm": 0.0
+    },
+    "pre_event_median": {
+      "jc42@0-0018.temp1_crit": 80000.0,
+      "jc42@0-0018.temp1_input": 57750.0,
+      "jc42@0-0018.temp1_max": 66000.0,
+      "jc42@0-0018.temp1_max_alarm": 0.0,
+      "jc42@0-001a.temp1_crit": 80000.0,
+      "jc42@0-001a.temp1_input": 57250.0,
+      "jc42@0-001a.temp1_max": 66000.0,
+      "jc42@0-001a.temp1_max_alarm": 0.0
+    },
+    "post_event_median": {
+      "jc42@0-0018.temp1_crit": 80000.0,
+      "jc42@0-0018.temp1_input": 57750.0,
+      "jc42@0-0018.temp1_max": 66000.0,
+      "jc42@0-0018.temp1_max_alarm": 0.0,
+      "jc42@0-001a.temp1_crit": 80000.0,
+      "jc42@0-001a.temp1_input": 57250.0,
+      "jc42@0-001a.temp1_max": 66000.0,
+      "jc42@0-001a.temp1_max_alarm": 0.0
+    },
+    "max_alarm": {
+      "jc42@0-0018.temp1_max_alarm": 1.0,
+      "jc42@0-001a.temp1_max_alarm": 1.0
+    },
+    "max_input": {
+      "jc42@0-0018.temp1_input": 69500.0,
+      "jc42@0-001a.temp1_input": 67500.0
+    }
+  }
+}

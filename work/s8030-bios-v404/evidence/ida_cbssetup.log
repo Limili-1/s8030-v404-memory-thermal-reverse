@@ -1,0 +1,50 @@
+Possible file format: Portable executable for AMD64 (PE) (C:\PROGRA~1\IDAPRO~1.4\loaders\pe.dll)
+
+  bytes   pages size description
+--------- ----- ---- --------------------------------------------
+   909312   111 8192 allocating memory for b-tree...
+   909312   111 8192 allocating memory for virtual array...
+   262144    32 8192 allocating memory for name pointers...
+-----------------------------------------------------------------
+  2080768            total memory allocated
+
+Loading file 'G:\7R13UbuntuSSH\work\s8030-bios-v404\evidence\uefi_extract\decompressed\modules\d015E80D8_section_00110008_DRIVER_0a4e59f8-2a6b-4c9f-b824-3ee92d89a702_CbsSetupDxeGN.efi' into database...
+Detected file format: Portable executable for AMD64 (PE)
+Loading processor module C:\PROGRA~1\IDAPRO~1.4\procs\pc.dll for metapc...OK
+Autoanalysis subsystem has been initialized.
+  0. Creating a new segment  (0000000000000300-000000000000A500) ... ... OK
+  1. Creating a new segment  (0000000000000000-0000000000000300) ... ... OK
+  2. Creating a new segment  (000000000000A500-000000000000C500) ... ... OK
+  3. Creating a new segment  (000000000000C500-000000000000CA00) ... ... OK
+  4. Creating a new segment  (000000000000CA00-000000000000CE00) ... ... OK
+  5. Creating a new segment  (000000000000CE00-0000000000037B00) ... ... OK
+  6. Creating a new segment  (0000000000037B00-0000000000037C00) ... ... OK
+  7. Creating a new segment  (0000000000037C00-0000000000038000) ... ... OK
+Applying fixups...
+Assuming __fastcall calling convention by default
+Type library 'uefi64' loaded. Applying types...
+Types applied to 0 names.
+Plan  FLIRT signature: SEH for vc64 7-14
+Marking typical code sequences...
+Flushing buffers, please wait...ok
+File 'G:\7R13UbuntuSSH\work\s8030-bios-v404\evidence\uefi_extract\decompressed\modules\d015E80D8_section_00110008_DRIVER_0a4e59f8-2a6b-4c9f-b824-3ee92d89a702_CbsSetupDxeGN.efi' has been successfully loaded into the database.
+Flushing buffers, please wait...ok
+Hex-Rays Decompiler plugin has been loaded (v9.4.0.260610)
+  License: 14-0000-FFFF-88  (1 user)
+  The hotkeys are F5: decompile, Ctrl-F5: decompile all.
+
+  Please check the Edit/Plugins menu for more information.
+Hex-rays version 9.4.0.260610 has been detected, gooMBA plugin ready to use
+Using type parser: legacy
+IDA is analysing the input file...
+You may start to explore the input file right now.
+Using FLIRT signature: SEH for vc64 7-14
+Propagating type information...
+Function argument information has been propagated
+lumina: bad signature
+The initial autoanalysis has been finished.
+G:\7R13UbuntuSSH\work\s8030-bios-v404\notes\ida_cbs_survey.py:72: DeprecationWarning: get_func() is deprecated, use get_func_start or get_func_entry_info()
+  func = ida_funcs.get_func(func_ea)
+IDA_CBS_SURVEY=G:\7R13UbuntuSSH\work\s8030-bios-v404\evidence\uefi_extract\decompressed\modules\d015E80D8_section_00110008_DRIVER_0a4e59f8-2a6b-4c9f-b824-3ee92d89a702_CbsSetupDxeGN.efi.ida_cbs_survey.json FINDINGS=0 FUNCTIONS=0
+Flushing buffers, please wait...ok
+Unloading IDP module C:\PROGRA~1\IDAPRO~1.4\procs\pc.dll...

@@ -1,0 +1,639 @@
+[
+  {
+    "offset": 72500,
+    "offset_hex": "0x11B34",
+    "opcode": 7,
+    "length": 26,
+    "scope": true,
+    "prompt_id": 1014,
+    "prompt": "PPT Limit",
+    "help_id": 1015,
+    "help": "PPT Limit [W], Board Socket Power capability, adjustable up to motherboard programed PPT limit.",
+    "question_id": 301,
+    "var_store_id": 20480,
+    "var_store_info": 429,
+    "question_flags": 16,
+    "options": [],
+    "defaults": [
+      {
+        "offset": 72526,
+        "default_id": 0,
+        "type_id": 2,
+        "value": 0,
+        "payload_hex": "00000200000000"
+      }
+    ],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 72526,
+        "offset_hex": "0x11B4E",
+        "opcode": 91,
+        "length": 9,
+        "scope": false,
+        "payload_hex": "00000200000000"
+      },
+      {
+        "offset": 72535,
+        "offset_hex": "0x11B57",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  },
+  {
+    "offset": 72551,
+    "offset_hex": "0x11B67",
+    "opcode": 7,
+    "length": 26,
+    "scope": true,
+    "prompt_id": 1016,
+    "prompt": "TDC Limit",
+    "help_id": 1017,
+    "help": "TDC Limit [A], Board thermally constrained current delivery capability, adjustable up to motherboard programed board TDC limit.",
+    "question_id": 302,
+    "var_store_id": 20480,
+    "var_store_info": 433,
+    "question_flags": 16,
+    "options": [],
+    "defaults": [
+      {
+        "offset": 72577,
+        "default_id": 0,
+        "type_id": 2,
+        "value": 0,
+        "payload_hex": "00000200000000"
+      }
+    ],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 72577,
+        "offset_hex": "0x11B81",
+        "opcode": 91,
+        "length": 9,
+        "scope": false,
+        "payload_hex": "00000200000000"
+      },
+      {
+        "offset": 72586,
+        "offset_hex": "0x11B8A",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  },
+  {
+    "offset": 72602,
+    "offset_hex": "0x11B9A",
+    "opcode": 7,
+    "length": 26,
+    "scope": true,
+    "prompt_id": 1018,
+    "prompt": "EDC Limit",
+    "help_id": 1019,
+    "help": "EDC Limit [A], Board electrically constrained current delivery capability, adjustable up to motherboard programed board EDC limit.",
+    "question_id": 303,
+    "var_store_id": 20480,
+    "var_store_info": 437,
+    "question_flags": 16,
+    "options": [],
+    "defaults": [
+      {
+        "offset": 72628,
+        "default_id": 0,
+        "type_id": 2,
+        "value": 0,
+        "payload_hex": "00000200000000"
+      }
+    ],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 72628,
+        "offset_hex": "0x11BB4",
+        "opcode": 91,
+        "length": 9,
+        "scope": false,
+        "payload_hex": "00000200000000"
+      },
+      {
+        "offset": 72637,
+        "offset_hex": "0x11BBD",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  },
+  {
+    "offset": 73086,
+    "offset_hex": "0x11D7E",
+    "opcode": 5,
+    "length": 17,
+    "scope": true,
+    "prompt_id": 1047,
+    "prompt": "Package Power Limit Control",
+    "help_id": 1048,
+    "help": "Auto = Use the fused PPT\r\nManual = User can set customized PPT\r\n***PPT will be used as the ASIC power limit***",
+    "question_id": 312,
+    "var_store_id": 20480,
+    "var_store_info": 454,
+    "question_flags": 16,
+    "options": [
+      {
+        "offset": 73103,
+        "string_id": 41,
+        "text": "Manual",
+        "flags": 0,
+        "value": 256
+      },
+      {
+        "offset": 73110,
+        "string_id": 20,
+        "text": "Auto",
+        "flags": 0,
+        "value": 0
+      }
+    ],
+    "defaults": [
+      {
+        "offset": 73117,
+        "default_id": 0,
+        "type_id": 0,
+        "value": 0,
+        "payload_hex": "00000000"
+      }
+    ],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 73103,
+        "offset_hex": "0x11D8F",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "2900000001"
+      },
+      {
+        "offset": 73110,
+        "offset_hex": "0x11D96",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "1400000000"
+      },
+      {
+        "offset": 73117,
+        "offset_hex": "0x11D9D",
+        "opcode": 91,
+        "length": 6,
+        "scope": false,
+        "payload_hex": "00000000"
+      },
+      {
+        "offset": 73123,
+        "offset_hex": "0x11DA3",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  },
+  {
+    "offset": 73137,
+    "offset_hex": "0x11DB1",
+    "opcode": 7,
+    "length": 26,
+    "scope": true,
+    "prompt_id": 1049,
+    "prompt": "Package Power Limit",
+    "help_id": 1050,
+    "help": "Package Power Limit (PPT) [W]",
+    "question_id": 313,
+    "var_store_id": 20480,
+    "var_store_info": 455,
+    "question_flags": 16,
+    "options": [],
+    "defaults": [
+      {
+        "offset": 73163,
+        "default_id": 0,
+        "type_id": 2,
+        "value": 0,
+        "payload_hex": "00000200000000"
+      }
+    ],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 73163,
+        "offset_hex": "0x11DCB",
+        "opcode": 91,
+        "length": 9,
+        "scope": false,
+        "payload_hex": "00000200000000"
+      },
+      {
+        "offset": 73172,
+        "offset_hex": "0x11DD4",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  },
+  {
+    "offset": 73630,
+    "offset_hex": "0x11F9E",
+    "opcode": 5,
+    "length": 17,
+    "scope": true,
+    "prompt_id": 1075,
+    "prompt": "HSMP Support",
+    "help_id": 1076,
+    "help": "Select Host System Management Port support",
+    "question_id": 28771,
+    "var_store_id": 20480,
+    "var_store_info": 468,
+    "question_flags": 20,
+    "options": [
+      {
+        "offset": 73647,
+        "string_id": 26,
+        "text": "Disabled",
+        "flags": 0,
+        "value": 0
+      },
+      {
+        "offset": 73654,
+        "string_id": 25,
+        "text": "Enabled",
+        "flags": 0,
+        "value": 256
+      },
+      {
+        "offset": 73661,
+        "string_id": 20,
+        "text": "Auto",
+        "flags": 16,
+        "value": 3840
+      }
+    ],
+    "defaults": [],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 73647,
+        "offset_hex": "0x11FAF",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "1a00000000"
+      },
+      {
+        "offset": 73654,
+        "offset_hex": "0x11FB6",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "1900000001"
+      },
+      {
+        "offset": 73661,
+        "offset_hex": "0x11FBD",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "140010000f"
+      },
+      {
+        "offset": 73668,
+        "offset_hex": "0x11FC4",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  },
+  {
+    "offset": 73968,
+    "offset_hex": "0x120F0",
+    "opcode": 5,
+    "length": 17,
+    "scope": true,
+    "prompt_id": 1092,
+    "prompt": "DF PState Mode Select",
+    "help_id": 1093,
+    "help": "Selects the DF PState Mode\r\n- Normal\r\n- Limit Highest (FCLK is limited to DF Pstate FCLK Limit, only the highest DF Pstate is used)\r\n- Limit All (FCLK is limited to DF Pstate FCLK limit, all DF Pstates are used)",
+    "question_id": 328,
+    "var_store_id": 20480,
+    "var_store_info": 481,
+    "question_flags": 16,
+    "options": [
+      {
+        "offset": 73985,
+        "string_id": 1094,
+        "text": "Normal",
+        "flags": 0,
+        "value": 0
+      },
+      {
+        "offset": 73992,
+        "string_id": 1095,
+        "text": "Limit Highest",
+        "flags": 0,
+        "value": 256
+      },
+      {
+        "offset": 73999,
+        "string_id": 1096,
+        "text": "Limit All",
+        "flags": 0,
+        "value": 512
+      },
+      {
+        "offset": 74006,
+        "string_id": 20,
+        "text": "Auto",
+        "flags": 16,
+        "value": 65280
+      }
+    ],
+    "defaults": [],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 73985,
+        "offset_hex": "0x12101",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "4604000000"
+      },
+      {
+        "offset": 73992,
+        "offset_hex": "0x12108",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "4704000001"
+      },
+      {
+        "offset": 73999,
+        "offset_hex": "0x1210F",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "4804000002"
+      },
+      {
+        "offset": 74006,
+        "offset_hex": "0x12116",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "14001000ff"
+      },
+      {
+        "offset": 74013,
+        "offset_hex": "0x1211D",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  },
+  {
+    "offset": 74037,
+    "offset_hex": "0x12135",
+    "opcode": 5,
+    "length": 17,
+    "scope": true,
+    "prompt_id": 1097,
+    "prompt": "DF PState FClk Limit",
+    "help_id": 1098,
+    "help": "Selects the fixed PState when DF PState Mode Select is Override",
+    "question_id": 329,
+    "var_store_id": 20480,
+    "var_store_info": 482,
+    "question_flags": 16,
+    "options": [
+      {
+        "offset": 74054,
+        "string_id": 1099,
+        "text": "1600 MHz",
+        "flags": 0,
+        "value": 0
+      },
+      {
+        "offset": 74061,
+        "string_id": 1100,
+        "text": "1467 MHz",
+        "flags": 0,
+        "value": 256
+      },
+      {
+        "offset": 74068,
+        "string_id": 1101,
+        "text": "1333 MHz",
+        "flags": 0,
+        "value": 512
+      },
+      {
+        "offset": 74075,
+        "string_id": 1102,
+        "text": "1200 MHz",
+        "flags": 0,
+        "value": 768
+      },
+      {
+        "offset": 74082,
+        "string_id": 1103,
+        "text": "1067 MHz",
+        "flags": 0,
+        "value": 1024
+      },
+      {
+        "offset": 74089,
+        "string_id": 1104,
+        "text": "933 MHz",
+        "flags": 0,
+        "value": 1280
+      },
+      {
+        "offset": 74096,
+        "string_id": 1105,
+        "text": "800 MHz",
+        "flags": 0,
+        "value": 1536
+      },
+      {
+        "offset": 74103,
+        "string_id": 20,
+        "text": "Auto",
+        "flags": 16,
+        "value": 65280
+      }
+    ],
+    "defaults": [],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 74054,
+        "offset_hex": "0x12146",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "4b04000000"
+      },
+      {
+        "offset": 74061,
+        "offset_hex": "0x1214D",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "4c04000001"
+      },
+      {
+        "offset": 74068,
+        "offset_hex": "0x12154",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "4d04000002"
+      },
+      {
+        "offset": 74075,
+        "offset_hex": "0x1215B",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "4e04000003"
+      },
+      {
+        "offset": 74082,
+        "offset_hex": "0x12162",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "4f04000004"
+      },
+      {
+        "offset": 74089,
+        "offset_hex": "0x12169",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "5004000005"
+      },
+      {
+        "offset": 74096,
+        "offset_hex": "0x12170",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "5104000006"
+      },
+      {
+        "offset": 74103,
+        "offset_hex": "0x12177",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "14001000ff"
+      },
+      {
+        "offset": 74110,
+        "offset_hex": "0x1217E",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  },
+  {
+    "offset": 87377,
+    "offset_hex": "0x15551",
+    "opcode": 5,
+    "length": 17,
+    "scope": true,
+    "prompt_id": 1075,
+    "prompt": "HSMP Support",
+    "help_id": 1076,
+    "help": "Select Host System Management Port support",
+    "question_id": 603,
+    "var_store_id": 20480,
+    "var_store_info": 468,
+    "question_flags": 20,
+    "options": [
+      {
+        "offset": 87394,
+        "string_id": 26,
+        "text": "Disabled",
+        "flags": 0,
+        "value": 0
+      },
+      {
+        "offset": 87401,
+        "string_id": 25,
+        "text": "Enabled",
+        "flags": 0,
+        "value": 256
+      },
+      {
+        "offset": 87408,
+        "string_id": 20,
+        "text": "Auto",
+        "flags": 16,
+        "value": 3840
+      }
+    ],
+    "defaults": [],
+    "minmax": [],
+    "child_ops": [
+      {
+        "offset": 87394,
+        "offset_hex": "0x15562",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "1a00000000"
+      },
+      {
+        "offset": 87401,
+        "offset_hex": "0x15569",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "1900000001"
+      },
+      {
+        "offset": 87408,
+        "offset_hex": "0x15570",
+        "opcode": 9,
+        "length": 7,
+        "scope": false,
+        "payload_hex": "140010000f"
+      },
+      {
+        "offset": 87415,
+        "offset_hex": "0x15577",
+        "opcode": 41,
+        "length": 2,
+        "scope": false,
+        "payload_hex": ""
+      }
+    ]
+  }
+]
